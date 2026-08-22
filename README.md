@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/rpa-overview.png" width="700" alt="RPA overview">
+  <img src="assets/rpa-overview.png" width="600" alt="RPA overview">
 </p>
 
 RPA studies how three character-profile axes affect role-playing quality:
