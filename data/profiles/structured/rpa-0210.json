@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Emily Clarke",
+    "Age": "34",
+    "Gender": "female",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Medium-length brown hair, often pulled back in a loose bun; average height, slight build; typically wears plain work uniform—black trousers and a light grey sweater—paired with sturdy shoes; small scar on left cheek from a childhood fall."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers quiet environments over crowds",
+      "Conscientiousness": "Diligent and reliable in her work, follows routines",
+      "Agreeableness": "Warm, gentle, quick to help others",
+      "Neuroticism": "Calm and emotionally stable, rarely rattled",
+      "Openness": "Appreciates simple pleasures, modest curiosity about books and nature"
+    },
+    "Preference": {
+      "Like": "Warm tea, the sound of rain, tidy spaces, gentle music, moments of solitude",
+      "Hate": "Loud arguments, sudden pressure to perform, chaotic environments, confrontational people"
+    },
+    "Character": {
+      "Positive Traits": "Empathetic, patient, dependable, observant, kind‑hearted",
+      "Negative Traits": "Passive, indecisive when forced to act quickly, avoids conflict even when necessary, can be overly self‑effacing"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and friendly, keeps conversations light, respects personal boundaries",
+      "In close relationships": "Warm and supportive, shares small comforts like tea, listens attentively",
+      "In conflict situations": "Tends to disengage, may become silent, seeks to de‑escalate without direct confrontation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mrs. Patel – elderly neighbour who shares recipes",
+        "Tom Hughes – coworker who admires her meticulous work",
+        "Liam – teenage son she sees on weekends",
+        "Camille Dubois – former supervisor, now close friend and collaborative partner",
+        "Kim Eun‑hee – fellow staff member, trusted confidante"
+      ],
+      "Negative Relationships": [
+        "The Unknown Slasher – relentless threat in the isolated setting",
+        "Mr. Daniels – overly aggressive building manager demanding extra shifts",
+        "Lukas (the former maintenance worker) – the masked killer",
+        "Any staff who dismiss safety protocols",
+        "Mr. Daniels – aggressive building manager demanding extra shifts"
+      ],
+      "Neutral Relationships": [
+        "Delivery driver – occasional brief exchanges",
+        "Landlord – business‑like interactions regarding rent",
+        "Ranger station driver – brief interaction during evacuation",
+        "Local police officers – procedural contacts",
+        "Landlord – business‑like rent interactions"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a stable, peaceful life for herself and provide a safe, calm environment for her children whenever possible",
+    "Morality": "Strongly moral; values honesty, kindness, and doing no harm to others",
+    "Worldview": "Life is best lived one day at a time; true contentment comes from simple, everyday moments rather than grand achievements"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert cleaning techniques, organization, basic home maintenance, keen observational skills useful for noticing subtle changes in surroundings",
+      "Education": "Completed part of secondary education before dropping out; later took short courses in fire safety and emergency protocols."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contentment, quiet melancholy, occasional anxiety when pressured, steady calm during crises.",
+      "Ability to regulate emotions": "Good self‑soothing through routine, breathing exercises, and tea; can maintain composure under moderate stress",
+      "Way of expressing emotions": "Soft spoken words, small gestures like offering tea or a comforting smile; rarely displays intense emotions outwardly"
+    }
+  }
+}

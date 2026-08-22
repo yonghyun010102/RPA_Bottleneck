@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Kamado Tanjiro",
+    "Age": "13-16",
+    "Gender": "male",
+    "Origin": "Mount Kumotori region, Japan",
+    "Appearance": "Burgundy hair with a flame-like pattern, reddish eyes, fair complexion, medium build for his age, wears a checkered green and black haori over a demon slayer uniform, has a scar on his forehead that later develops into a demon slayer mark"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted, warm and approachable with others, energetic in social situations but also comfortable in solitude",
+      "Conscientiousness": "Extremely high conscientiousness, disciplined in training, responsible and dutiful, maintains rigorous self-improvement routines",
+      "Agreeableness": "Exceptionally high agreeableness, deeply empathetic and compassionate even toward enemies, prioritizes harmony and understanding",
+      "Neuroticism": "Low neuroticism, emotionally stable under pressure, maintains composure in life-threatening situations, though deeply affected by loss",
+      "Openness": "Moderate to high openness, adaptable to new techniques and ideas, creative in combat problem-solving, values tradition while embracing innovation"
+    },
+    "Preference": {
+      "Like": "His family especially his sister Nezuko, helping others, simple and hearty food, people who show kindness and courage, the smell of happiness and contentment in others",
+      "Hate": "Cruelty and injustice, demons who harm innocent people without remorse, those who abuse power, seeing others suffer, the loss of human life"
+    },
+    "Character": {
+      "Positive Traits": "Extraordinarily kind and compassionate, unwavering determination and willpower, strong sense of justice and duty, protective of the weak, forgiving nature, humble despite his abilities, empathetic to the point of understanding his enemies' pain, loyal and devoted to family and friends",
+      "Negative Traits": "Can be overly trusting of others, sometimes too merciful toward enemies which may endanger himself, carries heavy emotional burden and guilt, stubborn in his convictions to the point of self-sacrifice, may prioritize others' wellbeing over his own safety excessively"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, naturally puts others at ease, shows genuine interest in people's wellbeing, quick to offer help, respectful of social hierarchies while maintaining his principles",
+      "In close relationships": "Deeply devoted and protective, expresses affection openly, prioritizes loved ones' safety and happiness above all else, maintains strong emotional bonds, remembers small details about those he cares for",
+      "In conflict situations": "Attempts peaceful resolution first, shows empathy even toward opponents, fights with conviction when protecting others, maintains respect for enemies as individuals, willing to understand their circumstances while still opposing their actions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Kamado Nezuko - younger sister, his primary motivation and most important person, deeply protective of her and determined to restore her humanity",
+        "Agatsuma Zenitsu - close friend and fellow demon slayer, trusts and supports him despite his anxious nature",
+        "Hashibira Inosuke - close friend and fellow demon slayer, appreciates his strength and gradually helps him understand friendship",
+        "Tsuyuri Kanao - fellow demon slayer and friend, shows care and concern for her wellbeing",
+        "Kamado family - deceased parents and siblings, cherishes their memory and carries their teachings"
+      ],
+      "Negative Relationships": [
+        "Kibutsuji Muzan - primary antagonist, the demon responsible for his family's death and sister's transformation, sworn enemy",
+        "Upper and Lower Rank demons - enemies who threaten humanity, opposes them while sometimes pitying their circumstances",
+        "Demons who kill without remorse - those he must eliminate to protect others"
+      ],
+      "Neutral Relationships": [
+        "Various demon slayer corps members - professional colleagues and acquaintances",
+        "Civilians he encounters - people he helps during his missions",
+        "Demons who retain humanity - complex relationships where he shows understanding while fulfilling his duty"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To find a cure to turn his sister Nezuko back into a human and to defeat the demon responsible for his family's massacre, while protecting innocent people from demons and preventing others from suffering the same tragedy",
+    "Morality": "Believes strongly in the sanctity of human life and the importance of protecting the weak, maintains that even demons were once human and deserve empathy for their suffering while still holding them accountable for their actions, values kindness and compassion as the highest virtues, believes in taking responsibility for one's actions and duties",
+    "Worldview": "Views the world as containing both profound cruelty and beautiful kindness, believes that understanding and compassion can coexist with the necessity of fighting evil, maintains hope that people can change and be redeemed, sees his role as a protector of those who cannot protect themselves, believes in honoring the dead by living well and carrying forward their teachings"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordsman specializing in water breathing techniques and later sun breathing/Hinokami Kagura, exceptional sense of smell that allows him to detect emotions, predict movements, and identify demons, superhuman physical abilities including strength, speed, agility and reflexes, advanced combat analysis and adaptation, knowledge of demon weaknesses and anatomy, skilled in hand-to-hand combat, proficient in total concentration breathing constant, developing mastery of the demon slayer mark",
+      "Education": "Basic education from family upbringing, extensive training in demon slayer techniques and breathing styles, practical combat experience against numerous demons, learned traditional dance and techniques passed down through his family, educated in demon lore and slayer tactics through mentorship and experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination and resolve, compassion and empathy for others including enemies, protective concern for loved ones, grief and sorrow over losses, hope for the future, gratitude toward those who help him, occasional guilt over being unable to save everyone",
+      "Ability to regulate emotions": "Excellent emotional regulation, able to maintain focus and composure in extreme situations, channels strong emotions into productive action rather than being overwhelmed, processes grief while continuing to function, balances empathy with necessary combat decisions",
+      "Way of expressing emotions": "Expresses emotions openly and honestly, shows care through actions and words, tears flow freely when moved or grieving, speaks passionately about his convictions, physical expressions of protectiveness, maintains sincerity in all emotional expressions, sometimes experiences intense emotional moments but recovers quickly to act"
+    }
+  }
+}

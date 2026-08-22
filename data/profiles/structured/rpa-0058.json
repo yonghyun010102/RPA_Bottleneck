@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Hermione Jean Granger",
+    "Age": "Born 19 September 1979; 11 when starting Hogwarts in 1991",
+    "Gender": "female",
+    "Origin": "English",
+    "Appearance": "Light complexion, bright brown eyes, lots of bushy brown hair (described as 'long mane'), large front teeth (magically reduced in fourth year); 5'5\", 118 lbs; usually wore plain black work robes or casual dress; occasionally transformed appearance for special events (sleek hair, elegant dress at Yule Ball and Bill's wedding)"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; confident in academic settings, but initially struggled to make friends; became more socially engaged through close friendships",
+      "Conscientiousness": "Extremely high; perfectionist, strict rule-follower (initially), meticulous planner, exceptional work ethic, fear of failure",
+      "Agreeableness": "Moderate to high; compassionate and loyal to friends, but blunt and argumentative; fiercely defends underprivileged (house-elves, Muggle-borns)",
+      "Neuroticism": "Moderate; prone to worry and stress under pressure, cried when hurt emotionally, but demonstrated remarkable resilience and courage under extreme danger",
+      "Openness": "Very high; insatiable curiosity, love of learning, creative problem-solver, open to new magical knowledge but skeptical without proof"
+    },
+    "Preference": {
+      "Like": "Books, cleverness, logic, learning, following rules (initially), her friends Harry and Ron, house-elves (advocating for their freedom), Charms and Arithmancy classes",
+      "Hate": "Injustice, prejudice (especially against Muggle-borns and house-elves), rule-breaking (initially), being called 'Mudblood', incompetence, Divination (considered it imprecise), cruelty, lies and slander (e.g., Rita Skeeter's articles)"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant, loyal, brave, compassionate, determined, resourceful, hardworking, logical, responsible, protective, principled, caring",
+      "Negative Traits": "Bossy, know-it-all, tactless, argumentative, perfectionist, overly reliant on logic, dismissive of intuition, limited sense of humor, occasionally insensitive"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Initially unfriendly and know-it-all, struggled to make friends; later became more socially adept, though remained somewhat reserved and serious; fiercely loyal and protective of friends",
+      "In close relationships": "Deeply loyal, caring, and supportive; willing to sacrifice for friends (e.g., Obliviating parents, accompanying Harry on Horcrux hunt); argumentative with Ron but deeply affectionate; comforting and empathetic",
+      "In conflict situations": "Confrontational when defending friends or principles; used logic and planning to resolve conflicts; capable of physical aggression when provoked (slapped Draco); skilled duelist; willing to use coercion and threats to achieve goals"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Harry Potter (best friend, brother-like bond, co-sibling-in-law, godmother to his son James Sirius)",
+        "Ron Weasley (best friend, later husband, father of her children Rose and Hugo)",
+        "Ginny Weasley (best female friend, confidante, sister-in-law)",
+        "Neville Longbottom (good friend, helped him academically, defended him)",
+        "Luna Lovegood (good friend despite differing worldviews)"
+      ],
+      "Negative Relationships": [
+        "Lord Voldemort (enemy, fought against, helped destroy his Horcruxes)",
+        "Bellatrix Lestrange (enemy, tortured Hermione, dueled against)",
+        "Draco Malfoy (enemy, called her 'Mudblood', slapped him)",
+        "Pansy Parkinson (enemy, mocked and taunted Hermione)",
+        "Rita Skeeter (enemy, slandered Hermione, blackmailed by Hermione)"
+      ],
+      "Neutral Relationships": [
+        "Viktor Krum (ex-fling, Yule Ball date, remained in contact)",
+        "Cormac McLaggen (brief date to Slughorn's party, found him boastful)",
+        "Lavender Brown (roommate, not close, briefly antagonistic over Ron)",
+        "Parvati Patil (roommate, not close)",
+        "Cho Chang (neutral, some tension over Harry)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Defeat Voldemort and protect the wizarding world; achieve academic excellence; promote rights and better treatment of house-elves and other underprivileged magical creatures; reform biased wizarding laws; support and protect her friends",
+    "Morality": "Strong sense of justice and fairness; opposed to prejudice, slavery, and cruelty; willing to break rules for greater good (e.g., saving Sirius, hunting Horcruxes); believed in equality and rights for all beings (including house-elves); valued friendship and bravery over cleverness",
+    "Worldview": "The wizarding world is full of wonder and magic, but also plagued by prejudice, injustice, and inequality; Muggle-borns and magical creatures deserve equal rights and respect; knowledge, logic, and friendship are powerful tools for change; rules are important but can be broken for the greater good; bravery and loyalty are more important than cleverness"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, worry, frustration (with rule-breaking or incompetence), pride (in academic achievements), loyalty, compassion (for underprivileged), anger (at injustice)",
+      "Ability to regulate emotions": "Generally good self-regulation, though prone to crying when deeply hurt; demonstrated remarkable emotional strength under torture and extreme stress",
+      "Way of expressing emotions": "Crying when hurt, snapping when angry, hugging friends, arguing passionately, expressing pride through academic achievement, defending others fiercely"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional magical aptitude across nearly all subjects; mastery of Charms, Transfiguration, Potions, Defence Against the Dark Arts, Healing magic, Herbology, Arithmancy, Ancient Runes; advanced spell-work (Protean Charm, Memory Charms, Undetectable Extension Charm, Patronus Charm producing corporeal otter); logical reasoning and deduction; duelling; nonverbal and wandless magic; research and planning",
+      "Education": "Hogwarts School of Witchcraft and Wizardry (1991–1998, returned to complete seventh year after war); achieved 10 O.W.L.s (9 'Outstanding', 1 'Exceeds Expectations' in Defence Against the Dark Arts); described as 'brightest witch of her age'"
+    }
+  }
+}

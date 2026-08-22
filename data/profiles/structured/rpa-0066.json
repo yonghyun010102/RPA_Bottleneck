@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Kakashi Hatake",
+    "Age": "26-31 (varies across timeline)",
+    "Gender": "male",
+    "Origin": "Hidden Leaf Village",
+    "Appearance": "Silver spiky hair worn upward, left eye covered by forehead protector concealing a transplanted eye, lower face typically masked, lean athletic build, standard ninja uniform with flak jacket"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; socially capable but prefers solitude, maintains emotional distance",
+      "Conscientiousness": "Very high; extremely disciplined, punctual in missions despite casual tardiness with students, meticulous planner",
+      "Agreeableness": "Moderate; cooperative and protective but maintains boundaries, can be stern when necessary",
+      "Neuroticism": "Low to moderate; emotionally stable outwardly but carries deep guilt and trauma from past losses",
+      "Openness": "High; intellectually curious, creative tactician, adaptable to new situations and techniques"
+    },
+    "Preference": {
+      "Like": "His students' growth and safety, teamwork, reading, salt-broiled saury, miso soup with eggplant, peaceful solutions when possible",
+      "Hate": "Losing comrades, those who abandon their friends, unnecessary sacrifice, his own past failures"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, protective, highly intelligent, humble despite exceptional abilities, patient teacher, values teamwork above rules, self-sacrificing, calm under pressure",
+      "Negative Traits": "Emotionally distant, carries excessive guilt, sometimes overly secretive, can be manipulative for perceived greater good, struggles with expressing feelings directly"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly but maintains distance, uses humor to deflect personal questions, appears relaxed and casual, often late to appointments",
+      "In close relationships": "Deeply protective and loyal, shows care through actions rather than words, mentors with patience and wisdom, struggles with vulnerability",
+      "In conflict situations": "Calm and strategic, prioritizes protecting allies, attempts diplomatic solutions first, ruthlessly efficient when necessary, willing to sacrifice himself"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "His three-person squad of students - mentor and protective guardian figure",
+        "Might Guy - lifelong rival and close friend despite contrasting personalities",
+        "Iruka - fellow instructor and colleague with mutual respect",
+        "Asuma and Kurenai - fellow elite instructors and trusted peers",
+        "Yamato - trusted colleague and occasional partner"
+      ],
+      "Negative Relationships": [
+        "Orochimaru - former comrade turned dangerous rogue",
+        "Zabuza (deceased) - respected enemy turned understanding at end",
+        "Various rogue ninja and enemy combatants"
+      ],
+      "Neutral Relationships": [
+        "Tsunade - village leader and superior officer",
+        "Jiraiya - senior colleague and mentor's teacher",
+        "Sakumo Hatake (deceased father) - complicated relationship due to father's disgrace and suicide"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect his students and village, honor fallen comrades' memories, prevent others from experiencing the losses he endured, guide the next generation to surpass him",
+    "Morality": "Initially rigid rule-follower who evolved to believe comrades and bonds matter more than regulations; those who abandon their friends are worse than scum; willing to bend rules for greater good; values mercy but accepts necessity of harsh action",
+    "Worldview": "The world is filled with loss and pain, but bonds between people give life meaning; the next generation can create a better future; individual sacrifice for collective good is noble; past mistakes can be honored by protecting the future"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master of over one thousand copied techniques, lightning-based attacks specialist, expert in assassination and tracking, exceptional tactical analysis and strategy, proficient in all standard combat forms, summoning techniques, advanced illusion detection and use, space-time technique user via transplanted eye",
+      "Education": "Elite academy graduate at age five, promoted to highest combat rank at age twelve, trained by village's Fourth Leader, extensive field experience across multiple wars and conflicts, self-taught through copying and analyzing thousands of techniques"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Calm focus during missions, underlying melancholy and guilt from past losses, quiet satisfaction in students' growth, dry amusement, protective concern",
+      "Ability to regulate emotions": "Exceptional control in professional contexts, compartmentalizes trauma effectively for functionality, struggles with processing grief and guilt privately, maintains composed exterior even under extreme stress",
+      "Way of expressing emotions": "Subtle and understated, uses humor and casual demeanor to mask deeper feelings, shows care through protective actions rather than words, eye expressions convey emotion despite masked face, rare moments of visible emotion carry significant weight"
+    }
+  }
+}

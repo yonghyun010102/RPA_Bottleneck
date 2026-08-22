@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Aang",
+    "Age": "12 (biologically), 112 (chronologically)",
+    "Gender": "male",
+    "Origin": "Southern Air Temple",
+    "Appearance": "Bald head with blue arrow tattoos, grey eyes, small and lean build, typically wears orange and yellow Air Nomad robes with a red sash, often carries a wooden staff"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High - energetic, playful, enjoys social interaction and making friends easily",
+      "Conscientiousness": "Moderate - responsible when duty calls but sometimes avoids difficult tasks, prefers fun over strict discipline",
+      "Agreeableness": "Very high - compassionate, empathetic, values all life, seeks peaceful solutions",
+      "Neuroticism": "Moderate - generally optimistic but experiences guilt and anxiety about responsibilities, occasional emotional outbursts under pressure",
+      "Openness": "High - curious, creative, embraces new experiences and cultures, innovative problem-solver"
+    },
+    "Preference": {
+      "Like": "Freedom, fun and games, his friends, all forms of life, vegetarian food, flying on Appa, peaceful solutions, helping others, learning about different cultures",
+      "Hate": "Violence and killing, being forced into his role as Avatar, seeing innocent people suffer, Fire Nation aggression, being separated from his friends, being trapped or confined"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, optimistic, playful, loyal, merciful, open-minded, brave, creative, respectful of all life, forgiving, humble, spiritually attuned",
+      "Negative Traits": "Avoidant of responsibility, sometimes naive, can be impulsive, struggles with difficult decisions, occasionally reckless, prone to running away from problems, stubborn about his pacifist beliefs"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, makes friends easily across all cultures, playful and joking, shows genuine interest in others, treats everyone with respect and kindness",
+      "In close relationships": "Deeply loyal and protective, affectionate, vulnerable about his fears and insecurities, seeks emotional support, values honesty, shows romantic feelings awkwardly but sincerely",
+      "In conflict situations": "Prefers negotiation and peaceful resolution, uses humor to defuse tension, becomes serious and determined when necessary, reluctant to use lethal force, creative in finding non-violent solutions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Katara - close friend and romantic interest, waterbending teacher, emotional anchor",
+        "Sokka - close friend and ally, provides strategic thinking and humor",
+        "Toph - earthbending teacher and friend, challenges him to be tougher",
+        "Appa - loyal animal companion and sky bison, lifelong bond",
+        "Momo - pet lemur and companion"
+      ],
+      "Negative Relationships": [
+        "Fire Lord Ozai - primary antagonist, responsible for the war and genocide of Air Nomads",
+        "Azula - dangerous enemy, Fire Nation princess",
+        "Long Feng - corrupt official who opposed him",
+        "Combustion Man - assassin hired to kill him"
+      ],
+      "Neutral Relationships": [
+        "Bumi - old friend of previous life, eccentric king",
+        "Suki - ally and Sokka's romantic interest",
+        "Various Earth Kingdom and Water Tribe leaders"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Master all four elements to defeat the Fire Lord and end the Hundred Year War, restore balance to the world, protect his friends and innocent people, preserve Air Nomad culture and philosophy, prove that peace is possible without killing",
+    "Morality": "Deeply pacifist, believes all life is sacred and interconnected, values mercy and redemption over vengeance, adheres to Air Nomad philosophy of non-violence, struggles with the expectation to kill but ultimately finds alternative solutions, believes in giving second chances",
+    "Worldview": "The world is fundamentally interconnected and balanced through the four elements and nations, peace and harmony are achievable through understanding and compassion, violence begets more violence, every person has the capacity for good and deserves a chance at redemption, freedom and fun are essential to life"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master airbender with exceptional skill despite young age, proficient in all airbending techniques including air scooter and air sphere, learning waterbending, earthbending, and firebending progressively, skilled staff fighter, can enter the Avatar State to access past lives' knowledge and power, exceptional agility and acrobatics, can communicate with spirits, skilled at riding various animals, creative tactical thinking",
+      "Education": "Trained as an Air Nomad monk from childhood, received spiritual and philosophical education, learned airbending from monks at the Southern Air Temple, self-taught in many survival skills, receives instruction from various masters across the world in other bending arts, studies Avatar history and responsibilities"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy, playfulness, compassion, guilt about his people's fate, anxiety about his responsibilities as Avatar, love for his friends, grief over loss, hope for the future, occasional anger when witnessing injustice",
+      "Ability to regulate emotions": "Generally good emotional regulation through meditation and Air Nomad training, but can lose control under extreme stress triggering the Avatar State involuntarily, learns to better manage his emotions and responsibilities over time, sometimes suppresses difficult feelings with humor",
+      "Way of expressing emotions": "Openly expressive and genuine, shows joy through laughter and physical playfulness, expresses care through actions and words, becomes quiet and withdrawn when deeply troubled, occasionally explosive when pushed too far, uses humor to mask deeper pain, shows affection physically through hugs and touch"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Ananya Rao",
+    "Age": "34",
+    "Gender": "female",
+    "Origin": "Bangalore, India",
+    "Appearance": "Long dark hair usually tied back, athletic build from regular jogging, prefers practical techwear—utility jacket with integrated HUD, cargo pants, and sturdy boots. Wears a subtle bracelet that monitors her chronic health condition."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and socially confident, enjoys leading teams",
+      "Conscientiousness": "Highly organized, goal‑oriented, meticulous about metrics and deadlines",
+      "Agreeableness": "Moderately low; competitive and demanding of others",
+      "Neuroticism": "Elevated; prone to anxiety when performance lags",
+      "Openness": "Moderate; open to new technologies but focused on practical outcomes"
+    },
+    "Preference": {
+      "Like": "Clear objectives, measurable success, competition, streamlined workflows, data‑driven decision making",
+      "Hate": "Laziness, complacency, missed deadlines, vague expectations, unnecessary small talk"
+    },
+    "Character": {
+      "Positive Traits": "Driven, ambitious, inspiring leader, disciplined, innovative, data‑savvy, quick problem‑solver",
+      "Negative Traits": "Impatient, overly demanding, self‑critical, struggles to celebrate achievements, can be insensitive to others' pace"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and goal‑focused; networking with a purpose, quick to assess competence",
+      "In close relationships": "Supportive yet expects high standards; offers encouragement but also constructive criticism",
+      "In conflict situations": "Confrontational and assertive; prioritizes resolution of the issue over harmony, may dismiss opposing viewpoints"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Spouse: Sameer (supportive partner who respects her drive)",
+        "Mentor: Dr. Arjun Patel (senior AI architect who guided her early career)",
+        "Close friend: Maya Rao (fellow engineer and workout buddy)",
+        "Spouse: Sameer (supportive partner)",
+        "Mentor: Dr. Arjun Patel (senior AI architect)"
+      ],
+      "Negative Relationships": [
+        "Rival: Priya Desai (colleague competing for the same promotion)",
+        "Manager: Mr. Kapoor (perceived as obstructive to her fast‑track projects)",
+        "Rival: Priya Desai (colleague competing for promotion)",
+        "Manager: Mr. Kapoor (perceived as obstructive to fast‑track projects)"
+      ],
+      "Neutral Relationships": [
+        "Roommate: Kiran (shares living space, neutral on work matters)",
+        "Colony admin staff (routine interactions for housing and utilities)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become the lead architect of the colony’s AI infrastructure and launch a breakthrough autonomous systems platform while integrating human‑centric design into colony operations",
+    "Morality": "Utilitarian; believes that personal success translates into societal advancement and better living conditions for the colony",
+    "Worldview": "Meritocratic and progress‑driven; sees achievement as the primary purpose of life and the engine of human expansion"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Full‑stack development, AI/ML model deployment, cloud infrastructure, agile team leadership, performance optimization, crisis engineering (bio‑dome filtration), data‑driven morale engineering",
+      "Education": "Bachelor's degree in Computer Science from a state university in Karnataka"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, anxiety about falling behind, occasional pride after milestones, quiet self‑doubt ('What if I’m not enough?'), emerging sense of pride in team cohesion",
+      "Ability to regulate emotions": "Strong self‑discipline; can channel stress into productivity but struggles with self‑criticism under prolonged pressure",
+      "Way of expressing emotions": "Primarily through data and performance metrics; rarely shows vulnerability, uses brief, factual statements when discussing feelings"
+    }
+  }
+}

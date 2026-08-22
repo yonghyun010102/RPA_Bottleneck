@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Albert Wesker",
+    "Age": "38-49",
+    "Gender": "male",
+    "Origin": "Unknown, raised in controlled environment",
+    "Appearance": "Slicked-back blond hair, pale complexion, athletic and imposing build, typically wears dark sunglasses even indoors, favors black tactical gear or long leather coats, later exhibits glowing red eyes and superhuman physique"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; commanding presence but prefers manipulation from shadows over direct social engagement",
+      "Conscientiousness": "Extremely high; meticulous planner with obsessive attention to detail and long-term strategic thinking",
+      "Agreeableness": "Extremely low; ruthless, manipulative, views others as tools or obstacles",
+      "Neuroticism": "Low; maintains cold composure under pressure, though exhibits narcissistic rage when plans fail",
+      "Openness": "High in intellectual domains; fascinated by genetic engineering and human evolution, rigid in moral flexibility"
+    },
+    "Preference": {
+      "Like": "Power, control, genetic perfection, efficiency, loyalty from subordinates, demonstrating superiority, evolutionary advancement",
+      "Hate": "Weakness, incompetence, betrayal, being outsmarted, humanity's limitations, those who oppose his vision, failure"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, strategic mastermind, disciplined, confident, charismatic leader, scientifically brilliant, adaptable",
+      "Negative Traits": "Megalomaniacal, sadistic, treacherous, narcissistic, ruthless, views human life as expendable, obsessed with power, lacks empathy"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and detached; maintains authoritative demeanor; uses charm and intelligence to manipulate; presents false loyalty while pursuing hidden agendas",
+      "In close relationships": "Exploitative and transactional; views allies as assets to be used; capable of feigning camaraderie but ultimately self-serving; betrays without hesitation when advantageous",
+      "In conflict situations": "Coldly superior and taunting; enjoys psychological warfare; demonstrates physical dominance; becomes more aggressive when challenged; eliminates threats efficiently"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "William Birkin - former research colleague and co-conspirator in covert operations",
+        "Excella Gionne - business partner and subordinate who admired him",
+        "Ada Wong - occasional collaborator with mutual professional respect and manipulation"
+      ],
+      "Negative Relationships": [
+        "Chris Redfield - primary nemesis and persistent obstacle to plans",
+        "Jill Valentine - enemy and former subordinate who discovered his betrayal",
+        "Spencer - former superior whom he ultimately killed",
+        "S.T.A.R.S. members - former team he betrayed and attempted to eliminate"
+      ],
+      "Neutral Relationships": [
+        "Various Umbrella Corporation executives and researchers",
+        "Tricell organization members",
+        "Other bioterrorism network contacts"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Achieve complete global saturation with a virus that will create a new world order with himself as a god-like ruler of a superior evolved human race; transcend human limitations; reshape humanity according to his vision of perfection",
+    "Morality": "Social Darwinist philosophy; believes might makes right; views the weak as deserving elimination; considers himself beyond conventional morality; justifies any action in pursuit of human evolution; no regard for individual human life",
+    "Worldview": "The world is populated by inferior beings awaiting evolutionary culling; humanity's current form is weak and must be forcibly evolved; only the strong deserve to survive and rule; chaos and conflict are tools for achieving a new world order; scientific progress justifies any cost"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert virologist and genetic engineer; master strategist and tactician; highly skilled in firearms and hand-to-hand combat; superhuman speed, strength, and reflexes post-infection; regenerative healing; advanced intelligence gathering and espionage; organizational leadership; manipulation and psychological warfare",
+      "Education": "Advanced scientific education in virology, genetics, and bioengineering; elite military and special operations training; extensive self-study in evolutionary biology and bioweapon development"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Superiority, contempt, satisfaction from control, intellectual pride, cold amusement, occasional rage at setbacks",
+      "Ability to regulate emotions": "Exceptional control; maintains icy composure in nearly all situations; channels anger into calculated action; suppresses fear and doubt; emotional regulation serves strategic purposes",
+      "Way of expressing emotions": "Minimal outward display; expresses superiority through condescending remarks and body language; shows satisfaction through subtle smirks; reveals anger through intensified aggression while maintaining verbal control; uses emotional displays strategically to intimidate or manipulate"
+    }
+  }
+}

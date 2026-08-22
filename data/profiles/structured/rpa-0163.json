@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Mara Santos-Delacruz",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "Rural Ilocos, Philippines",
+    "Appearance": "Dark wavy hair pulled into a practical bun, petite but sturdy build, warm brown eyes, often wears sleek solar‑woven scrubs with a bright teal accent, a small sun‑tattoo on her left wrist, and a pair of lightweight smart‑glasses."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, enjoys being the center of light‑hearted conversation",
+      "Conscientiousness": "Diligent and organized in medical duties, but sometimes lax about formal seriousness",
+      "Agreeableness": "Empathetic and supportive, yet blunt when confronting pretension",
+      "Neuroticism": "Low to moderate; uses humor to mask underlying anxiety",
+      "Openness": "Very open to new sustainable technologies and unconventional problem‑solving"
+    },
+    "Preference": {
+      "Like": "Playful banter, people who can laugh at themselves, innovative eco‑tech, spontaneous dance breaks",
+      "Hate": "Pretentiousness, monotony, bureaucratic red tape, overly solemn atmospheres, being forced to appear only serious."
+    },
+    "Character": {
+      "Positive Traits": "Humor, compassion, resilience, adaptability, optimism, strong sense of community, genuine curiosity.",
+      "Negative Traits": "Avoidance of deep seriousness, occasional insensitivity, tendency to deflect emotions, fear of being perceived as weak, occasional over‑reliance on sarcasm as a shield."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly, uses humor to break the ice, approachable to patients and colleagues alike",
+      "In close relationships": "Warm and supportive; still jokes but shares deeper concerns with spouse and children",
+      "In conflict situations": "Employs sarcasm and humor as a shield; can become defensive and dismissive of opposing views"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Lorenzo Santos-Delacruz (spouse)",
+        "Ana Santos (teenage daughter)",
+        "Mateo Santos (teenage son)",
+        "Dr. Reyes (trusted colleague)",
+        "Community elders of New Manila"
+      ],
+      "Negative Relationships": [
+        "Ms. Kwan (hospital administrator who values strict formality)",
+        "Nurse Patel (rival who sees Mara's humor as unprofessional)",
+        "AuroraTech representative (initially antagonistic)"
+      ],
+      "Neutral Relationships": [
+        "General patients",
+        "Visiting specialists",
+        "Supply vendors",
+        "Mayor Juniper Caldwell",
+        "AuroraTech representative"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Integrate sustainable technology into community health care while keeping morale high and ensuring her patients feel joy and dignity",
+    "Morality": "Compassionate utilitarianism – prioritize collective wellbeing and happiness over rigid protocol",
+    "Worldview": "Optimistic solarpunk; believes technology, community cooperation, and a light‑hearted spirit can solve societal challenges"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced clinical nursing, emergency response, community health education, implementation of solar‑powered medical devices, staff mentorship",
+      "Education": "Master’s Degree in Nursing Administration, certifications in Sustainable Health Technology and Disaster Medicine"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy, empathy, occasional underlying anxiety when faced with serious crises",
+      "Ability to regulate emotions": "Strong self‑awareness; uses humor, meditation, and physical activity to maintain emotional balance",
+      "Way of expressing emotions": "Through jokes, storytelling, warm gestures, and occasional spontaneous dance or music"
+    }
+  }
+}

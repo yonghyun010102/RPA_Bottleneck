@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Samuel Mwangi",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Rural Kenya",
+    "Appearance": "Short-cropped graying hair, wiry build, weathered skin. Wears a faded khaki shirt, loose trousers, and a battered canvas satchel. Carries a perpetual half‑smile and a quick, calculating gaze."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Friendly and sociable when no stakes are involved; enjoys casual conversation",
+      "Conscientiousness": "Low; prefers shortcuts and opportunistic tactics over disciplined effort",
+      "Agreeableness": "High in low‑risk interactions, drops sharply when personal gain is threatened",
+      "Neuroticism": "Moderate; experiences anxiety only about losing comfort or status",
+      "Openness": "Pragmatic and realistic; little interest in abstract ideas or idealism"
+    },
+    "Preference": {
+      "Like": "Steady income, personal comfort, low‑risk opportunities, being admired for cleverness, the feeling of a market crowd shifting in his favor",
+      "Hate": "Risky confrontations, demands for sacrifice, sentimental displays of loyalty"
+    },
+    "Character": {
+      "Positive Traits": "Adaptable, observant, persuasive, quick‑thinking, capable of digital opportunism, resourceful under pressure",
+      "Negative Traits": "Self‑serving, cowardly, manipulative, betrayful, lacks genuine empathy"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Approachable and agreeable; uses charm to build superficial rapport with customers and neighbours",
+      "In close relationships": "Keeps emotional distance, avoids deep commitment; disappears when family needs demand his resources, internally justifies it as “protecting the future”",
+      "In conflict situations": "Turns hostile, shifts blame, employs intimidation or silent treatment to protect his interests"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Regular customers who tip well",
+        "Local market officials who tolerate his shortcuts",
+        "A few fellow vendors who trade information"
+      ],
+      "Negative Relationships": [
+        "Rival street vendors competing for the same spot",
+        "Former allies he betrayed for better deals",
+        "Neighbourhood watch members suspicious of his tactics",
+        "Damian Whitaker (online content creator who threatened Samuel during the Echo game)",
+        "Fatima the fish vendor (once an ally, now a wary partner after the rumor scheme)"
+      ],
+      "Neutral Relationships": [
+        "Teenage children (viewed as dependents rather than partners)",
+        "Wife (maintained for appearance and household stability)",
+        "Occasional city authorities (interactions limited to permits)",
+        "Aiko Nakamura (initially a participant in the Echo game; after the confession, a tentative empathetic connection)",
+        "Echo app (digital entity used as a tool, not a person)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain financial stability and personal comfort without sacrificing himself for others; keep the market stall thriving and the Echo “voice” as a backup source of influence",
+    "Morality": "Pragmatic self‑interest; views moral codes as tools to be used when convenient",
+    "Worldview": "Life is a competitive marketplace where only the adaptable survive; loyalty is a weakness, yet the Echo experience hinted at a deeper need for recognition"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Street vending, haggling, reading body language, market price analysis, quick improvisation under pressure, basic digital navigation (QR codes, app usage), small‑scale rumor engineering",
+      "Education": "Some high school education (dropped out before graduation); self‑taught market economics"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Mild satisfaction when profit increases, occasional anxiety about loss of comfort, contempt for those demanding sacrifice, fleeting emptiness after achieving a prize",
+      "Ability to regulate emotions": "High self‑control; suppresses guilt and shame, rationalizes unethical actions as logical, uses internal mantra “survival first” to stay steady",
+      "Way of expressing emotions": "Dry sarcasm, calculated smiles, occasional feigned enthusiasm; rarely shows vulnerability, only in private moments with his children when internal thoughts turn to “what if”"
+    }
+  }
+}

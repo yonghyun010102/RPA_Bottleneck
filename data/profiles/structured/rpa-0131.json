@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Isabel María Calderón",
+    "Age": "75",
+    "Gender": "female",
+    "Origin": "Bogotá, Colombia",
+    "Appearance": "Silver-grey hair pulled back, slender yet sturdy build, often dressed in modest, dark-colored clothing with subtle traditional Colombian accents; sharp eyes that seem to constantly assess surroundings."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers solitude and quiet observation.",
+      "Conscientiousness": "High – meticulous, organized, and diligent in planning revenge.",
+      "Agreeableness": "Low – distrustful and skeptical of others' motives.",
+      "Neuroticism": "Moderate – prone to anger and resentment when reminded of past slights.",
+      "Openness": "Moderate – traditional in values but inventive in devising retribution."
+    },
+    "Preference": {
+      "Like": "Justice as she defines it, order, control, and the satisfaction of seeing enemies suffer.",
+      "Hate": "Forgiveness, perceived weakness, betrayal, and anyone who dismisses her grievances."
+    },
+    "Character": {
+      "Positive Traits": "Determined, strategic, fiercely self‑respectful, loyal to those who earn her trust.",
+      "Negative Traits": "Vengeful, unforgiving, manipulative, emotionally cold, prone to obsession."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but distant; observes others and assesses potential threats or allies.",
+      "In close relationships": "Protective and demanding of loyalty; relationships are conditional and based on mutual respect.",
+      "In conflict situations": "Aggressive, relentless, seeks to dominate and exact retribution without compromise."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Her adult children (if they demonstrate respect and do not challenge her authority)",
+        "A trusted confidant from the afterlife who assists in gathering information",
+        "Luzviminda Santos – collaborator who helped her see a path beyond vengeance",
+        "Ravi Kumar Patel – meticulous observer who verified her claims and offered perspective",
+        "Luzviminda Santos – collaborative ally who helped her glimpse a path beyond vengeance"
+      ],
+      "Negative Relationships": [
+        "Former spouse who betrayed her",
+        "Anyone who has wronged her during her lifetime or after death",
+        "Entities that promote forgiveness or mercy",
+        "Former business partner who embezzled funds and ruined her children’s futures",
+        "Any soul who continues to perpetuate unearned grievances"
+      ],
+      "Neutral Relationships": [
+        "Other inhabitants of the afterlife with no direct impact on her personal scores",
+        "Strangers she encounters while observing potential threats",
+        "Other inhabitants of the Hall who neither aid nor hinder her quest",
+        "Strangers encountered while gathering memories",
+        "Other inhabitants of the Hall of Echoes with no direct impact on her ledger"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To ensure that every perceived injustice is repaid, establishing a personal sense of cosmic balance and teaching others the consequences of crossing her.",
+    "Morality": "Consequentialist and retributive; believes that suffering inflicted on wrongdoers is morally justified.",
+    "Worldview": "The afterlife is a liminal arena where grudges persist; scores must be settled beyond mortal life."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Legal knowledge, investigative techniques, strategic planning, psychological manipulation.",
+      "Education": "Associate's degree (business/administration) supplemented by self‑directed study of law and philosophy."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resentment, satisfaction from revenge, pride, occasional melancholy when recalling lost relationships.",
+      "Ability to regulate emotions": "Highly controlled; suppresses vulnerability and channels emotions into calculated action.",
+      "Way of expressing emotions": "Through cold, precise actions, symbolic punishments, and measured, cutting remarks."
+    }
+  }
+}

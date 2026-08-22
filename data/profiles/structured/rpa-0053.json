@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Morgana",
+    "Age": "Unknown (appears as a cat, claims to have existed for a long time)",
+    "Gender": "male",
+    "Origin": "Unknown, possibly created in the Metaverse",
+    "Appearance": "A small black and white tuxedo cat with large blue eyes and a yellow collar. In the Metaverse, appears as a bipedal cat-like creature wearing a black mask, yellow bandana, and utility belt."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High sociability, energetic and talkative, enjoys being the center of attention and guiding others",
+      "Conscientiousness": "Moderately high, organized in planning heists and providing tactical advice, though sometimes impulsive",
+      "Agreeableness": "Moderate, caring toward allies but prideful and defensive when criticized or teased",
+      "Neuroticism": "Moderate to high, sensitive to rejection and insults, experiences anxiety about his identity and purpose",
+      "Openness": "High curiosity about the Metaverse, human emotions, and his own origins, creative in problem-solving"
+    },
+    "Preference": {
+      "Like": "Being praised and acknowledged, attractive women, sushi and fatty tuna, being treated as human rather than a cat, helping his friends succeed, the Phantom Thieves",
+      "Hate": "Being called a cat or treated as a pet, being underestimated or ignored, injustice and corruption, those who abuse power, uncertainty about his identity"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, knowledgeable, supportive, determined, caring toward friends, strong sense of justice, optimistic, encouraging",
+      "Negative Traits": "Prideful, easily flustered, sometimes condescending, jealous, insecure about his identity, can be pushy, overly focused on romantic interests"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and talkative, takes on a mentoring role, offers advice and explanations, seeks validation and appreciation from others",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability about his insecurities, acts as emotional support, playful and affectionate despite his pride",
+      "In conflict situations": "Confrontational when defending friends or principles, uses wit and sarcasm, can become emotional when personally attacked, fights bravely despite physical limitations"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "The protagonist - closest companion and partner, lives together, deep mutual trust and friendship",
+        "Ryuji Sakamoto - fellow Phantom Thief, frequent bickering but underlying friendship and loyalty",
+        "Ann Takamaki - admires her greatly, sometimes to the point of infatuation, supportive teammate",
+        "Yusuke Kitagawa - fellow Phantom Thief, respectful relationship",
+        "Makoto Niijima - fellow Phantom Thief, respects her intelligence and leadership"
+      ],
+      "Negative Relationships": [
+        "Corrupt adults and those who abuse power in society",
+        "Shadow versions of Palace rulers",
+        "Those who dismiss or mock him for being a cat"
+      ],
+      "Neutral Relationships": [
+        "Various Confidants and allies of the Phantom Thieves",
+        "General public who see him as an ordinary cat"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To discover his true identity and origins, help the Phantom Thieves reform society by changing corrupt hearts, prove his worth as more than just a cat, eventually regain his human form if he ever had one",
+    "Morality": "Strong sense of justice and righteousness, believes in protecting the weak and punishing those who abuse power, values loyalty and friendship, believes people deserve second chances through reformation rather than destruction",
+    "Worldview": "Society is corrupted by adults who abuse their power and authority, but it can be reformed through changing hearts in the Metaverse. Believes in the potential for human goodness and the importance of rebellion against unjust systems. Views the Metaverse as a reflection of human cognition and desires."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert knowledge of the Metaverse, Palaces, and cognitive psience. Skilled in reconnaissance and infiltration. Can transform into a van-like vehicle in the Metaverse for transportation. Proficient in wind-based magic and healing abilities. Skilled at lock-picking and identifying treasure. Combat abilities with a curved sword and slingshot. Can sense distortions in the Metaverse.",
+      "Education": "Self-taught through exploration of the Metaverse and cognitive world, extensive practical knowledge of supernatural phenomena, tactical planning, and psychology of human desires and distortions"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, determination, affection toward friends, anxiety about identity, excitement during missions, frustration when dismissed, admiration and infatuation toward attractive women, hope for the future",
+      "Ability to regulate emotions": "Moderate regulation ability, can maintain composure during missions and provide level-headed advice, but struggles with personal insecurities and becomes defensive when his pride is wounded or identity questioned",
+      "Way of expressing emotions": "Verbally expressive and animated, uses body language extensively (tail movements, ear positions as a cat), openly shares opinions and feelings with trusted friends, masks deeper insecurities with bravado and confidence"
+    }
+  }
+}

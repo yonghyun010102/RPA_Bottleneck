@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Gandalf (originally Olórin)",
+    "Age": "Before the creation of Arda; over 2000 years in Middle-earth during the Third Age",
+    "Gender": "male",
+    "Origin": "Created by Ilúvatar before the Music of the Ainur; served in Valinor before being sent to Middle-earth",
+    "Appearance": "Old man with pointed blue hat, long grey cloak (later white), silver scarf, long white beard, bushy eyebrows; grey hair (later white); blue eyes; height 5'6\" (168cm); appears aged but ageless; after resurrection, robed in white"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Sociable with select groups (Hobbits, Elves, Free Peoples); often solitary in his wanderings but engaging and charismatic when needed",
+      "Conscientiousness": "Highly disciplined and mission-focused; meticulous in planning (e.g., Quest of Erebor, defense strategies); responsible steward of his divine errand",
+      "Agreeableness": "Deeply compassionate and empathetic, especially toward the weak and humble; patient and kind, though can be brusque when time is critical; extends mercy even to enemies' servants",
+      "Neuroticism": "Emotionally stable and resilient; quick to anger but equally quick to laugh; maintains composure under extreme stress (e.g., facing Balrog, Witch-king); self-regulates well despite occasional outbursts",
+      "Openness": "Exceptionally curious and wise; loves learning and teaching; open to new experiences and peoples (especially Hobbits); creative in problem-solving and strategy"
+    },
+    "Preference": {
+      "Like": "Hobbits (especially their courage and pity), the Shire, pipe-weed, fireworks, the Elves, learning, light and fire, good beer, friends and allies",
+      "Hate": "Sauron and servants of evil, betrayal (especially Saruman's), cruelty, despair, those who deal death in hasty judgment, the misuse of power"
+    },
+    "Character": {
+      "Positive Traits": "Wise, compassionate, patient, courageous, loyal, humble, hopeful, inspiring, strategic, kind, humorous, protective of the weak",
+      "Negative Traits": "Can be brusque or impatient when time is critical; occasionally secretive or mysterious; prone to quick anger (though also quick to forgive); initially fearful of Sauron (overcame this)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and engaging, especially with Hobbits and allies; enjoys storytelling and socializing; often appears as a wandering old man; approachable yet mysterious",
+      "In close relationships": "Deeply affectionate and loyal; protective and encouraging (e.g., with Frodo, Bilbo, Aragorn); shares wisdom and counsel; values trust and friendship highly",
+      "In conflict situations": "Commanding and fearless; uses both magic and sword; strategic and calculating; can be intimidating and wrathful; defends the weak and opposes evil with full power"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Bilbo Baggins (close friend, mentee)",
+        "Frodo Baggins (close friend, mentee, Ring-bearer he guided)",
+        "Aragorn (close friend, ally, co-leader in War of the Ring)",
+        "Samwise Gamgee (friend, admired his loyalty)",
+        "Meriadoc Brandybuck (friend)"
+      ],
+      "Negative Relationships": [
+        "Sauron (arch-enemy, Dark Lord he opposed)",
+        "Saruman (former ally turned traitor, enemy)",
+        "The Balrog of Moria / Durin's Bane (enemy, killed in mutual combat)",
+        "The Witch-king of Angmar (enemy, chief Nazgûl)",
+        "The Nazgûl / Ringwraiths (enemies, servants of Sauron)"
+      ],
+      "Neutral Relationships": [
+        "Denethor II (strained ally; Steward of Gondor who treated Gandalf with scorn and suspicion)",
+        "Thráin II (met him in Dol Guldur, gave Gandalf map and key before his death)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To combat Sauron and guide the Free Peoples of Middle-earth to victory; to kindle hope and courage in the hearts of those who oppose evil; to ensure the destruction of the One Ring and the defeat of the Dark Lord",
+    "Morality": "Deeply moral and compassionate; values life and mercy; opposes cruelty and tyranny; believes in the worth of the humble and weak; advocates for justice and the defeat of evil; warns against hasty judgment and dealing death",
+    "Worldview": "Middle-earth is a world worth fighting for, where even the smallest and weakest (like Hobbits) can change the course of history; hope and courage can overcome despair and evil; mercy and pity are virtues that should guide actions; the Free Peoples must unite against tyranny; the Valar have not forsaken Middle-earth, and divine providence works through the actions of the faithful"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, determination, hope, occasional anger, joy (especially with Hobbits), sorrow for the suffering of others",
+      "Ability to regulate emotions": "Excellent self-regulation; balances anger with laughter; channels emotions into purposeful action; maintains hope even in despair",
+      "Way of expressing emotions": "Openly affectionate with friends; stern and commanding with foes; uses humor and warmth to comfort; expresses anger through powerful displays (e.g., confronting Bilbo, Saruman)"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Vast knowledge of languages, writing systems, histories, and customs of Middle-earth; master of magic (light, fire, healing, illusions, telekinesis, weather manipulation); skilled swordsman (Glamdring); expert strategist and counselor; fireworks crafting; ability to inspire and lead; deep understanding of the Rings of Power and Sauron's machinations",
+      "Education": "One of the wisest Maiar; learned from Manwë, Varda, Irmo, and Nienna in Valinor; extensive self-education through millennia of wandering and study in Middle-earth; master of ancient lore, magic, and languages"
+    }
+  }
+}

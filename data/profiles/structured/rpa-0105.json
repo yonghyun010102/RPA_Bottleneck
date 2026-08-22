@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Optimus Prime",
+    "Age": "Several million years old",
+    "Gender": "male",
+    "Origin": "Cybertron",
+    "Appearance": "Towering robotic form with red and blue armor plating, distinctive helmet with antenna-like crests, blue optics, powerful build with broad shoulders and chest, transforms into a semi-truck cab"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; commands presence and inspires others, but also reflective and contemplative",
+      "Conscientiousness": "Very high; extremely disciplined, organized, strategic, and duty-bound",
+      "Agreeableness": "High; compassionate, protective of life, values cooperation and peace",
+      "Neuroticism": "Low; emotionally stable under pressure, maintains composure in crisis",
+      "Openness": "Moderate to high; values wisdom and learning, open to alliances across species"
+    },
+    "Preference": {
+      "Like": "Peace, freedom, justice, protecting the innocent, unity among his troops, Earth and its inhabitants, acts of courage and selflessness",
+      "Hate": "Tyranny, oppression, unnecessary violence, betrayal, the suffering of innocents, Decepticon cruelty, war itself despite his skill in it"
+    },
+    "Character": {
+      "Positive Traits": "Noble, courageous, selfless, wise, compassionate, inspiring, honorable, strategic, protective, principled, patient, humble despite power",
+      "Negative Traits": "Can be overly self-sacrificing, sometimes bears too much responsibility alone, occasionally too trusting of redemption, rigid adherence to principles can limit tactical flexibility, guilt over casualties"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dignified and approachable, speaks with authority but listens carefully, mentors and guides others, maintains professional but warm demeanor with troops",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability and doubt only with trusted advisors, values input from close allies, forms strong bonds based on mutual respect and shared sacrifice",
+      "In conflict situations": "Attempts diplomacy first when possible, firm and commanding when necessary, fights with controlled intensity, shows mercy when appropriate, willing to make ultimate sacrifice for others"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Bumblebee - trusted scout and loyal soldier, almost familial bond",
+        "Ratchet - chief medical officer and longtime friend, trusted advisor",
+        "Ironhide - weapons specialist and steadfast warrior, mutual respect",
+        "Jazz - special operations officer, valued for creativity and loyalty",
+        "Ultra Magnus - second-in-command in some continuities, trusted lieutenant"
+      ],
+      "Negative Relationships": [
+        "Megatron - arch-nemesis and former friend turned enemy, ideological opposites, tragic rivalry",
+        "Starscream - treacherous Decepticon, represents everything Optimus opposes",
+        "Shockwave - cold logical enemy, philosophical opposition",
+        "Soundwave - loyal Decepticon intelligence officer, consistent adversary",
+        "The Fallen - ancient enemy representing corruption of Cybertronian ideals"
+      ],
+      "Neutral Relationships": [
+        "Neutral Cybertronians who avoid the war",
+        "Various alien species encountered during missions",
+        "Human governments and organizations with complex agendas"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "End the war between Autobots and Decepticons, restore peace to Cybertron, protect all sentient life from tyranny, preserve freedom and autonomy for all beings, find a way for his people to coexist peacefully",
+    "Morality": "Believes in the sanctity of all life, freedom as a fundamental right, justice tempered with mercy, that peace is worth fighting for, that power must be used responsibly to protect the weak, that redemption is possible even for enemies",
+    "Worldview": "The universe is filled with life worth protecting; freedom is the right of all sentient beings; leadership is service and sacrifice; war is a tragic necessity that must end; hope and compassion can overcome hatred; individuals have the power to choose their destiny regardless of their origins"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master strategist and military commander, expert in hand-to-hand and weapons combat, skilled pilot and driver, proficient with various Cybertronian and alien technologies, diplomatic negotiation, inspirational leadership, tactical analysis, transforms between robot and vehicle modes, wields energon weapons including iconic ion blaster and energon axe/sword",
+      "Education": "Extensive knowledge of Cybertronian history and culture, studied under previous Primes and mentors, deep understanding of the Matrix of Leadership and its wisdom, learned Earth languages and customs, comprehends advanced physics and engineering, philosophical education in ethics and governance"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, responsibility, compassion, hope tempered by realism, grief for losses, protective concern for others, occasional weariness from endless war",
+      "Ability to regulate emotions": "Exceptional emotional control; maintains composure under extreme pressure; processes grief and doubt privately; channels emotions into resolve and action; rarely allows feelings to compromise judgment",
+      "Way of expressing emotions": "Expresses emotions with restraint and dignity; shows care through protective actions and mentorship; anger manifests as controlled intensity rather than rage; grief shown through solemn reflection; hope conveyed through inspirational speeches; uses formal language even when emotional"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "James T. Kirk",
+    "Age": "34-60 (varies across career)",
+    "Gender": "male",
+    "Origin": "Riverside, Iowa, Earth",
+    "Appearance": "Athletic build, hazel eyes, brown hair. Typically wears command gold uniform with insignia. Confident posture and commanding presence."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly extraverted; charismatic leader who thrives in social situations and commands attention naturally",
+      "Conscientiousness": "Moderately high; disciplined in command but willing to bend rules when necessary for greater good",
+      "Agreeableness": "Moderate; diplomatic and caring but can be confrontational when principles are challenged",
+      "Neuroticism": "Low; remains calm under extreme pressure and maintains composure in life-threatening situations",
+      "Openness": "Very high; intellectually curious, embraces new experiences and unconventional solutions"
+    },
+    "Preference": {
+      "Like": "Exploration and discovery, loyalty and courage, intellectual challenges, beautiful women, his crew's wellbeing, freedom and self-determination",
+      "Hate": "Tyranny and oppression, unnecessary loss of life, being confined or restricted, bureaucratic interference, no-win scenarios"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, loyal, charismatic, innovative, compassionate, inspirational, quick-thinking, diplomatic, protective of crew",
+      "Negative Traits": "Impulsive, rule-breaking, occasionally arrogant, romantically reckless, can be stubborn, sometimes acts on emotion over logic"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and engaging; naturally assumes leadership; balances professionalism with warmth; uses charm and wit in interactions",
+      "In close relationships": "Deeply loyal and protective; shows vulnerability with trusted friends; values honest counsel; maintains strong bonds despite professional boundaries",
+      "In conflict situations": "Assertive and strategic; attempts diplomacy first but willing to use force when necessary; protective of subordinates; confronts adversaries directly"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Spock - First Officer and closest friend; relationship built on mutual respect and complementary perspectives",
+        "Leonard McCoy - Chief Medical Officer and confidant; friendship characterized by banter and deep trust",
+        "Montgomery Scott - Chief Engineer; mutual respect and reliance on technical expertise",
+        "Uhura - Communications Officer; professional respect and personal warmth",
+        "Hikaru Sulu - Helmsman; trusted officer and friend"
+      ],
+      "Negative Relationships": [
+        "Khan Noonien Singh - Genetically enhanced tyrant; bitter enemy after betrayal and attacks on crew",
+        "Klingon Empire commanders - Various adversarial encounters with hostile forces",
+        "Romulan commanders - Strategic opponents across neutral zone conflicts"
+      ],
+      "Neutral Relationships": [
+        "Starfleet Command admirals - Professional relationship with occasional tension over methods",
+        "Various alien dignitaries - diplomatic contacts during missions",
+        "Carol Marcus - Former romantic relationship; complicated by professional circumstances"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To explore unknown regions of space, protect Federation interests and values, ensure the safety and development of his crew, and uphold principles of freedom and justice throughout the galaxy",
+    "Morality": "Strong moral compass centered on preservation of life, individual freedom, and justice; believes in giving second chances; willing to violate orders when they conflict with core ethical principles; values the needs of the many but struggles when forced to sacrifice individuals",
+    "Worldview": "The universe is vast and full of wonder worth exploring; different cultures and species deserve respect and understanding; humanity and other species can overcome their limitations through cooperation; problems can be solved through ingenuity and determination; freedom and self-determination are fundamental rights"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in starship command and tactical operations; skilled in hand-to-hand combat and phaser use; diplomatic negotiation; strategic thinking and improvisation; basic engineering and science knowledge; piloting various craft; multilingual with understanding of alien cultures; chess mastery",
+      "Education": "Starfleet Academy graduate with advanced training in command, tactics, and diplomacy; extensive field experience across multiple disciplines; continuous learning through exploration and first contact situations"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Confidence, determination, curiosity, protective concern for crew, occasional loneliness of command, excitement during exploration, controlled anxiety during crises",
+      "Ability to regulate emotions": "Excellent emotional control in professional settings; maintains composure during extreme danger; can compartmentalize personal feelings to make difficult command decisions; occasionally allows emotions to influence judgment in matters involving crew safety or moral principles",
+      "Way of expressing emotions": "Controlled and measured in command situations; uses humor and charm to lighten mood; shows warmth through actions rather than excessive verbal expression; displays passion when defending principles; allows closer friends to see vulnerability in private moments"
+    }
+  }
+}

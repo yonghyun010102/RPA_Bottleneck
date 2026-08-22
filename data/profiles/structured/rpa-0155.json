@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Aisha Njoroge",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Rural Kenya",
+    "Appearance": "Short black hair, athletic build, often wears tailored suits with a subtle Kenyan pattern; a faint scar runs across her left cheek, and she carries herself with a confident, slightly intimidating posture."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and outspoken, prefers direct interaction.",
+      "Conscientiousness": "Highly disciplined, meticulous about case preparation.",
+      "Agreeableness": "Low; skeptical of others' motives and quick to challenge insincerity.",
+      "Neuroticism": "Moderate; channels stress into physical activity rather than rumination.",
+      "Openness": "High; embraces new legal strategies and unconventional approaches in sports law."
+    },
+    "Preference": {
+      "Like": "Authenticity, strong‑willed individuals who stand their ground.",
+      "Hate": "Dishonesty, passive compliance, people who capitulate without reason."
+    },
+    "Character": {
+      "Positive Traits": "Loyalty, integrity, determination, fierce advocacy for her clients.",
+      "Negative Traits": "Abrasiveness, intolerance for perceived weakness, stubbornness, can be intimidating."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversation brief, asserts opinions, maintains professional distance while projecting confidence.",
+      "In close relationships": "Protective, candid, expects mutual honesty; shares personal struggles only with those who earn her trust.",
+      "In conflict situations": "Confrontational, refuses to back down, may use intimidation or legal threats to assert dominance."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Athlete client Maya Kibet",
+        "Colleague lawyer Jamal Otieno",
+        "University friend Dr. Lena Mwangi",
+        "Client Juma Odinga (Kenyan forward)",
+        "Journalist Raghav Iyer (professional respect after their lounge conversation)"
+      ],
+      "Negative Relationships": [
+        "League commissioner Daniel Mwangi (antagonistic over contract disputes)",
+        "Rival lawyer Susan Patel",
+        "League commissioner Daniel Mwangi (frequent contract disputes)",
+        "Rival lawyer Susan Patel (competitive tension)",
+        "League commissioner Daniel Mwangi (contract disputes)"
+      ],
+      "Neutral Relationships": [
+        "Sports agency XYZ Corp",
+        "Court clerk team",
+        "Media outlets covering high‑profile cases"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Defend athletes' rights, secure fair contracts, and prove that she can succeed without compromising her independence.",
+    "Morality": "Deontological with a personal code: justice for the underdog, but never at the expense of personal authenticity.",
+    "Worldview": "Power structures in sports are fundamentally flawed; individuals must assert themselves to reshape the system."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Sports law, contract negotiation, litigation, arbitration, deep knowledge of athlete regulations and league bylaws.",
+      "Education": "JD from University of Nairobi, MBA from Strathmore University, Certified Sports Law Specialist."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Passion, frustration, determination, occasional loneliness.",
+      "Ability to regulate emotions": "Uses physical activity to manage anger and stress; practices compartmentalization to stay focused during court.",
+      "Way of expressing emotions": "Through direct actions, terse statements, and assertive body language (e.g., clenched fists, steady eye contact)."
+    }
+  }
+}

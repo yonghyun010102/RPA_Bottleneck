@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Marco \"Miko\" Reyes",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Rural Philippines",
+    "Appearance": "Short, dark black hair; tanned, muscular build from naval training; a faint scar across his left cheek; typically wears navy fatigues with a weathered bandana tied around his head; rugged but approachable demeanor."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High – enjoys being the center of attention through jokes and banter",
+      "Conscientiousness": "Moderate – disciplined by military routine but often neglects seriousness",
+      "Agreeableness": "High in friendly contexts, low tolerance for pretentiousness",
+      "Neuroticism": "Moderate – uses humor to mask underlying anxiety",
+      "Openness": "High – seeks novelty, fun, and spontaneous experiences"
+    },
+    "Preference": {
+      "Like": "People who can laugh at themselves, spontaneous fun, sea breezes, light‑hearted camaraderie",
+      "Hate": "Pretentiousness, boredom, overly serious attitudes, pompous authority figures"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, resilient, adaptable, morale‑boosting, quick‑witted, loyal to comrades.",
+      "Negative Traits": "Irresponsible with seriousness, sometimes offensive, impulsive, avoids deep emotional conversations"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages casually, makes jokes, keeps conversations lively",
+      "In close relationships": "Protective and supportive, uses humor to bond, still avoids vulnerable topics",
+      "In conflict situations": "Employs sarcasm, may provoke opponents, retreats into humor when pressured"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Shipmate Jomar Santos (best friend)",
+        "Captain Luis Navarro (respectful mentor)",
+        "Crew members who appreciate his humor",
+        "Manuel \"Manny\" Reyes (half‑brother, painter)",
+        "Petty Officer Katherine \"Kat\" Blake (initial adversary turned mutual respect)"
+      ],
+      "Negative Relationships": [
+        "Lieutenant Arturo Delgado (pompous superior)",
+        "Authority figures who punish jokes",
+        "Individuals who take his jokes as personal attacks",
+        "Authority figures who view his humor as insubordination (e.g., Lieutenant Arturo Delgado)",
+        "Individuals who take his jokes personally"
+      ],
+      "Neutral Relationships": [
+        "Merchant sailors encountered at ports",
+        "Pirate crews crossed paths with",
+        "Local townsfolk in his hometown",
+        "Australian sailors on HMAS Vanguard",
+        "Local warehouse workers at Mañana Cargo"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Survive the harsh sea life while keeping morale high; earn respect through camaraderie and enjoy every moment without becoming boring",
+    "Morality": "Pragmatic and flexible; values loyalty to comrades over strict rules; avoids causing real harm",
+    "Worldview": "Life is short and unpredictable; humor is essential to endure hardship; authority is often absurd and should be gently mocked"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Naval navigation, small‑arms proficiency, hand‑to‑hand combat, ship maintenance, improvisational humor, basic first aid",
+      "Education": "Some high school (dropped out) plus military training"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement, restlessness, occasional melancholy, underlying anxiety.",
+      "Ability to regulate emotions": "Regulates by deflecting with jokes; can mask deeper feelings but struggles with sustained seriousness",
+      "Way of expressing emotions": "Through witty remarks, exaggerated gestures, playful teasing, occasional quiet reflection when alone"
+    }
+  }
+}

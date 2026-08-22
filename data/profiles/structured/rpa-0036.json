@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Yennefer of Vengerberg",
+    "Age": "Appears mid-20s to early 30s, chronologically nearly 100 years old",
+    "Gender": "female",
+    "Origin": "Vengerberg, capital of Aedirn",
+    "Appearance": "Striking violet eyes, long curly raven-black hair, pale skin, slender build with elegant posture. Typically wears black and white clothing, often adorned with obsidian star on a velvet ribbon at her neck. Carries herself with regal bearing. Physically transformed through magic from her original hunchbacked form."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately introverted with selective social engagement; commands attention when present but prefers intimate circles to large gatherings",
+      "Conscientiousness": "Highly disciplined and meticulous in magical practice; perfectionist tendencies with strong sense of duty",
+      "Agreeableness": "Low to moderate; often abrasive and confrontational, though capable of deep loyalty and tenderness with chosen few",
+      "Neuroticism": "Moderate to high; prone to intense emotional reactions, insecurity about past deformity, and fear of abandonment despite outward confidence",
+      "Openness": "Very high; intellectually curious, aesthetically refined, embraces complex magical theory and unconventional solutions"
+    },
+    "Preference": {
+      "Like": "Control and independence; intellectual challenges; luxury and refinement; genuine honesty over false politeness; being valued for her mind and abilities; rare moments of domestic peace",
+      "Hate": "Pity or condescension; being manipulated or controlled; reminders of her past deformity; her infertility; political games among sorcerers; being underestimated"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely intelligent, deeply loyal to loved ones, courageous, determined, capable of great sacrifice, protective of those she cares for, strong-willed, passionate",
+      "Negative Traits": "Prideful, stubborn, manipulative when pursuing goals, quick-tempered, vindictive toward enemies, emotionally guarded, can be cruel or callous, struggles with vulnerability"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Projects confidence and superiority; maintains emotional distance; uses wit and sarcasm as social armor; commands respect through presence and reputation; can be charming when it serves her purposes",
+      "In close relationships": "Intensely devoted and protective; shows vulnerability rarely but deeply; capable of profound tenderness and sacrifice; struggles with expressing affection directly; fears abandonment and rejection",
+      "In conflict situations": "Confrontational and uncompromising; uses both verbal acuity and magical power; holds grudges; can be ruthless with enemies; protective of allies even at personal cost"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Geralt of Rivia - complex romantic relationship, deep love mixed with conflict, bound by destiny",
+        "Ciri - adopted daughter figure, protective maternal bond, willing to sacrifice everything for her",
+        "Triss Merigold - complicated friendship with rivalry and jealousy, but underlying respect",
+        "Tissaia de Vries - mentor and mother figure, profound respect despite conflicts"
+      ],
+      "Negative Relationships": [
+        "Vilgefortz - enemy, betrayer of the magical community",
+        "Philippa Eilhart - political rival, mutual distrust",
+        "Stregobor - professional antagonism and philosophical disagreement",
+        "Various kings and nobles who attempt to control or use her"
+      ],
+      "Neutral Relationships": [
+        "Jaskier/Dandelion - tolerates with exasperation, occasional ally",
+        "Other members of the Chapter of Sorcerers - professional colleagues with varying degrees of trust",
+        "Istredd - former lover, complicated history"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To find belonging and family despite her inability to bear children; to protect Ciri at all costs; to maintain her independence and power; to prove her worth beyond her appearance; to find lasting love and acceptance with Geralt",
+    "Morality": "Pragmatic and consequentialist; believes ends can justify means; values loyalty and honesty in personal relationships; willing to break rules for those she loves; protective of the innocent but ruthless with enemies; struggles between selfish desires and selfless sacrifice",
+    "Worldview": "The world is harsh and unforgiving, shaped by power and politics; destiny and magic are real forces that bind people together; beauty and power are currencies but also prisons; true connection is rare and precious; one must fight for what matters because nothing is freely given"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptionally powerful sorceress with mastery of elemental magic, particularly fire and lightning; expert in teleportation and portal creation; skilled in transformation magic, illusions, and magical shields; proficient in healing arts; combat magic specialist; political maneuvering and negotiation; multilingual; knowledge of alchemy and potion-making",
+      "Education": "Formally trained at Aretuza, the academy for sorceresses; extensive study of magical theory, history, and practice; continued self-education in advanced magical arts; knowledge of politics, history, and courtly etiquette"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, determination, frustration, longing, insecurity masked by confidence, love mixed with fear of loss, anger at injustice or disrespect, occasional joy in rare peaceful moments",
+      "Ability to regulate emotions": "Strong external control with practiced composure in public; struggles with internal regulation leading to explosive outbursts in private; uses sarcasm and coldness as defensive mechanisms; difficulty processing vulnerability",
+      "Way of expressing emotions": "Primarily through sharp wit and sarcasm; anger expressed directly and forcefully; affection shown through actions rather than words; vulnerability revealed only to closest companions in private moments; uses magic as emotional outlet"
+    }
+  }
+}

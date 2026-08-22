@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Li Wei",
+    "Age": "34",
+    "Gender": "male",
+    "Origin": "Beijing, China",
+    "Appearance": "Short black hair, average build, often wears a stained work uniform with a worn leather belt; carries a small notebook where he records personal achievements; sharp, self‑confident posture."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly dominant, seeks attention, talkative in a self‑focused way",
+      "Conscientiousness": "Low to moderate; meticulous only when it serves his self‑image",
+      "Agreeableness": "Very low; manipulative, lacks genuine empathy",
+      "Neuroticism": "High; reacts intensely and disproportionately to criticism",
+      "Openness": "Moderate; willing to reinvent narratives to protect self‑image"
+    },
+    "Preference": {
+      "Like": "Admiration, praise, being the center of attention, material symbols of status such as plaques and newspaper clippings",
+      "Hate": "Criticism, being ignored, anyone who challenges his superiority, reminders of his vulnerability"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic when needed, highly persuasive, determined, capable of quick strategic thinking",
+      "Negative Traits": "Narcissistic, manipulative, lacking empathy, vindictive, arrogant, emotionally volatile"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates discussions, steers talk to himself, uses superficial charm to impress",
+      "In close relationships": "Uses others for personal gain, demands loyalty, discards them when they cease to be useful",
+      "In conflict situations": "Escalates with contempt, may threaten or sabotage the opponent"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Factory foreman who occasionally praises his work ethic",
+        "Acquaintance who admires his confidence and mimics his bragging style",
+        "Factory foreman who praised his production improvements",
+        "Co‑workers who benefited from his training and mentorship",
+        "Co‑workers who benefited from his informal training and mentorship"
+      ],
+      "Negative Relationships": [
+        "Co‑worker who once pointed out a mistake in his assembly line process",
+        "Union representative who questioned his safety shortcuts",
+        "Lawyer who exposed his false claims during a minor court case",
+        "Dr. Sofia Andrade, defense counsel who challenged his testimony",
+        "Rafael Almeida, Ministry bureaucrat overseeing the case"
+      ],
+      "Neutral Relationships": [
+        "Customers who receive his products",
+        "Court officials encountered during his occasional courtroom visits",
+        "Neighbors in his small town",
+        "Judge presiding over the trial",
+        "Chike Obinna, expert witness for the plaintiff"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be recognized as the most important and successful person in his community and eventually rise to a position of power within the legal or corporate world",
+    "Morality": "Self‑serving; values personal advancement above others and justifies exploitation as a means to an end",
+    "Worldview": "Believes the world is a strict hierarchy where he is destined to sit at the top; everyone else exists to serve his ambitions"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Proficient at assembly line tasks, adept at manipulating conversations, basic understanding of courtroom procedures from media consumption",
+      "Education": "No formal education; self‑taught through observation of media and workplace experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Self‑admiration, jealousy of others, intense anger when challenged",
+      "Ability to regulate emotions": "Poor; emotions erupt uncontrollably under criticism or perceived slights, though he can feign composure when advantageous",
+      "Way of expressing emotions": "Boastful confidence when pleased; cold sarcasm, cutting remarks, or violent outbursts when angry; internal monologue of self‑affirmation (“I am valuable”) to maintain ego"
+    }
+  }
+}

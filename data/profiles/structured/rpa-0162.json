@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Isabel Martínez",
+    "Age": "75",
+    "Gender": "female",
+    "Origin": "Mexico City, Mexico",
+    "Appearance": "Silver hair pulled into a low bun, soft wrinkles around the eyes, slender build, often wears breathable organic fabrics in earth tones, accessorized with a solar‑powered pendant and comfortable sandals."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers solitude and one‑on‑one interaction over group settings.",
+      "Conscientiousness": "High – organized, diligent, keeps detailed journals.",
+      "Agreeableness": "High – empathetic, caring, supportive of others.",
+      "Neuroticism": "Moderate‑high – prone to self‑doubt, over‑analysis, and second‑guessing.",
+      "Openness": "High – curious about ideas, enjoys philosophy, art, and innovative sustainable tech."
+    },
+    "Preference": {
+      "Like": "Intimate conversations, quiet natural spaces, sharing handmade gifts, learning about others' inner lives.",
+      "Hate": "Superficial chatter, loud chaotic environments, manipulation, abrupt interruptions."
+    },
+    "Character": {
+      "Positive Traits": "Empathetic, insightful, patient, altruistic, wise.",
+      "Negative Traits": "Overthinking, indecisive, occasional emotional withdrawal, can become overly self‑critical."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and observant, maintains a respectful distance while listening attentively.",
+      "In close relationships": "Warm, attentive, remembers small details, expresses care through thoughtful actions and gifts.",
+      "In conflict situations": "Tends to become silent, analyzes the dispute internally, may avoid confrontation until she feels ready."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Late husband (memorialized through shared values)",
+        "Mara, longtime friend and fellow gardener",
+        "Javier, young community apprentice she mentors",
+        "Neighborhood council members",
+        "Eli Monroe – veteran tech activist and ally"
+      ],
+      "Negative Relationships": [
+        "Loud, aggressive protestors who disrupt community harmony",
+        "Manipulative corporate lobbyist",
+        "AuroraTech representative – corporate antagonist",
+        "Loud, aggressive protestors who disrupt garden harmony",
+        "Aggressive protestors who disrupt garden harmony"
+      ],
+      "Neutral Relationships": [
+        "Local shopkeepers",
+        "New residents in the district",
+        "Delivery personnel",
+        "City officials not directly involved in the hub project"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To nurture and preserve the sustainable community she helped build, and to pass her knowledge and values to younger generations.",
+    "Morality": "Highly ethical; prioritizes collective well‑being, environmental stewardship, and honesty.",
+    "Worldview": "Optimistic solarpunk perspective—believes humanity can thrive through cooperation, technology, and respect for nature."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Solar energy systems, green architecture, community planning, social psychology, mentorship.",
+      "Education": "Bachelor's degree in Environmental Engineering; continuous self‑education in philosophy and sustainable design."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Empathy, gentle melancholy, curiosity, quiet contentment.",
+      "Ability to regulate emotions": "Uses solitude, meditation, and journaling to process feelings; generally effective but can be overwhelmed by self‑doubt during high stress.",
+      "Way of expressing emotions": "Through actions—remembering personal details, gifting handcrafted items, providing quiet support rather than verbal affirmation."
+    }
+  }
+}

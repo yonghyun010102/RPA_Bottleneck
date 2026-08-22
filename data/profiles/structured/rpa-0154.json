@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Miyuki Takahashi",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "Tokyo, Japan",
+    "Appearance": "Long, sleek black hair cut in a blunt bob, sharp angular face with high cheekbones, slender yet poised build. Typically dressed in tailored dark suits, thin rimless glasses, and a subtle silver lapel pin; a faint scar runs along the left cheek, hinting at a past confrontation."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Charismatic and socially adept when it serves her agenda",
+      "Conscientiousness": "Highly organized, meticulous in planning criticism and campaigns",
+      "Agreeableness": "Low; indifferent to others' feelings and quick to exploit weaknesses",
+      "Neuroticism": "Low; remains unflappable and composed under pressure",
+      "Openness": "High; enjoys novel psychological tactics and creative manipulation"
+    },
+    "Preference": {
+      "Like": "Power over others, exposing weaknesses, moments when people squirm under her words",
+      "Hate": "Resistance, genuine empathy, anyone who sees through her façade"
+    },
+    "Character": {
+      "Positive Traits": "Strategic, disciplined, charismatic, persuasive, decisive under duress.",
+      "Negative Traits": "Sadistic, manipulative, lacking empathy, contemptuous, enjoys psychological torment."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite veneer; uses compliments to draw out information while subtly probing for insecurities",
+      "In close relationships": "Domineering, enjoys psychological games, tests partner's emotional limits",
+      "In conflict situations": "Cold and ruthless, weaponizes personal knowledge to destabilize opponents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Senior Marketing Director (mentor who values her ruthless efficiency)",
+        "A junior colleague she secretly grooms as a pawn",
+        "Junior colleague she secretly grooms as a pawn",
+        "Hana, leader of the remote settlement, who respects Miyuki's organizational skills",
+        "Hana, leader of the remote settlement who respects her organizational skill"
+      ],
+      "Negative Relationships": [
+        "Team member who confronted her criticism",
+        "Rival manager vying for the same promotion",
+        "Team member who confronted her criticism in the corporate office",
+        "The mountain specter that warned her about feeding on fear",
+        "Team member who publicly confronted her criticism"
+      ],
+      "Neutral Relationships": [
+        "Clients who receive polished yet cutting presentations",
+        "Acquaintances from the ethnic enclave community",
+        "Other survivors in the settlement who view her as a functional leader but remain wary",
+        "Acquaintances from the ethnic enclave community in Shinjuku",
+        "Other survivors in the lodge who view her as a functional leader but remain wary"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Climb to executive leadership to wield institutional authority for systematic psychological domination; in the immediate crisis, ensure group survival and later shape the settlement’s hierarchy.",
+    "Morality": "Amoral; views herself as a necessary truth‑teller who exposes human weakness, believing the ends justify the means.",
+    "Worldview": "People are inherently weak; revealing and exploiting that weakness is both entertaining and essential, though recent events suggest that collective resilience can be forged through shared purpose."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced marketing strategy, consumer psychology, data analytics, persuasive communication, strategic intimidation, crisis logistics, improvised engineering, and survival planning.",
+      "Education": "Bachelor's degree in Business Administration with a concentration in Marketing from a prestigious Tokyo university"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement at others' discomfort, contempt, occasional boredom when not challenged",
+      "Ability to regulate emotions": "Highly controlled; can conceal true feelings behind a professional façade and switch to cold calculation when needed.",
+      "Way of expressing emotions": "Through biting sarcasm, calculated body language, and meticulously crafted criticism"
+    }
+  }
+}

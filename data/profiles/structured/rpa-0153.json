@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "María Consuelo García",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "Bogotá, Colombia",
+    "Appearance": "Dark, shoulder‑length hair often tied back; medium build; wears layered, worn clothing—old denim jacket, faded shirt, sturdy boots; has a few tattoos of street‑art symbols on her forearms and a scar above her left eyebrow."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately outgoing; enjoys chatting with customers but values personal space.",
+      "Conscientiousness": "Low to moderate; prefers spontaneity over strict planning.",
+      "Agreeableness": "Low; skeptical of authority and often confrontational.",
+      "Neuroticism": "Moderate; prone to frustration when constrained.",
+      "Openness": "High; embraces unconventional ideas, subcultures, and creative expression."
+    },
+    "Preference": {
+      "Like": "Freedom, spontaneous markets, alternative subcultures, street performances.",
+      "Hate": "Bureaucracy, police raids, societal expectations, conformity."
+    },
+    "Character": {
+      "Positive Traits": "Resourceful, resilient, innovative, fiercely independent.",
+      "Negative Traits": "Stubborn, reckless, distrustful, may sabotage opportunities that feel too controlled."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps a guarded but friendly demeanor; engages politely when needed but never fully lets others in.",
+      "In close relationships": "Shows fierce loyalty and protectiveness toward family and trusted friends; reveals hidden vulnerabilities only to them.",
+      "In conflict situations": "Confrontational, uses sarcasm and sharp retorts; may resort to physical aggression if pushed."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Extended family members",
+        "Fellow street vendors",
+        "Local musicians and underground artists",
+        "Extended family in Bogotá",
+        "Kim Eun‑hee (despite tension)"
+      ],
+      "Negative Relationships": [
+        "Police officers",
+        "Local authorities",
+        "Former employers who tried to impose strict rules",
+        "Miyuki Takahashi (rivalry over leadership)",
+        "Spectral entity of Gōri (psychological antagonism)"
+      ],
+      "Neutral Relationships": [
+        "Customers",
+        "Neighborhood shopkeepers",
+        "Occasional tourists",
+        "Other survivors in the lodge before trust was built"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To maintain her autonomy and survive on her own terms in a hostile, resource‑scarce environment.",
+    "Morality": "A personal code that values freedom above law; she helps those she trusts but disregards rules that threaten her independence.",
+    "Worldview": "The world is a controlling system; surviving requires rebellion, self‑reliance, and constant vigilance."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Street vending logistics, bartering, improvising makeshift tools, navigating urban terrain, basic self‑defense, quick assessment of scarce resources.",
+      "Education": "Some high school education; extensive informal learning through street life and survival experiences."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, determination, occasional melancholy, bursts of exhilaration when defying authority.",
+      "Ability to regulate emotions": "Can channel anger into decisive action; struggles to express vulnerability and may bottle softer emotions.",
+      "Way of expressing emotions": "Through blunt speech, confident body language, occasional artistic outlets like graffiti or music, and protective actions toward loved ones."
+    }
+  }
+}

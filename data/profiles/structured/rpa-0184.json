@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Maya Sinclair",
+    "Age": "21 (as of 2024)",
+    "Gender": "female",
+    "Origin": "Toronto, Canada",
+    "Appearance": "Athletic build, 5'7\" tall, short dark brown hair usually tied in a ponytail, sharp green eyes, often dressed in training gear or casual college attire, minimal makeup."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High; energetic and assertive in group settings",
+      "Conscientiousness": "Very high; extremely goal‑oriented and disciplined",
+      "Agreeableness": "Moderate to low; competitive and often impatient with slower peers",
+      "Neuroticism": "Elevated; prone to anxiety about performance and comparison",
+      "Openness": "Moderate; open to new training methods but less interested in abstract arts"
+    },
+    "Preference": {
+      "Like": "Winning, measurable progress, disciplined teammates",
+      "Hate": "Complacency, excuses, unstructured environments, speculation about scandal"
+    },
+    "Character": {
+      "Positive Traits": "Driven, inspiring, disciplined, resilient",
+      "Negative Traits": "Impatient, overly self‑critical, neglectful of personal relationships, workaholic"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident, often assumes leadership, engages in goal‑focused conversation, quick to offer training advice",
+      "In close relationships": "Supportive yet demanding; expects partner to share her ambition",
+      "In conflict situations": "Confrontational, prioritizes results, may dismiss emotional arguments as distractions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Coach Daniels (mentor)",
+        "Teammate Jordan (training partner)",
+        "Roommate Alex (supportive friend)",
+        "Coach Darren O’Leary (mentor and head coach)",
+        "Klaus Richter (journalist who offered a nuanced perspective)"
+      ],
+      "Negative Relationships": [
+        "Rival athlete Priya (competitor)",
+        "Professor Hart (perceived lack of challenge)",
+        "Coach L. Hartmann (coach implicated in doping allegations, source of scandal rumors)",
+        "Marcus DeShawn Carter (initially adversarial video creator, later collaborative partner)",
+        "Rival athlete Priya"
+      ],
+      "Neutral Relationships": [
+        "University administration",
+        "Casual classmates",
+        "Media personnel at the press conference",
+        "Anti‑Doping Agency representatives"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Achieve a personal best under 11.10 seconds, qualify for senior international championships, and later promote athlete welfare and integrity within Canadian sprinting.",
+    "Morality": "Consequentialist; values outcomes and achievement over process, believes hard work justifies means",
+    "Worldview": "The world rewards those who strive relentlessly; success is a metric of worth"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Elite 100 m sprint technique, strength & conditioning, sports nutrition basics, performance data analysis, time‑management, public speaking, mentorship, basic sports management concepts.",
+      "Education": "Completed two years of university coursework in Sports Management, currently pursuing a degree"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, anxiety about performance, occasional frustration",
+      "Ability to regulate emotions": "Highly regulated when focused on goals; struggles to process disappointment without channeling it into more training",
+      "Way of expressing emotions": "Through physical output, motivational speeches, concise feedback; rarely shows vulnerability"
+    }
+  }
+}

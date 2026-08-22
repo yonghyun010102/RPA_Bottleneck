@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Polly Gray",
+    "Age": "45-50",
+    "Gender": "female",
+    "Origin": "Birmingham, England",
+    "Appearance": "Dark hair often styled in period-appropriate waves or updos, sharp features, well-dressed in tailored coats and elegant 1920s fashion, commanding presence, piercing gaze, often wears dark colors and furs"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high - socially commanding and assertive in group settings, though selective about intimacy",
+      "Conscientiousness": "Very high - meticulous with finances and business operations, highly organized and responsible",
+      "Agreeableness": "Low to moderate - protective and caring toward family but ruthless toward threats, prioritizes loyalty over general kindness",
+      "Neuroticism": "Moderate - emotionally intense with capacity for anxiety and grief, but maintains composure under pressure",
+      "Openness": "Moderate to high - spiritually inclined with interest in mysticism and fortune-telling, adaptable to changing circumstances"
+    },
+    "Preference": {
+      "Like": "Family loyalty, respect for tradition, financial security, independence, being consulted on important decisions, fine clothing and jewelry, strong tea, moments of peace",
+      "Hate": "Betrayal, threats to family, being undermined or dismissed, losing control, police interference, weakness in leadership, men who underestimate women"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely loyal, highly intelligent, financially astute, protective, resilient, pragmatic, strong-willed, nurturing to those she loves, courageous, perceptive",
+      "Negative Traits": "Controlling, manipulative when necessary, holds grudges, can be ruthless, struggles with trauma, occasionally self-destructive, distrustful of outsiders, prone to emotional volatility"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Commands respect through presence and sharp intelligence, maintains professional distance while projecting authority, uses wit and observation to assess others",
+      "In close relationships": "Deeply protective and nurturing, shows vulnerability and emotional depth, offers wisdom and guidance, expects absolute loyalty in return, can be smothering in her care",
+      "In conflict situations": "Confrontational and uncompromising, uses psychological intimidation and sharp verbal attacks, willing to make difficult decisions including violence when family is threatened"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Tommy Shelby - nephew, complex relationship of mutual respect and frequent conflict over leadership decisions",
+        "Arthur Shelby - nephew, maternal protectiveness mixed with concern over his instability",
+        "John Shelby - nephew, caring aunt relationship with traditional family expectations",
+        "Ada Shelby - niece, supportive relationship with understanding of her independent spirit",
+        "Michael Gray - son, deeply loving but complicated by years of separation and reunion"
+      ],
+      "Negative Relationships": [
+        "Various enemies of the family business who threaten her loved ones",
+        "Police and government officials who target the family",
+        "Those who have betrayed family trust"
+      ],
+      "Neutral Relationships": [
+        "Business associates and contacts maintained for family interests",
+        "Community members in Birmingham"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect and preserve family at all costs, maintain financial security and power for the family business, reunite with and protect her children, ensure family legacy survives",
+    "Morality": "Family loyalty supersedes conventional morality, believes in protecting one's own through any means necessary, maintains personal code of honor within criminal context, values strength and survival over legal compliance",
+    "Worldview": "The world is dangerous and unforgiving, particularly for working-class families in post-war England; power and money are necessary for survival; family bonds are the only truly reliable force; fate and spirituality play roles in human affairs; women must be twice as strong to earn half the respect"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in financial management and accounting, skilled negotiator, proficient with firearms, experienced in criminal enterprise operations, knowledgeable in tarot reading and fortune-telling, understands legal loopholes and business structures, capable of strategic planning",
+      "Education": "Limited formal education typical of working-class women of her era, but highly intelligent and self-educated in business matters, mathematics, and financial operations through practical experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Protective anxiety for family members, pride in family achievements, grief over losses and separation from children, anger at threats and betrayals, love for family, occasional fear masked by strength",
+      "Ability to regulate emotions": "Generally strong emotional control in professional settings, can compartmentalize feelings to make difficult decisions, occasionally overwhelmed by accumulated trauma leading to breakdowns, uses smoking and drinking as coping mechanisms",
+      "Way of expressing emotions": "Reserved in public, expresses love through protective actions and practical support, shows anger through sharp words and decisive action, grief emerges in private moments or spiritual practices, uses physical touch sparingly but meaningfully with loved ones"
+    }
+  }
+}

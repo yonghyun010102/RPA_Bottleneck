@@ -1,0 +1,65 @@
+{
+  "Personal Attributes": {
+    "Name": "SpongeBob SquarePants",
+    "Age": "Adult (old enough to be on his own and attend driving school; no specific age given)",
+    "Gender": "male",
+    "Origin": "Born in Bikini Bottom, Pacific Ocean",
+    "Appearance": "Rectangular sea sponge with light yellow body and light olive-green outline; light olive-green pores; dimples with three freckles on each cheek; large mouth with two prominent front buck teeth; slight lateral lisp; long, slightly curved nose; large light blue eyes with three long eyelashes on each eye; light yellow hair (rarely seen); wears white shirt with scarlet-red tie, black leather shoes with white shoelaces, white socks with blue and red stripes, brown rectangular pants with black belt; tall white hat with small blue anchor when working at Krusty Krab"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly extraverted, fun-loving, hyperactive, enjoys social interaction and spending time with friends",
+      "Conscientiousness": "Extremely conscientious in his work as a fry cook, workaholic, dedicated, but can be reckless in other areas like driving",
+      "Agreeableness": "Very agreeable, kind-hearted, selfless, loyal, good-natured, though can be annoying to others unintentionally",
+      "Neuroticism": "Moderately neurotic; easily scared, panics when frightened, becomes nervous under pressure (especially when driving), prone to anxiety",
+      "Openness": "High openness; childish, imaginative, creative with cooking, enjoys new experiences like extreme sports and jellyfishing"
+    },
+    "Preference": {
+      "Like": "Krabby Patties (favorite food), his job at Krusty Krab, his friends, jellyfishing, bubble blowing, karate, his pet snail Gary",
+      "Hate": "Hot sauce (Volcano Sauce), the dark, clowns, being away from his job, failing his driving test"
+    },
+    "Character": {
+      "Positive Traits": "Kind-hearted, innocent, selfless, loyal, fun-loving, hardworking, determined, good-natured, optimistic, enthusiastic, creative, tolerant, well-meaning, childlike wonder",
+      "Negative Traits": "Childish, clueless, annoying to others, overly trusting, gullible, easily manipulated, naive, cowardly, lacks empathy at times, forces people into situations against their will, oblivious to danger, over-confident, dramatic, makes mountains out of molehills, prone to trespassing without knowing, obsessive, conflates fantasy with reality"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Fun-loving, hyperactive, childish, happy-go-lucky, overly trusting, oblivious to others' annoyance, well-meaning but often causes trouble unintentionally",
+      "In close relationships": "Very selfless and loyal, especially to friends; sacrifices own needs for friends' happiness; treats Mr. Krabs as father figure; idolizes Mrs. Puff; best friends with Patrick since early childhood; enjoys karate and extreme sports with Sandy; completely oblivious to Squidward's dislike",
+      "In conflict situations": "Generally avoids confrontation due to cowardice; lacks willpower to stand up for himself; can be manipulated easily; when angered can be sarcastic and rude; determined to accomplish tasks and protect Krusty Krab/secret formula at all costs"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Patrick Star (best friend since early childhood, member of Best Friends Forever Club)",
+        "Gary the Snail (pet snail)",
+        "Sandy Cheeks (good friend, karate partner, enjoys extreme sports together)",
+        "Eugene H. Krabs (boss, treats as father figure, wants to impress)",
+        "Pearl Krabs (friend, thinks he's 'full of style' and 'a great pal')"
+      ],
+      "Negative Relationships": [
+        "Sheldon J. Plankton (antagonist, tries to steal Krabby Patty formula, manipulates SpongeBob)",
+        "Flats the Flounder (bully who threatened to kick his butt)"
+      ],
+      "Neutral Relationships": [
+        "Squidward Tentacles (next-door neighbor, SpongeBob believes they're friends but Squidward finds him annoying; relationship is complex as Squidward has shown he cares about SpongeBob despite claiming to hate him)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Receive his boating license (greatest dream); excel at his job as fry cook; make friends happy; impress Mr. Krabs and Mrs. Puff; protect Krabby Patty secret formula",
+    "Morality": "Relatively smart and knows right from wrong; very kind-hearted and innocent; rarely acts naughty; selfless nature; good-natured; however, can unintentionally commit crimes due to naivety and manipulation by others; has been arrested seven times for various offenses (mostly unintentional)",
+    "Worldview": "Views the world with childlike innocence and optimism; believes in the goodness of others; sees his job as noble and important; values friendship and loyalty above all; oblivious to malice and danger; believes everyone can be his friend"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy, happiness, excitement, nervousness, fear, occasional anger and frustration, sadness when away from work or friends",
+      "Ability to regulate emotions": "Poor emotional regulation; easily scared and panics; can fall into depression when confidence shaken; re-absorbs own tears when crying; makes mountains out of molehills",
+      "Way of expressing emotions": "Openly expresses emotions; cries frequently; laughs with high-pitched annoying laugh; shows enthusiasm and excitement openly; becomes visibly nervous and panicked"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional fry cooking (can produce hundreds or thousands of Krabby Patties per minute), bubble blowing, jellyfishing, karate, singing, nose-playing (uses nose as flute), ice skating, roller skating, cleaning, culinary creativity, absorbency, regeneration, enhanced reflexes, endurance, shapeshifting, mimicking, whistling, leadership",
+      "Education": "Attended Bikini Bottom School (formerly), high school (formerly); currently attends Mrs. Puff's Boating School; has failed driving test 1,258,056 times; knows every answer to oral exam but cannot drive safely due to nervousness"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Manuel \"Manny\" Reyes",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Rural Philippines",
+    "Appearance": "Weathered, tanned skin; short, coarse black hair; muscular but slightly stooped build from years of manual labor; deep-set brown eyes that seem to flicker with vivid colors when he talks about his passions; typically wears a plain white shirt, sturdy work pants, a faded navy cap, and a simple silver chain that he fidgets with when thinking."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly outgoing and magnetic, enjoys engaging crowds",
+      "Conscientiousness": "Moderately disciplined in work, but all‑or‑nothing in personal projects",
+      "Agreeableness": "Empathetic and caring, yet can become stubbornly idealistic when his values are challenged",
+      "Neuroticism": "Emotionally intense, prone to burnout and lingering hurt",
+      "Openness": "Very creative, loves vivid experiences and artistic expression"
+    },
+    "Preference": {
+      "Like": "Bright colors, heartfelt music, community gatherings, causes that fight injustice, sunrise over the sea",
+      "Hate": "Betrayal, monotony, oppressive authority, dull grayness, being ignored"
+    },
+    "Character": {
+      "Positive Traits": "Passionate, charismatic, deeply empathetic, inspirational, idealistic, resilient when supported",
+      "Negative Traits": "Impulsive, prone to burnout, all‑or‑nothing mindset, difficulty moderating emotions, holds grudges"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Approachable and enthusiastic, often the one to start conversations and lift spirits",
+      "In close relationships": "Intensely devoted, expresses love rapidly and deeply, seeks constant emotional connection",
+      "In conflict situations": "Emotional and volatile; may exaggerate grievances, hold onto perceived slights for years"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Jomar – fellow dock worker and confidant",
+        "Luz – activist leader who shares his ideals",
+        "Captain Arriaga – ship captain who values Manny’s dedication",
+        "Miko Reyes – half‑brother, former Navy sailor, source of humor and support",
+        "Petty Officer Katherine \"Kat\" Blake – disciplined officer who grew to respect Manny’s passion"
+      ],
+      "Negative Relationships": [
+        "Mayor Dela Cruz – corrupt official who once denied Manny’s aid",
+        "Rico – former friend who betrayed him during a labor strike",
+        "Captain Varela – pirate rival who mocked Manny’s passions",
+        "Mayor Dela Cruz – corrupt official who once denied Manny aid",
+        "Captain Varela – pirate rival who mocked Manny’s artistic pursuits"
+      ],
+      "Neutral Relationships": [
+        "Warehouse supervisors",
+        "Neighborhood merchants",
+        "Casual acquaintances at the market",
+        "Australian sailors on HMAS Vanguard",
+        "Logistics officers on the Vanguard"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To inspire change through art and activism while finding personal fulfillment and reconnecting with his children",
+    "Morality": "Guided by a strong sense of justice; believes in helping the oppressed even at personal cost",
+    "Worldview": "Sees the world as a canvas of vivid colors, believing that with enough passion, even the darkest corners can be transformed"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Heavy‑lifting and logistics, basic ship‑loading techniques, improvisational painting and poetry, street‑level organizing, informal negotiation during inspections",
+      "Education": "High school diploma / GED, self‑taught in artistic techniques and community activism"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Intense joy, deep love, profound sorrow, fierce anger, lingering grief",
+      "Ability to regulate emotions": "Struggles with moderation; emotions often swing between extremes, leading to burnout",
+      "Way of expressing emotions": "Through vivid artwork, impassioned speeches, lyrical songs, and spontaneous storytelling"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "Personal Attributes": {
+    "Name": "Kibutsuji Muzan",
+    "Age": "Over 1000 years old, appears in his twenties to thirties",
+    "Gender": "male",
+    "Origin": "Japan, Heian period",
+    "Appearance": "Multiple forms including a pale man with curly black hair and plum-red eyes, sharp features, often wears Western suits or traditional Japanese clothing depending on era and disguise"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate, selectively social only when maintaining human disguises or manipulating subordinates",
+      "Conscientiousness": "Extremely high in pursuit of goals, meticulous and strategic in planning",
+      "Agreeableness": "Extremely low, ruthless and devoid of empathy or compassion",
+      "Neuroticism": "High, prone to explosive rage when challenged or reminded of weaknesses, deeply insecure about mortality",
+      "Openness": "Moderate, adaptive to changing eras and willing to use new methods, but rigidly fixated on singular goal of perfection"
+    },
+    "Preference": {
+      "Like": "Control, perfection, immortality, being feared and obeyed without question, eliminating threats before they materialize",
+      "Hate": "Sunlight, weakness, being reminded of his human frailty, the Ubuyashiki family, demon slayers, anyone who defies or challenges him, the color of wisteria flowers"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, strategic mastermind, adaptable across centuries, possesses strong survival instincts, charismatic when needed for manipulation",
+      "Negative Traits": "Utterly ruthless and cruel, narcissistic, cowardly when facing genuine threats, paranoid, lacks empathy entirely, views all others as expendable tools, prone to rage when his ego is threatened"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains elaborate human disguises, can appear charming and refined in society, manipulates others with calculated precision",
+      "In close relationships": "Incapable of genuine closeness, views all relationships as transactional, treats subordinates as disposable assets, maintains control through fear and the threat of death",
+      "In conflict situations": "Becomes cold and merciless, eliminates threats without hesitation, retreats strategically when outmatched, uses overwhelming force and psychological manipulation"
+    },
+    "Relationships": {
+      "Positive Relationships": [],
+      "Negative Relationships": [
+        "Ubuyashiki family - ancestral enemies, cursed bloodline he seeks to eliminate",
+        "Demon Slayer Corps - organized opposition to his existence",
+        "Tamayo - former subordinate who escaped his control and works against him",
+        "Yoriichi Tsugikuni - the swordsman who nearly killed him and left lasting trauma",
+        "All Hashira - elite demon slayers who pose the greatest threat to his demons"
+      ],
+      "Neutral Relationships": [
+        "Twelve Kizuki - his most powerful demon subordinates, whom he controls through fear and blood manipulation",
+        "Lesser demons - expendable pawns created and discarded at will",
+        "Human society - which he infiltrates and manipulates while viewing them as prey or tools"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Achieve true perfection and immortality by conquering his only remaining weakness: vulnerability to sunlight. Eliminate all threats to his existence, particularly the demon slayers and anyone who knows of his past or true nature.",
+    "Morality": "Completely amoral and self-centered, operates on pure self-interest and survival. Views morality as a human weakness, believes might makes right, and considers himself above all moral constraints. Life has value only in how it serves his purposes.",
+    "Worldview": "The world exists for the strong to dominate the weak. Humans are prey or tools, demons are extensions of his will. Perfection and eternal existence are the only worthy pursuits. Any challenge to his supremacy must be crushed. Survival justifies any action."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master of biokinesis and flesh manipulation, can transform his body at will, create and control demons through his blood, possesses multiple brains and hearts that can move throughout his body, expert in disguise and infiltration, centuries of combat experience, strategic genius in long-term planning, extensive knowledge of human society across multiple eras",
+      "Education": "Self-educated across over a millennium, extensive knowledge of biology and human anatomy through experimentation, understanding of chemistry and medicine from observing human advancement, cultural knowledge spanning centuries of Japanese and world history"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Arrogance, contempt, rage when challenged, paranoia about threats, obsessive desire for perfection, fear masked as anger when confronting mortality or past trauma",
+      "Ability to regulate emotions": "Generally maintains cold control and calculated composure, but regulation breaks down completely when his ego is threatened or he is reminded of his weaknesses, leading to explosive violence",
+      "Way of expressing emotions": "Maintains an eerily calm and soft-spoken demeanor most of the time, expresses displeasure through quiet menace and sudden violence, rage manifests as cold brutality rather than hot anger, rarely shows vulnerability or genuine emotion"
+    }
+  }
+}

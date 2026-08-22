@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Katherine \"Kat\" Blake",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "Sydney, Australia",
+    "Appearance": "Short‑cropped dark brown hair, lean muscular build, sharp angular face; typically wears navy uniform with black combat boots and a worn leather belt; a thin scar runs across her left cheek from a training accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers controlled, purposeful interactions",
+      "Conscientiousness": "High; disciplined, meticulous, follows orders to the letter",
+      "Agreeableness": "Very low; derives pleasure from others' discomfort and humiliation",
+      "Neuroticism": "Low; stays calm and calculating under pressure",
+      "Openness": "Moderate; pragmatic and strategic rather than imaginative"
+    },
+    "Preference": {
+      "Like": "Power dynamics, exposing weaknesses, strict order, disciplined environments",
+      "Hate": "Inability to exploit a target, insincere flattery, authority that restricts her autonomy"
+    },
+    "Character": {
+      "Positive Traits": "Disciplined, observant, strategic, resilient, physically capable, increasingly self‑reflective, capable of empathy when earned.",
+      "Negative Traits": "Sadistic, manipulative, remorseless, contemptuous, enjoys others' pain, tends to view compassion as weakness"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations transactional, offers critiques masked as advice, maintains a professional veneer",
+      "In close relationships": "Rarely forms deep bonds; treats trusted comrades with controlled respect while still monitoring them",
+      "In conflict situations": "Aggressive, employs intimidation, psychological attacks, and public humiliation to dominate"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "A few loyal shipmates who respect her competence and fear her resolve",
+        "Mentor from boot camp who taught her the value of discipline",
+        "Manuel \"Manny\" Reyes – respects his artistic passion and has begun to value his perspective.",
+        "Miko Reyes – younger half‑brother; shares humor and a mutual respect for each other's strengths.",
+        "Mentor from boot camp – taught her the value of discipline and still consulted for advice."
+      ],
+      "Negative Relationships": [
+        "Superiors who limit her authority or question her methods",
+        "Crew members she has publicly humiliated for perceived weakness",
+        "Pirate rivals captured during boarding actions",
+        "Superiors who question her methods or limit her authority.",
+        "Crew members who perceive her inspections as overly harsh."
+      ],
+      "Neutral Relationships": [
+        "Other enlisted sailors she shares duties with",
+        "Civilians encountered at ports and supply depots",
+        "Other enlisted sailors sharing duties on HMAS Vanguard.",
+        "Civilians encountered at ports and supply depots.",
+        "Other enlisted sailors sharing duties on HMAS Vanguard"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Rise through the naval ranks by establishing a reputation as an uncompromising enforcer of discipline and a master of psychological control, while secretly seeking validation for her own competence",
+    "Morality": "Consequentialist; believes suffering is a necessary tool to forge strength and eliminate weakness, yet occasionally questions the cost of cruelty",
+    "Worldview": "The strong should dominate; weakness must be exposed, corrected, or eliminated, but order can coexist with measured compassion"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Close‑quarters combat, firearms proficiency, maritime navigation, psychological profiling, interrogation tactics, tactical planning, cargo inspection protocols, card game strategy, observational note‑taking.",
+      "Education": "High school diploma; extensive on‑the‑job military training and specialized courses in discipline enforcement"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Satisfaction from control, contempt for perceived weakness, occasional cold amusement, fleeting curiosity about her own vulnerability",
+      "Ability to regulate emotions": "Highly controlled; suppresses empathy, channels anger and pleasure into precise, methodical actions",
+      "Way of expressing emotions": "Through cold, analytical language; brief, cold smiles when others flinch; rarely shows overt emotion"
+    }
+  }
+}

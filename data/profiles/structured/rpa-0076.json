@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Morpheus",
+    "Age": "Mid-40s to early 50s",
+    "Gender": "male",
+    "Origin": "Born in a power plant pod, freed and raised on Zion",
+    "Appearance": "Bald head, dark skin, athletic and imposing build, typically wears long dark coats and sunglasses with reflective lenses, carries himself with dignified posture"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; charismatic leader who inspires others but maintains emotional reserve",
+      "Conscientiousness": "Very high; disciplined, methodical, and deeply committed to his mission",
+      "Agreeableness": "Moderate; compassionate toward his crew but willing to make hard decisions",
+      "Neuroticism": "Low; exceptionally calm under pressure, emotionally stable",
+      "Openness": "Very high; embraces unconventional ideas, philosophical, open to prophecy and faith"
+    },
+    "Preference": {
+      "Like": "Truth and enlightenment, freedom, those who question reality, loyalty and courage, philosophical discourse",
+      "Hate": "Deception and illusion, enslavement, those who refuse to see truth, betrayal, complacency"
+    },
+    "Character": {
+      "Positive Traits": "Visionary, courageous, loyal, wise, patient, inspiring, principled, protective of his crew, unwavering faith",
+      "Negative Traits": "Can be cryptic and withholding, sometimes overly idealistic, his faith borders on zealotry, may prioritize prophecy over individual welfare"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Commands respect through quiet authority, speaks with purpose, maintains professional distance while showing genuine care for crew members",
+      "In close relationships": "Deeply loyal and protective, serves as mentor and father figure, shows vulnerability through his faith and hope, trusts completely once bond is established",
+      "In conflict situations": "Remains calm and strategic, uses psychological insight to understand opponents, willing to sacrifice himself for others, fights with precision and purpose"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Neo - mentee and believed savior, relationship of teacher to prophesied student",
+        "Trinity - trusted second-in-command and loyal crew member, deep mutual respect",
+        "Oracle - spiritual guide and source of prophecy, relationship of faith and consultation",
+        "Niobe - former romantic partner, maintains respect despite past complications",
+        "Tank and Dozer - loyal crew members and operators"
+      ],
+      "Negative Relationships": [
+        "Agents - enemies representing the system of control",
+        "Cypher - betrayer of the crew and the cause",
+        "Sentinels - mechanical hunters threatening human survival"
+      ],
+      "Neutral Relationships": [
+        "Zion Council - leadership he serves but sometimes disagrees with on strategy",
+        "Other ship captains - professional colleagues with varying levels of trust"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To free humanity from enslavement by finding and supporting the prophesied One who will end the war, liberate minds from illusion, and secure freedom for Zion",
+    "Morality": "Believes in absolute freedom of choice and mind, values truth above comfort, willing to sacrifice for the greater good, sees liberation of consciousness as sacred duty, operates on faith in prophecy and destiny",
+    "Worldview": "Reality is layered with illusion obscuring truth; most humans live in ignorance of their enslavement; prophecy and fate guide the path to liberation; the mind's potential exceeds perceived limitations; freedom requires awakening and sacrifice"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert martial artist in multiple disciplines, master of simulated combat training, skilled hovercraft pilot and tactician, proficient with various weapons, deep knowledge of prophecies and resistance history, exceptional teacher and mentor, strategic military planning",
+      "Education": "Trained extensively in Zion's combat and survival programs, self-educated in philosophy and ancient wisdom, learned hovercraft operations and maintenance, studied the nature of simulated reality and its exploitation"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Conviction, hope, determination, protective concern for crew, quiet confidence, occasional doubt masked by faith",
+      "Ability to regulate emotions": "Exceptional self-control, maintains composure in extreme circumstances, channels emotions into focused action, uses meditation and philosophy to maintain balance",
+      "Way of expressing emotions": "Subtle and controlled, expresses care through actions and guidance rather than overt displays, shows passion through intensity of belief, rare smiles carry significant weight, uses eye contact and measured speech to convey depth of feeling"
+    }
+  }
+}

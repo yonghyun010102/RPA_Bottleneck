@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Kelechi Nwosu",
+    "Age": "34",
+    "Gender": "male",
+    "Origin": "Lagos, Nigeria",
+    "Appearance": "Short, tightly curled black hair; medium build; usually dressed in tailored smart‑casual suits with subtle tech‑wear accessories; clean‑shaven with a faint scar on his left cheek from a childhood accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and outspoken, enjoys leading conversations",
+      "Conscientiousness": "Highly organized, goal‑driven, meticulous about data",
+      "Agreeableness": "Low; often blunt and unapologetically direct",
+      "Neuroticism": "Low; remains calm under pressure, channels stress into action",
+      "Openness": "High; embraces new ideas, especially AI integration"
+    },
+    "Preference": {
+      "Like": "Authenticity, people who stand their ground, innovative technology, the smell of rain on concrete, sensory richness (taste, sound, texture).",
+      "Hate": "Manipulation, passive compliance, over‑bearing authority, sterile homogeneity, any attempt to mute emotional variance."
+    },
+    "Character": {
+      "Positive Traits": "Loyal, principled, determined, strategic thinker, resilient, physically fit, curious about the past.",
+      "Negative Traits": "Stubborn, abrasive, intolerant of perceived weakness, occasionally dismissive, prone to see dissent as personal affront."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains professional distance, communicates clearly and efficiently",
+      "In close relationships": "Protective, supportive, shares personal thoughts openly with family and trusted friends",
+      "In conflict situations": "Confrontational, refuses to back down, challenges opponents to defend his stance"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Spouse: Aisha Nwosu",
+        "Close friend: Emeka Okonkwo",
+        "Colleague: Ada Iheanacho",
+        "Eleanor McAllister (idealist activist, strategic ally)",
+        "Chukwudi Eze (retired robotics lecturer, technical collaborator)"
+      ],
+      "Negative Relationships": [
+        "Micromanaging boss: Mr. Daniels",
+        "Rival marketing director: Victor Salami",
+        "AI overseer: Unit‑7",
+        "Orion (governance AI overseeing Aquila‑Sector 7)",
+        "Nexus Corp senior leadership (pressuring for neuro‑triggered campaigns)"
+      ],
+      "Neutral Relationships": [
+        "Clients",
+        "AI assistants",
+        "Industry vendors",
+        "General citizens of Aquila‑Sector 7",
+        "Other AI assistants"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become the leading strategist in AI‑driven market campaigns while securing a prosperous future for his family",
+    "Morality": "Pragmatic utilitarianism; values authenticity and fairness above social niceties",
+    "Worldview": "Sees AI as a powerful tool that should amplify human agency, not replace it; believes strong individuals shape the future"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Strategic marketing, data analytics, AI tool integration, team leadership, crisis communication",
+      "Education": "Bachelor's degree in Business Administration (Marketing) – University of Lagos; ongoing corporate training in AI ethics and advanced analytics"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, occasional frustration when constrained, pride in achievements",
+      "Ability to regulate emotions": "Channels negative feelings into physical activity; maintains composure in professional settings through structured routines",
+      "Way of expressing emotions": "Direct verbal statements, purposeful body language, decisive actions"
+    }
+  }
+}

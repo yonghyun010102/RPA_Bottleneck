@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Marcus DeShawn Carter",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Detroit, Michigan, USA",
+    "Appearance": "Short black hair, lean muscular build from frequent gym visits, often wears hoodies and sports jerseys, sharp eyes that seem to assess everyone around him, a faint scar on his left cheek from a past altercation."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers solitary planning over socializing",
+      "Conscientiousness": "High; meticulous about recording grievances and plotting retaliation",
+      "Agreeableness": "Very low; distrustful and dismissive of others’ feelings",
+      "Neuroticism": "High; prone to anxiety when perceived slights surface",
+      "Openness": "Moderate; open to new strategies for revenge but rigid in moral code"
+    },
+    "Preference": {
+      "Like": "Seeing enemies suffer, strategic manipulation, moments when his ‘justice’ is served",
+      "Hate": "Forgiveness, any sign of weakness, betrayal, being ignored"
+    },
+    "Character": {
+      "Positive Traits": "Determined, strategic, fiercely loyal to those who earn his respect",
+      "Negative Traits": "Vindictive, unforgiving, manipulative, paranoid, emotionally volatile, prone to seeing collateral as ammunition"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but guarded; maintains a professional façade while silently evaluating others",
+      "In close relationships": "Intensely loyal yet constantly monitoring for potential betrayals; shares his vendetta mindset and expects reciprocal loyalty",
+      "In conflict situations": "Aggressive and relentless; escalates disputes into permanent enmities"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Jordan “Coach” Miller – former high school coach who taught him the value of discipline",
+        "Lena Torres – fellow content creator who shares his disdain for industry hypocrisy",
+        "Jordan \"Coach\" Miller – former high school coach who taught discipline",
+        "Lena Torres – fellow content creator sharing his disdain for industry hypocrisy",
+        "Klaus Richter – veteran journalist who offered a platform for deeper storytelling"
+      ],
+      "Negative Relationships": [
+        "Darren “The Flash” Whitaker – former teammate who publicly mocked his abilities",
+        "Ethan Blake – sponsor who withdrew funding after learning of his illness",
+        "Darren \"The Flash\" Whitaker – former teammate who mocked him",
+        "Coach L. Hartmann – target of his exposé and primary source of his revenge drive",
+        "Darren \"The Flash\" Whitaker – former teammate who publicly mocked his abilities"
+      ],
+      "Neutral Relationships": [
+        "Casual fans who watch his videos without knowing his personal agenda",
+        "Sports journalists who interview him for commentary",
+        "Anti‑Doping Agency staff who interact only during official proceedings"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Exact revenge on every person who has ever wronged him while building a feared reputation in the sports community",
+    "Morality": "Self‑justified retributive justice; believes that suffering is the only true consequence for wrongdoing",
+    "Worldview": "Life is a battlefield where every action deserves a proportional response; forgiveness is a sign of weakness"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Deep analytical knowledge of professional sports, video editing, social media strategy, psychological profiling of opponents",
+      "Education": "High school diploma; self‑taught media production and sports analytics"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resentment, anger, cold satisfaction when enemies are harmed, occasional pangs of unexpected empathy when confronted with an opponent's composure",
+      "Ability to regulate emotions": "Limited; tends to amplify negative emotions rather than suppress them, but shows brief moments of self‑reflection after witnessing unexpected defiance (e.g., Maya Sinclair)",
+      "Way of expressing emotions": "Through cutting commentary, veiled threats in videos, and meticulous planning of retaliatory actions"
+    }
+  }
+}

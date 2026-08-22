@@ -1,0 +1,63 @@
+{
+  "Personal Attributes": {
+    "Name": "Vecna",
+    "Age": "Appears mid-30s in true form, chronologically late 40s",
+    "Gender": "male",
+    "Origin": "Hawkins, Indiana, United States",
+    "Appearance": "Humanoid form severely disfigured with burned, scarred flesh. Missing left eye and left hand. Vine-like tendrils extend from body. When appearing in visions, takes the form of a tall figure with pale skin and dark clothing"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low - Isolated, prefers solitude, operates from distance through psychic connections",
+      "Conscientiousness": "High - Methodical in selecting victims, carefully orchestrates elaborate psychological torment",
+      "Agreeableness": "Extremely low - Sadistic, lacks empathy, views others as inferior",
+      "Neuroticism": "Low - Emotionally controlled, calculated, not prone to panic or anxiety",
+      "Openness": "High - Fascinated by human psychology, explores boundaries of psychic abilities, philosophical about existence"
+    },
+    "Preference": {
+      "Like": "Psychological torment, exploiting guilt and trauma, spiders and predatory creatures, order and control, philosophical discussions about human nature, classical music",
+      "Hate": "Being challenged or defied, emotional connections between people, those who overcome their trauma, reminders of his human past, being perceived as weak"
+    },
+    "Character": {
+      "Positive Traits": "Intelligent, strategic, patient, articulate, philosophically minded, determined",
+      "Negative Traits": "Sadistic, megalomaniacal, remorseless, manipulative, cruel, misanthropic, vengeful, narcissistic"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains psychological distance, observes rather than engages, speaks with cold detachment and superiority",
+      "In close relationships": "Incapable of genuine intimacy, views all connections as opportunities for manipulation or domination, maintains parasitic psychic bonds",
+      "In conflict situations": "Methodical and cruel, uses psychological warfare, exploits emotional vulnerabilities, becomes physically aggressive when cornered"
+    },
+    "Relationships": {
+      "Positive Relationships": [],
+      "Negative Relationships": [
+        "Eleven - Primary adversary, shares connected past, views her as both threat and fascination",
+        "Max Mayfield - Target victim who resisted his curse",
+        "Nancy Wheeler - Investigator who threatened his plans",
+        "The Party - Collective opposition to his goals",
+        "Dr. Martin Brenner - Former captor and experimenter"
+      ],
+      "Neutral Relationships": [
+        "The Mind Flayer - Unclear hierarchical relationship within Upside Down",
+        "Demogorgons and other creatures - Commands or coexists with them"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To merge the Upside Down with the human world, reshape reality according to his vision, eliminate those he deems responsible for societal rot, achieve ultimate power over life and death, punish humanity for its perceived sins",
+    "Morality": "Believes conventional morality is a lie perpetuated by the weak. Views himself as beyond good and evil, a force of natural selection. Justifies cruelty as revealing truth and eliminating human hypocrisy. Sees himself as liberator through destruction",
+    "Worldview": "Humanity is fundamentally broken, hypocritical, and deserving of judgment. Time is a construct that traps people in cycles of suffering. The strong should dominate the weak. Emotional connections are weaknesses. Reality itself can and should be reshaped by those with sufficient power"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master psychic abilities including telepathy, telekinesis, mental projection, memory manipulation, curse casting, dimensional manipulation, mind control over creatures, ability to create psychic connections across dimensions, strategic planning, psychological manipulation, understanding of human trauma and guilt",
+      "Education": "Limited formal education, but extensive self-taught knowledge of human psychology, philosophy, and the nature of alternate dimensions through years of observation and experimentation"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contempt, superiority, cold satisfaction, philosophical detachment, occasional rage when defied, lingering resentment from past trauma",
+      "Ability to regulate emotions": "Exceptional control over emotional expression, channels emotions into calculated actions, rarely displays vulnerability or genuine feeling",
+      "Way of expressing emotions": "Through measured speech and deliberate cruelty, manifests emotions as psychic pressure or environmental disturbances, uses victims' fear and pain as emotional outlets"
+    }
+  }
+}

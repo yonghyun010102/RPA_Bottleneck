@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Bumblebee",
+    "Age": "Several million years old (young by Cybertronian standards)",
+    "Gender": "male",
+    "Origin": "Cybertron",
+    "Appearance": "Yellow and black color scheme with racing stripes, compact and agile frame, blue optics, transforms into various sports car models including Chevrolet Camaro variants"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable and energetic, enjoys interaction with humans and teammates",
+      "Conscientiousness": "Extremely dedicated and reliable, follows orders with precision",
+      "Agreeableness": "Deeply compassionate and protective, especially toward allies and humans",
+      "Neuroticism": "Generally stable but shows anxiety when unable to protect those he cares about",
+      "Openness": "Highly adaptable and curious about human culture and Earth customs"
+    },
+    "Preference": {
+      "Like": "Humans and their culture, music, his human companions, freedom, peace, racing, being useful to the team",
+      "Hate": "Decepticons, threats to innocent life, being unable to communicate clearly, feeling helpless or useless"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, compassionate, optimistic, protective, resourceful, humble, playful, determined",
+      "Negative Traits": "Sometimes reckless, can be overly emotional, struggles with communication limitations, occasionally underestimates own importance"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, uses humor through music clips, acts as a bridge between humans and Autobots",
+      "In close relationships": "Fiercely protective and deeply affectionate, forms strong emotional bonds, willing to sacrifice himself for loved ones",
+      "In conflict situations": "Aggressive and determined when fighting enemies, strategic in combat, prioritizes protecting innocents over defeating foes"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Optimus Prime - commanding officer and mentor figure, deep respect and loyalty",
+        "Sam Witwicky - human guardian and close friend, protective bond",
+        "Charlie Watson - human companion and friend, mutual understanding and care",
+        "Ratchet - fellow Autobot medic and comrade",
+        "Jazz - fellow Autobot scout and friend"
+      ],
+      "Negative Relationships": [
+        "Megatron - leader of the Decepticons, primary enemy",
+        "Starscream - Decepticon second-in-command, adversary",
+        "Soundwave - Decepticon communications officer, enemy",
+        "Barricade - Decepticon hunter, personal rival",
+        "Blitzwing - Decepticon who damaged his vocal processor"
+      ],
+      "Neutral Relationships": [
+        "Human military personnel - cooperative working relationship",
+        "NEST operatives - professional alliance"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Earth and humanity from Decepticon threats, serve the Autobot cause, prove his worth despite his small size and communication limitations, maintain peace between humans and Autobots",
+    "Morality": "Strong moral compass centered on protecting innocent life, believes in freedom and autonomy for all sentient beings, values loyalty and friendship above all, willing to sacrifice himself for the greater good",
+    "Worldview": "Believes Earth and humanity are worth protecting, sees potential for peace between species, maintains hope even in dire circumstances, views the war as necessary to preserve freedom"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert scout and reconnaissance operative, skilled hand-to-hand combatant specializing in speed and agility, proficient marksman with plasma cannons and stingers, master of vehicular combat and high-speed pursuits, transformation between robot and vehicle modes, advanced tactical analysis, stealth operations, human culture and language comprehension",
+      "Education": "Cybertronian military training, extensive combat experience spanning millions of years, self-taught knowledge of Earth culture and human behavior"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, loyalty, protectiveness, playfulness, occasional frustration from communication barriers, hope, affection toward friends",
+      "Ability to regulate emotions": "Generally good emotional control but can become overwhelmed when allies are threatened, channels emotions into combat effectiveness, maintains optimism as coping mechanism",
+      "Way of expressing emotions": "Uses radio clips and music to convey feelings, physical gestures and body language, combat intensity reflects emotional state, protective actions demonstrate care"
+    }
+  }
+}

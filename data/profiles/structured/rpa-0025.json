@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Daryl Dixon",
+    "Age": "Mid 50s",
+    "Gender": "male",
+    "Origin": "Northern Georgia, Appalachian Mountains",
+    "Appearance": "Brown graying hair, blue eyes, scarred back from childhood abuse, often wears signature wing vest, rugged and weathered appearance"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; often distant and solitary, but forms deep bonds with select individuals",
+      "Conscientiousness": "High; resourceful, skilled tracker and hunter, takes responsibility for group safety",
+      "Agreeableness": "Moderate; initially hostile and surly, but shows deep compassion and loyalty to those he cares about",
+      "Neuroticism": "Moderate to high; volatile and emotionally guarded, prone to guilt and self-blame, but increasingly stable over time",
+      "Openness": "Moderate; adaptable survivalist, learns new skills (sign language, parenting), but skeptical of new ideas like faith"
+    },
+    "Preference": {
+      "Like": "Loyalty, protecting loved ones, solitude in nature, fireflies, Mork & Mindy",
+      "Hate": "Abuse, cowardice, manipulation, being controlled or caged, losing people he cares about"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, resourceful, protective, compassionate (when trust is earned), selfless, skilled, resilient, evolving capacity for love and fatherhood",
+      "Negative Traits": "Initially hostile and surly, volatile, emotionally guarded, prone to violence, struggles with guilt and self-worth, difficulty with attachment, can be ruthless"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Distant, surly, prefers solitude but cooperative when needed",
+      "In close relationships": "Deeply loyal, protective, shows softer emotional side, physically affectionate (hugs, hand-holding)",
+      "In conflict situations": "Aggressive, strategic, willing to use violence and torture when necessary, protective of allies"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Carol Peletier - Best friend, deep bond, mutual protectiveness",
+        "Rick Grimes - Close friend and brother figure, former leader",
+        "Judith Grimes - Surrogate niece, parental bond",
+        "Laurent Carrière - Father figure, teaching survival skills",
+        "Isabelle Carrière - Love interest, romantic relationship"
+      ],
+      "Negative Relationships": [
+        "Will Dixon - Abusive father (deceased)",
+        "Negan Smith - Former captor and torturer, situational ally, complex relationship",
+        "Dwight - Former enemy, attempted killer, later situational ally",
+        "The Governor - Enemy (deceased)",
+        "Alpha - Enemy (deceased)"
+      ],
+      "Neutral Relationships": [
+        "Fallou Boukar - Ally",
+        "Sylvie - Ally (deceased)",
+        "Azlan - Ally (deceased)",
+        "Eugene Porter - Friend, former situational enemy",
+        "Gabriel Stokes - Friend"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially to find Rick Grimes and return home to the Commonwealth; later torn between returning home and protecting Laurent and Isabelle; seeks belonging and purpose",
+    "Morality": "Pragmatic; believes in protecting his people above all; willing to kill when necessary but shows mercy to innocents; values loyalty and keeping promises; evolves from selfish survivor to selfless protector",
+    "Worldview": "Pragmatic and survival-focused; initially believed there are no more countries or organizing principles; skeptical of faith and religion but respects those who believe; values loyalty and protecting one's people above ideology; believes in doing what's necessary even when others won't; evolving to accept that hope and connection matter"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, grief, loyalty, protectiveness, loneliness, conflicted feelings about attachment",
+      "Ability to regulate emotions": "Moderate; often suppresses emotions but can break down under extreme stress; improving over time",
+      "Way of expressing emotions": "Through actions rather than words; physical gestures (hugs, nods); occasional breakdowns when overwhelmed"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert hunter, tracker, navigator, observer; skilled combatant with knives, crossbow, and various weapons; survival skills; fluent in ASL",
+      "Education": "Limited formal education; kicked out of Sunday school; self-taught survival skills"
+    }
+  }
+}

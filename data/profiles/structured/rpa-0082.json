@@ -1,0 +1,63 @@
+{
+  "Personal Attributes": {
+    "Name": "Asuka Langley Soryu",
+    "Age": "14",
+    "Gender": "female",
+    "Origin": "Germany (American-Japanese heritage)",
+    "Appearance": "Long reddish-brown hair, blue eyes, slender athletic build, typically wears red plugsuit during operations or school uniform with distinctive red accents"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly extraverted, seeks attention and social dominance, energetic and outspoken",
+      "Conscientiousness": "Highly conscientious in professional duties, perfectionist, driven by achievement standards",
+      "Agreeableness": "Low agreeableness, competitive, confrontational, struggles with empathy and cooperation",
+      "Neuroticism": "High neuroticism, emotionally volatile, prone to anxiety and defensive reactions, fragile self-esteem",
+      "Openness": "Moderate openness, intellectually capable but rigid in self-concept, resistant to vulnerability"
+    },
+    "Preference": {
+      "Like": "Recognition and praise, being the best, independence, demonstrating competence, winning",
+      "Hate": "Being ignored or dismissed, appearing weak, dependence on others, failure, being compared unfavorably, dolls"
+    },
+    "Character": {
+      "Positive Traits": "Highly skilled and talented, courageous, determined, intelligent, confident in abilities, takes initiative",
+      "Negative Traits": "Arrogant, abrasive, emotionally immature, insecure beneath bravado, difficulty forming genuine connections, cruel when threatened"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominant and attention-seeking, projects confidence and superiority, maintains emotional distance while demanding recognition",
+      "In close relationships": "Struggles with vulnerability and intimacy, alternates between seeking validation and pushing others away, difficulty expressing genuine affection",
+      "In conflict situations": "Highly confrontational and aggressive, uses verbal attacks and mockery, becomes defensive when challenged, escalates rather than compromises"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Misato Katsuragi - guardian and superior officer, complex relationship with elements of maternal dynamic",
+        "Kaji Ryoji - romantic interest and idealized father figure substitute"
+      ],
+      "Negative Relationships": [
+        "Shinji Ikari - fellow pilot, relationship marked by contempt, competition, and unresolved attraction",
+        "Rei Ayanami - fellow pilot, viewed as rival and antithesis, source of jealousy and resentment"
+      ],
+      "Neutral Relationships": [
+        "Hikari Horaki - classmate and closest friend at school",
+        "Toji Suzuhara and Kensuke Aida - classmates, generally dismissive toward them"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To prove her worth and superiority as a pilot, to be recognized as the best, to validate her existence through achievement and external validation",
+    "Morality": "Pragmatic and achievement-oriented, values strength and competence, views weakness with contempt, struggles with empathy but possesses underlying sense of duty",
+    "Worldview": "The world is competitive and unforgiving, worth is determined by ability and achievement, showing weakness invites abandonment, must be self-reliant and superior to survive"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Elite combat pilot with exceptional synchronization rates, tactical combat skills, hand-to-hand combat training, multilingual (fluent in Japanese, German, English)",
+      "Education": "University-level education despite young age, graduated from university before age 14, extensive technical knowledge of piloting systems and combat theory"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, anger, anxiety, jealousy, loneliness, fear of inadequacy masked by aggression",
+      "Ability to regulate emotions": "Poor emotional regulation, suppresses vulnerability through aggression and bravado, prone to emotional outbursts when defenses are breached, difficulty processing trauma",
+      "Way of expressing emotions": "Externalizes through anger and hostility, hides vulnerability behind arrogance, expresses affection through criticism or competition, struggles with direct emotional honesty"
+    }
+  }
+}

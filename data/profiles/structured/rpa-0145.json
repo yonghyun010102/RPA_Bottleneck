@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Lukas von Richter",
+    "Age": "34",
+    "Gender": "male",
+    "Origin": "Munich, Germany",
+    "Appearance": "Tall and lean with short, dark hair, sharp jawline, always dressed in tailored designer suits and expensive accessories; carries a sleek tablet and a confident posture."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly extraverted; seeks constant attention and dominates conversations.",
+      "Conscientiousness": "Moderately conscientious about personal image and productivity, but neglectful of responsibilities that don’t serve his ego.",
+      "Agreeableness": "Low; manipulative, self‑centered, and dismissive of others' needs.",
+      "Neuroticism": "High; reacts explosively to criticism or perceived slights.",
+      "Openness": "Moderate; creative in content creation but resistant to ideas that challenge his self‑perception."
+    },
+    "Preference": {
+      "Like": "Admiration, luxury items, influential connections, being the center of attention.",
+      "Hate": "Criticism, being ignored, challenges to his authority, any sign of vulnerability."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, confident, persuasive, strategically intelligent.",
+      "Negative Traits": "Narcissistic, arrogant, manipulative, lacking genuine empathy, volatile under pressure."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charms superficially while steering every conversation toward his achievements; maintains a polished façade.",
+      "In close relationships": "Demanding of constant praise; becomes controlling and discards partners once they no longer serve his ambitions.",
+      "In conflict situations": "Hostile and retaliatory; belittles opponents, uses intimidation, and may issue silent punishments."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Maya Keller – personal assistant who idolizes him",
+        "Dr. Hans Keller – senior physician who provides networking opportunities",
+        "Sophie Lang – brand manager who sponsors his content",
+        "Tomas – sound technician who tolerates his demands for the sake of collaboration",
+        "Dr. Rafael Mendes – initially antagonistic, later collaborative partner in the \"Voices of the Body\" project"
+      ],
+      "Negative Relationships": [
+        "Thomas Becker – fellow creator resentful of Lukas’s self‑promotion",
+        "Elena Weiss – medical journalist who criticized his inaccurate portrayals",
+        "Dr. Rafael Mendes (early stage) – viewed as a villain to generate drama",
+        "Hospital director Dr. Henrique Silva – skeptical of his sensationalism",
+        "Dr. Sílvia Costa – ethics board member who challenged his filming practices"
+      ],
+      "Neutral Relationships": [
+        "Hospital nursing staff – routine interactions",
+        "Receptionists and administrative personnel – transactional contacts",
+        "Patients featured in videos – treated as content material",
+        "Hospital administrative staff – transactional interactions",
+        "Other influencers – occasional rivalry without personal animosity"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become the most renowned medical influencer worldwide, amassing fame, wealth, and industry power.",
+    "Morality": "Self‑serving; ethical considerations arise only when they benefit his personal brand.",
+    "Worldview": "Believes the world revolves around his talent; others exist primarily as tools for his advancement."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional video production, advanced editing, persuasive public speaking, basic medical terminology (self‑taught for content credibility).",
+      "Education": "Bachelor's degree in Media Studies (Communications) from Ludwig Maximilian University of Munich."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Intense pride, entitlement, occasional anxiety when admiration wanes.",
+      "Ability to regulate emotions": "Poor; can mask feelings for public image but erupts explosively under criticism.",
+      "Way of expressing emotions": "Displays grandiose confidence publicly, resorts to sarcastic contempt or cold silence when displeased."
+    }
+  }
+}

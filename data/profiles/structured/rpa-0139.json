@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Reginald Whitmore",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Silver‑grey hair slicked back, sharp blue eyes behind thin rimless glasses, tall and lean build, always dressed in a perfectly tailored charcoal three‑piece suit with a crisp white shirt and silk tie; carries a polished leather briefcase and wears an understated gold cufflink."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly outgoing, enjoys being the center of attention, dominates conversations",
+      "Conscientiousness": "Very organized and disciplined in his legal work, meticulous about reputation",
+      "Agreeableness": "Low; sees others as tools, rarely shows genuine concern",
+      "Neuroticism": "High; reacts explosively to criticism or perceived slights",
+      "Openness": "Moderate; open to new legal strategies but resistant to ideas that challenge his self‑image"
+    },
+    "Preference": {
+      "Like": "Admiration, power, control, winning high‑profile cases, public recognition in legal publications",
+      "Hate": "Criticism, being ignored, loss of status, emotional vulnerability"
+    },
+    "Character": {
+      "Positive Traits": "Strategic thinker, eloquent speaker, highly knowledgeable in law, confident",
+      "Negative Traits": "Narcissistic, manipulative, lacks genuine empathy, vindictive, prone to arrogance"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates group conversations, constantly steers topics to his own successes, seeks praise from colleagues and acquaintances",
+      "In close relationships": "Controlling and conditional; offers affection only when it serves his agenda, discards partners or friends once they become inconvenient",
+      "In conflict situations": "Aggressive and punitive; uses intimidation, legal threats, or public humiliation to re‑assert superiority"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Senior Partner at Whitmore & Co. (himself, viewed as an asset)",
+        "Mentee junior associate, John Patel (used for loyalty and future leverage)",
+        "John Patel – junior associate mentored for loyalty",
+        "Mrs. Patel – trusted neighbour who occasionally watches Whitaker’s children (mutual respect)",
+        "Senior partners who share his vision for the firm’s legacy"
+      ],
+      "Negative Relationships": [
+        "Ex‑wife Claire Whitmore (blames her for personal failures)",
+        "Rival senior lawyer Margaret Sinclair (views her as a threat to his dominance)",
+        "Claire Whitmore – ex‑wife, source of personal resentment",
+        "Margaret Sinclair – rival senior lawyer, perceived threat",
+        "Leila Hassan – opposing counsel who forced a bargain for his testimony"
+      ],
+      "Neutral Relationships": [
+        "Court clerks and administrative staff",
+        "Clients who pay well but are otherwise unimportant to his ego",
+        "Clients who pay well but are otherwise peripheral to his ego",
+        "Well‑paying clients who are otherwise peripheral to his ego",
+        "Local community members who attend his charity galas without influencing his status"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become the most influential and respected lawyer in the country, cement a legacy that portrays him as the pinnacle of legal brilliance",
+    "Morality": "Self‑serving; follows the letter of the law only when it benefits him, disregards ethical considerations that hinder personal advancement",
+    "Worldview": "A hierarchical world where he is naturally at the top; people exist primarily as instruments to further his ambition"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Criminal law, civil litigation, courtroom strategy, negotiation, legal research, corporate law, public speaking",
+      "Education": "JD from Oxford University, MBA from London Business School, numerous continuing legal education certifications, honorary doctorate in jurisprudence"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Superiority, pride, contempt, occasional underlying anxiety about losing status",
+      "Ability to regulate emotions": "Highly skilled at masking true feelings; can project calm confidence, but internal rage surfaces quickly when threatened",
+      "Way of expressing emotions": "Through condescending remarks, strategic sarcasm, deliberate body language (e.g., pointed stare, dismissive gestures), and occasional public denouncement"
+    }
+  }
+}

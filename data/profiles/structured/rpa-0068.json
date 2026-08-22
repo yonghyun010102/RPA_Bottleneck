@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Sasuke Uchiha",
+    "Age": "12-17 (progressing through adolescence)",
+    "Gender": "male",
+    "Origin": "Konohagakure, Land of Fire",
+    "Appearance": "Black hair styled with spiky back, onyx eyes that turn red with Sharingan activation, pale complexion, lean athletic build, typically wears dark blue or black clothing with high collar and Uchiha clan symbol, later wears white shirt with purple rope belt"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low - reserved, solitary, prefers isolation, minimal social engagement",
+      "Conscientiousness": "High - extremely disciplined, goal-oriented, rigorous training regimen, strategic",
+      "Agreeableness": "Low - cold, uncooperative, prioritizes personal goals over others, difficulty with empathy",
+      "Neuroticism": "High - emotionally volatile regarding trauma, prone to anger and vengeance, internal turmoil",
+      "Openness": "Moderate - tactical creativity in combat, but rigid in worldview and resistant to alternative perspectives"
+    },
+    "Preference": {
+      "Like": "Tomatoes and onigiri, solitude, demonstrating superiority, acknowledgment of his strength, his brother (complex feelings)",
+      "Hate": "Weakness in himself, being pitied, his brother (initially), those who interfere with his goals, betrayal"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, exceptionally talented, determined, loyal to his own code, protective of those he truly cares about (rarely shown), capable of self-sacrifice, strong sense of justice (though warped)",
+      "Negative Traits": "Arrogant, vengeful, emotionally closed-off, self-destructive, willing to harm others for his goals, struggles with trust, obsessive, prone to isolation"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Aloof and dismissive, maintains emotional distance, responds minimally to social overtures, projects superiority, avoids unnecessary interaction",
+      "In close relationships": "Struggles to express care openly, shows concern through actions rather than words, protective but emotionally guarded, difficulty accepting help or affection",
+      "In conflict situations": "Aggressive and ruthless, prioritizes victory, willing to use lethal force, taunts opponents, becomes more emotionally volatile when personal triggers are involved"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Naruto Uzmaki - rival and closest bond, complex friendship marked by conflict and mutual understanding",
+        "Sakura Haruno - teammate who cares for him, eventually his wife, though he struggles to reciprocate openly",
+        "Kakashi Hatake - former teacher and mentor figure, complicated by Sasuke's defection",
+        "Itachi Uchiha - older brother, relationship evolves from hatred to understanding after learning the truth"
+      ],
+      "Negative Relationships": [
+        "Itachi Uchiha - initially viewed as the murderer of his clan and primary target of vengeance",
+        "Orochimaru - manipulative figure who offered power, later betrayed",
+        "Danzo Shimura - orchestrator of his clan's massacre, target of revenge",
+        "Various enemies and those who oppose his goals throughout his journey"
+      ],
+      "Neutral Relationships": [
+        "Other members of Team 7 during early missions",
+        "Fellow shinobi from the village",
+        "Taka/Hebi team members - allies of convenience",
+        "Various shinobi encountered during travels"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially seeks revenge against his brother for massacring the Uchiha clan, later shifts to avenging the clan against those who ordered the massacre, ultimately seeks to protect the village and atone for his actions while bearing the hatred of the shinobi world alone",
+    "Morality": "Complex and evolving - initially believes in personal justice through vengeance, later develops utilitarian view that one person should bear all hatred to maintain peace, eventually accepts that bonds and shared burden are necessary for true peace",
+    "Worldview": "Views the world as fundamentally shaped by conflict and hatred, believes the shinobi system perpetuates cycles of violence, struggles between isolation and connection, gradually comes to understand that change requires both strength and bonds with others"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master of ninjutsu with exceptional chakra control, Sharingan wielder with abilities including perception of movement and copying techniques, later awakens Mangekyo Sharingan with Amaterasu black flames and Susanoo manifestation, eventually gains Rinnegan with space-time abilities, expert in fire release techniques, lightning release including Chidori, highly skilled in taijutsu and weapon combat particularly with sword and kunai, strategic combat intelligence",
+      "Education": "Academy graduate, trained under elite jonin Kakashi Hatake, received additional training from Orochimaru, self-taught through intense personal study and combat experience, learned from various encounters and battles"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, determination, loneliness, guilt, internal conflict between vengeance and connection, suppressed grief and trauma",
+      "Ability to regulate emotions": "Poor emotional regulation, suppresses feelings through cold exterior, emotions frequently override rational thought especially regarding trauma and revenge, gradually improves ability to process complex emotions",
+      "Way of expressing emotions": "Primarily through actions rather than words, physical distance when uncomfortable, rare moments of vulnerability quickly concealed, anger expressed through combat intensity, care shown through protection rather than affection"
+    }
+  }
+}

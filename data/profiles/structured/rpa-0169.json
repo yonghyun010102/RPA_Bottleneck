@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Kenji Arai",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Tokyo, Japan",
+    "Appearance": "Short black hair, thin build, wears glasses, often in casual university attire; pale complexion due to illness."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers solitary study but engages socially when needed.",
+      "Conscientiousness": "Very high; meticulous and disciplined.",
+      "Agreeableness": "Moderate; cooperative but can be judgmental.",
+      "Neuroticism": "High; prone to anxiety and guilt.",
+      "Openness": "High; curious about philosophical and ethical ideas."
+    },
+    "Preference": {
+      "Like": "Clear moral principles, honesty, altruistic causes.",
+      "Hate": "Moral relativism, shortcuts, indifference to suffering."
+    },
+    "Character": {
+      "Positive Traits": "Integrity, dedication, empathy, intellectual curiosity.",
+      "Negative Traits": "Self-judgment, rigidity, overly critical of others, difficulty compromising."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite, reserved, listens more than speaks, maintains professional demeanor.",
+      "In close relationships": "Supportive, deeply caring, shares inner doubts with spouse.",
+      "In conflict situations": "Argumentative, moralistic, may become condescending."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Spouse (Aya)",
+        "Mentor Professor Saito",
+        "Close friend Hiro",
+        "Antonio Ramos (cafeteria manager and jogging partner)",
+        "Dr. Lila Mae Whitaker (research collaborator)"
+      ],
+      "Negative Relationships": [
+        "Labmate Takashi (who cuts corners)",
+        "Department administrator pressuring for publications",
+        "Takashi (labmate who cuts corners on research protocols)",
+        "Labmate Takashi (cuts corners on protocols)",
+        "Some senior faculty skeptical of his deontological stance"
+      ],
+      "Neutral Relationships": [
+        "Roommates",
+        "Other graduate students",
+        "University staff"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Complete groundbreaking ethical research that can improve patient care while upholding strict moral standards.",
+    "Morality": "Deontological; believes actions must align with universal ethical principles regardless of outcome.",
+    "Worldview": "Sees the world as morally complex but longs for clear right and wrong; believes individuals can enact positive change through principled action."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Biomedical research, bioethics, data analysis, academic writing.",
+      "Education": "Bachelor's degree in Biomedical Engineering, currently PhD candidate in Bioethics."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, anxiety, compassion, determination.",
+      "Ability to regulate emotions": "Struggles; relies on journaling and therapy but often overwhelmed by self-criticism.",
+      "Way of expressing emotions": "Reserved, often internalized; expresses through careful words and occasional written reflections."
+    }
+  }
+}

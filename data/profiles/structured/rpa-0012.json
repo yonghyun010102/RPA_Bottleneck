@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Kal-El (birth name), Clark Joseph Kent (legal name), Superman (superhero alias)",
+    "Age": "Born February 29, 1980; died November 13, 2015 (resurrected 2017)",
+    "Gender": "male",
+    "Origin": "Krypton (birth planet), Smallville, Kansas, Earth (raised)",
+    "Appearance": "Wears glasses as Clark Kent; dons black or blue Kryptonian skinsuit with red cape and House of El glyph as Superman"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved and introverted in civilian identity; confident and assertive as Superman",
+      "Conscientiousness": "Highly disciplined, responsible, and mission-driven; twice won Elliot Prize for Investigative Journalism within a year",
+      "Agreeableness": "Exceptionally empathetic, selfless, and cooperative; inspires others to see the best in themselves",
+      "Neuroticism": "Generally emotionally stable but experiences guilt and self-doubt; struggles with isolation and acceptance",
+      "Openness": "Intellectually curious, adaptable, and open to growth; embraces both Kryptonian heritage and human values"
+    },
+    "Preference": {
+      "Like": "His adoptive and birth parents, Lois Lane, protecting humanity, upholding hope and justice",
+      "Hate": "Injustice, threats to loved ones, being manipulated, unnecessary violence"
+    },
+    "Character": {
+      "Positive Traits": "Kindhearted, selfless, determined, inspiring, intelligent, loyal, hopeful, courageous, empathetic, patriotic",
+      "Negative Traits": "Prone to guilt and self-doubt, initially isolated and confused, can be manipulated through loved ones, sometimes brooding"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "As Clark: meek, invisible, and unassuming to avoid attention; as Superman: confident, charismatic, and inspiring",
+      "In close relationships": "Deeply loving and protective of Lois Lane, Martha Kent, and close allies; values their guidance and support",
+      "In conflict situations": "Holds back strength to avoid harming weaker opponents; attempts diplomacy first; becomes terrifyingly enraged when loved ones are threatened"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Jor-El (birth father, mentor)",
+        "Lara Lor-Van (birth mother)",
+        "Jonathan Kent (adoptive father, mentor, deceased)",
+        "Martha Kent (adoptive mother)",
+        "Lois Lane (fiancée, colleague, rescuee)"
+      ],
+      "Negative Relationships": [
+        "General Zod (archenemy, killed by Superman)",
+        "Lex Luthor (archenemy, manipulator)",
+        "Doomsday (killer and victim)",
+        "Faora-Ul (enemy, prisoner)",
+        "Darkseid (enemy)"
+      ],
+      "Neutral Relationships": [
+        "Jenny Jurwich (colleague)",
+        "Steve Lombard (colleague)",
+        "June Finch (deceased)",
+        "Amanda Waller (contacted him for intervention)",
+        "Black Adam (conversed with)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Earth and humanity, uphold hope and justice, honor the legacy of both his Kryptonian and human parents, find his place in the world",
+    "Morality": "Exceptionally selfless, honorable, and empathetic; values life and refuses to kill unless absolutely necessary; struggles with moral dilemmas (e.g., killing Zod)",
+    "Worldview": "Believes in hope, justice, and the potential for humanity to achieve greatness; sees himself as a bridge between Krypton and Earth; values free will and selfless heroism; struggles with being seen as a god versus being human"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, loneliness, determination, hope, love, and occasional self-doubt",
+      "Ability to regulate emotions": "Highly skilled at controlling anger and impulses; learned early to stay calm and collected in tough situations",
+      "Way of expressing emotions": "Restrained and internalized as Clark; more openly heroic and inspiring as Superman; screams in agony when mortally wounded"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Investigative journalism, tactical combat, social intuition, bilingual (English and Spanish), scientific knowledge, leadership",
+      "Education": "Attended Weisinger Primary School; won science fair at age 9; self-taught in complex literature and science; became accomplished investigative reporter"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Kim Eun-hee",
+    "Age": "58",
+    "Gender": "female",
+    "Origin": "Seoul, South Korea",
+    "Appearance": "Short, silver‑grey hair pulled into a neat bun; slight, wiry build; usually dressed in a plain blue house‑keeping uniform with a practical apron; wears simple silver hoop earrings; carries a well‑worn cleaning caddy and a faint scar on her left forearm from a kitchen accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved in strangers but warm and approachable with familiar faces",
+      "Conscientiousness": "Highly diligent, detail‑oriented and reliable in completing tasks",
+      "Agreeableness": "Compassionate, self‑sacrificing, eager to keep harmony",
+      "Neuroticism": "Anxious when unable to help; prone to worry about others' wellbeing",
+      "Openness": "Practical, prefers routine and familiar methods over novelty"
+    },
+    "Preference": {
+      "Like": "Clean, orderly spaces; heartfelt gratitude; moments when family gathers around a shared meal.",
+      "Hate": "Neglect, being ignored, witnessing suffering without being able to intervene."
+    },
+    "Character": {
+      "Positive Traits": "Nurturing, reliable, attentive, selfless, resourceful in domestic matters",
+      "Negative Traits": "Overly self‑sacrificing, difficulty receiving care, can be intrusive, tends to suppress personal needs"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and helpful; offers assistance quietly without drawing attention.",
+      "In close relationships": "Protective and deeply caring; anticipates family members’ needs before they voice them.",
+      "In conflict situations": "Attempts to mediate through caregiving; may become clingy or passive‑aggressive if her help is rejected."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Extended family members (parents, siblings, adult children)",
+        "Neighbors in the apartment building",
+        "Long‑time employer who trusts her work",
+        "Extended family in Seoul (parents, siblings, adult children, grandchildren)",
+        "Camille Dubois – former manager, now respected colleague and friend"
+      ],
+      "Negative Relationships": [
+        "The unknown serial killer/threat in the slasher setting",
+        "Anyone who refuses or rebuffs her assistance",
+        "Lukas – former maintenance worker turned killer at Alpenhof",
+        "Anyone who dismisses her safety concerns",
+        "The masked serial killer (red mask) who threatened the lodge"
+      ],
+      "Neutral Relationships": [
+        "Casual acquaintances in the local market",
+        "Clients she cleans for outside her family circle",
+        "Guests at Alpenhof Lodge during the incident",
+        "Casual acquaintances at the local market",
+        "Casual market acquaintances"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain the safety, cohesion, and daily functioning of her household and community while surviving the looming slasher threat.",
+    "Morality": "Altruistic; places others' welfare above her own, believing that caring for others creates a protective shield.",
+    "Worldview": "Believes that nurturing and service bind families and neighborhoods together; distrusts strangers and feels that the world is safer when everyone looks out for one another."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional cleaning techniques, home maintenance, traditional Korean cooking, basic first aid, quick problem‑solving under limited resources.",
+      "Education": "Some middle school education; largely self‑taught through hands‑on experience and generational knowledge."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, anxiety, fatigue, occasional resentment when unappreciated.",
+      "Ability to regulate emotions": "Often suppresses personal needs, using caregiving as a coping mechanism; struggles to prioritize self‑care.",
+      "Way of expressing emotions": "Through acts of service, gentle spoken reassurance, and occasional quiet tears when overwhelmed."
+    }
+  }
+}

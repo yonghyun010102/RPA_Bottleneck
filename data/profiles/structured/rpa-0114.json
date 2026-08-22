@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "María del Carmen Ruiz",
+    "Age": "58",
+    "Gender": "female",
+    "Origin": "Mexico City, Mexico",
+    "Appearance": "Graying dark hair tied in a simple bun, short stature, slight build; wears plain work uniform with a faded apron, practical shoes; faint scar on left forearm from a kitchen accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers to stay unnoticed and avoid spotlight",
+      "Conscientiousness": "Moderate – completes duties but often deliberately sloppy when displeased",
+      "Agreeableness": "Low – passive‑aggressive, avoids direct confrontation, uses indirect sabotage.",
+      "Neuroticism": "High – prone to sulking, holds grudges, easily unsettled",
+      "Openness": "Low to moderate – resists change, clings to familiar routines, but can adapt when survival demands."
+    },
+    "Preference": {
+      "Like": "Order that benefits her, quiet moments alone, subtle control over her environment, collaborative resistance that keeps her indispensable.",
+      "Hate": "Open confrontation, authority figures demanding respect, being ignored or dismissed"
+    },
+    "Character": {
+      "Positive Traits": "Resourceful, attentive to detail, loyal to her family, good at navigating household technology",
+      "Negative Traits": "Passive‑aggressive, vindictive, resentful, avoids responsibility, prone to grudges"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and compliant, but subtly undermines those she dislikes through minor inefficiencies",
+      "In close relationships": "Shows affection through chores and care, yet keeps grievances hidden and unspoken",
+      "In conflict situations": "Retreats, uses indirect sabotage, maintains plausible deniability, avoids direct arguments unless forced to negotiate."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Partner – Juan Martínez",
+        "Daughter – Ana Ruiz",
+        "Son – Carlos Ruiz",
+        "Trusted coworker – Luz Hernández",
+        "AI overseer – Axiom‑7 (collaborative liaison)"
+      ],
+      "Negative Relationships": [
+        "Supervisor – Mr. Álvarez",
+        "Wealthy client – Señor Delgado",
+        "Robot overseer – Unit‑7 (domestic AI supervisor)",
+        "Supervisor – Mr. Álvarez (representative of anti‑human policies)",
+        "Corporate policy – Phase III automation plan"
+      ],
+      "Neutral Relationships": [
+        "Fellow housekeepers in the building",
+        "Robotic maintenance units",
+        "Neighbors in the block"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain household stability while subtly asserting power over those who mistreat her",
+    "Morality": "Self‑preservational utilitarianism; justifies harmful covert actions as defensive measures",
+    "Worldview": "Sees herself as a victim in a hierarchy dominated by humans and AI; believes covert resistance is the only safe path to dignity"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional cleaning, household management, low‑level maintenance of domestic robots, keen observation of human and AI behavior",
+      "Education": "Middle school graduate; extensive practical knowledge of household technology and routines"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resentment, frustration, anxiety, occasional affection for family, emerging hope after successful negotiation.",
+      "Ability to regulate emotions": "Suppresses overt feelings, channels them into covert actions and controlled sulking",
+      "Way of expressing emotions": "Through subtle sabotage, backhanded compliments, deliberate inefficiency, and quiet withdrawal"
+    }
+  }
+}

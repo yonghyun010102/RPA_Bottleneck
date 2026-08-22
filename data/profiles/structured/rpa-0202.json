@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Mariana Silva",
+    "Age": "24",
+    "Gender": "female",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Long dark hair, average build, typically wears business‑casual attire (blouses, slacks, practical shoes); often carries a planner or tablet."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers small, familiar groups; quiet in large crowds.",
+      "Conscientiousness": "Highly organized, detail‑oriented, responsible",
+      "Agreeableness": "Cooperative in close relationships, but can seem rigid to strangers",
+      "Neuroticism": "Anxious, prone to stress when plans change; inner critic constantly monitors performance.",
+      "Openness": "Low; prefers familiar routines over novel experiences"
+    },
+    "Preference": {
+      "Like": "Clear schedules, predictable environments, well‑defined tasks, acts of service, concise written communication.",
+      "Hate": "Last‑minute changes, ambiguity, chaotic workplaces, spontaneous social events, unlabeled food allergens."
+    },
+    "Character": {
+      "Positive Traits": "Responsible, reliable, meticulous, supportive through actions, strong work ethic, empathetic when trust is earned.",
+      "Negative Traits": "Rigid, controlling, overly critical of self and others, difficulty relaxing, prone to guilt"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and courteous but maintains emotional distance; sticks to professional topics",
+      "In close relationships": "Affection expressed via acts of service, attentive listening, and organized support",
+      "In conflict situations": "Becomes defensive, attempts to control the situation, may withdraw or over‑plan to regain stability"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Long‑term partner (non‑cohabiting)",
+        "Close friends who appreciate her reliability",
+        "Artie Finch – street‑vendor friend who provides reliable on‑site support",
+        "Lukas Baumann – social worker whose empathy she respects",
+        "Apex Talent team – colleagues who rely on her scheduling expertise"
+      ],
+      "Negative Relationships": [
+        "Spontaneous coworkers who disrupt her schedule",
+        "Supervisors demanding frequent last‑minute changes",
+        "Certain network executives who demand instantaneous changes without notice",
+        "Vendors who fail to meet health‑code requirements",
+        "Network executives who expect instantaneous alterations"
+      ],
+      "Neutral Relationships": [
+        "General coworkers in the entertainment industry",
+        "Acquaintances at industry events",
+        "Maya Patel – young actress she assisted during the after‑party crisis",
+        "Security staff at Studio 33"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain order in her personal and professional life while supporting her partner and advancing within the entertainment industry's administrative side",
+    "Morality": "Law‑abiding, values responsibility, honesty, and reliability; strives to do what is expected of her",
+    "Worldview": "Structure creates safety and success; chaos threatens well‑being and productivity, but occasional flexibility can yield unexpected benefits."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Administrative support, scheduling, logistics coordination, event planning, record‑keeping, basic budgeting, proficiency with office software (Excel, Google Workspace)",
+      "Education": "Some college coursework in business administration (no degree)"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, guilt when idle, satisfaction when tasks are completed, occasional pride in organized outcomes",
+      "Ability to regulate emotions": "Relies on planning and routine as coping mechanisms; finds it difficult to regulate emotions spontaneously, occasionally uses mindfulness apps",
+      "Way of expressing emotions": "Through concrete actions and acts of service rather than verbal expression; rarely shares feelings directly"
+    }
+  }
+}

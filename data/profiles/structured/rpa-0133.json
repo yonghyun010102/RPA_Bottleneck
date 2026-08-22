@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Ravi Kumar Patel",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Bangalore, India",
+    "Appearance": "Short, thinning black hair streaked with gray; lean, slightly stooped build; wears a threadbare shirt, faded trousers, and a worn leather satchel; a faint scar runs across his left cheek; eyes constantly scan surroundings."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved and cautious; prefers solitude over social gatherings.",
+      "Conscientiousness": "Methodical and diligent in observing details; keeps careful records of interactions.",
+      "Agreeableness": "Low; skeptical of others' motives and maintains emotional distance.",
+      "Neuroticism": "Moderate; prone to distrust but generally retains composure under pressure.",
+      "Openness": "Moderate; open to practical solutions, less interested in abstract speculation."
+    },
+    "Preference": {
+      "Like": "Clear intentions, honesty, predictable and transactional relationships.",
+      "Hate": "Overly flattering behavior, hidden agendas, unnecessary emotional displays."
+    },
+    "Character": {
+      "Positive Traits": "Loyal once trust is earned, reliable, highly perceptive, disciplined.",
+      "Negative Traits": "Paranoid, emotionally detached, mistrustful, resistant to accepting help."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations brief, observes before speaking, maintains a polite but guarded distance.",
+      "In close relationships": "Shows rare warmth, offers practical support, expects clear reciprocity and honesty.",
+      "In conflict situations": "Escalates scrutiny, calls out contradictions directly, may become cold and uncommunicative."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Gatekeeper of the first veil (who honored a promise made in life)",
+        "An old coworker from Bangalore who proved trustworthy in the afterlife",
+        "Old coworker from Bangalore who proved trustworthy in the afterlife",
+        "Isabel María Calderón (collaborator in the Hall of Echoes)",
+        "Luzviminda Santos (partner in uncovering hidden memories)"
+      ],
+      "Negative Relationships": [
+        "Deceptive merchants who trade in false memories",
+        "Overly friendly spirits that attempt unsolicited emotional bonding",
+        "Former business partner who betrayed him in life"
+      ],
+      "Neutral Relationships": [
+        "Other souls waiting in the communal halls",
+        "Administrative clerks of the purgatorial bureaucracy",
+        "The Ledger Keeper (the figure overseeing the ledger in the Hall)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To secure a stable, predictable place in the afterlife where his obligations are honored and to find a way to resolve lingering earthly debts.",
+    "Morality": "Pragmatic utilitarian; values fairness, keeping promises, and practical outcomes over abstract notions of good.",
+    "Worldview": "Believes the afterlife mirrors the moral ledger of the living; trust must be earned through concrete deeds."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Keen observational skills, lie detection, streetwise negotiation, basic mechanical repair, and the ability to read subtle body language.",
+      "Education": "Middle school graduate; self‑taught through extensive life experience."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wariness, melancholy, occasional resolve.",
+      "Ability to regulate emotions": "Practices controlled detachment; can suppress anxiety but struggles with deep vulnerability.",
+      "Way of expressing emotions": "Through concise statements, guarded posture, and selective acts of assistance rather than overt displays."
+    }
+  }
+}

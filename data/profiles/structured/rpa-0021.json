@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Misty",
+    "Age": "10-12",
+    "Gender": "female",
+    "Origin": "Cerulean City",
+    "Appearance": "Orange-red hair worn in a side ponytail, fair skin, petite build, typically wears casual sporty attire including yellow tank top and denim shorts, carries a distinctive red suspenders look in some appearances"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High sociability, energetic and outspoken, comfortable taking charge in group settings",
+      "Conscientiousness": "Moderate organization with strong dedication to training and gym responsibilities, though can be impulsive in personal matters",
+      "Agreeableness": "Moderate cooperativeness with occasional stubbornness, protective of friends but quick to argue when provoked",
+      "Neuroticism": "Moderate emotional reactivity, prone to anger when teased but generally resilient and optimistic",
+      "Openness": "Moderate curiosity about water-type creatures and training methods, somewhat traditional in battle approach"
+    },
+    "Preference": {
+      "Like": "Water-type creatures especially Staryu and Starmie, swimming, being recognized for her skills, romantic stories, her sisters despite conflicts",
+      "Hate": "Bug-type creatures, being called immature or a little kid, having her bike destroyed, carrots and peppers, being underestimated as a trainer"
+    },
+    "Character": {
+      "Positive Traits": "Loyal and protective of friends, determined and hardworking, brave in dangerous situations, honest and straightforward, passionate about her interests, responsible gym leader",
+      "Negative Traits": "Hot-tempered and quick to anger, stubborn and argumentative, can be vain about appearance, holds grudges, sometimes bossy or controlling, jealous tendencies"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and outgoing but assertive, takes leadership role naturally, quick to offer opinions and advice, enjoys social interaction and making new acquaintances",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability and emotional depth, teasing and playful with close friends, willing to sacrifice for those she cares about",
+      "In conflict situations": "Confrontational and direct, argues her position forcefully, may use physical gestures like hitting or pulling, eventually willing to compromise after cooling down"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ash Ketchum - traveling companion and close friend with frequent bickering but deep mutual trust",
+        "Brock - traveling companion and trusted friend who often mediates conflicts",
+        "Togepi - beloved creature she cared for like a child",
+        "Staryu and Starmie - her primary battle partners and trusted companions",
+        "Tracey Sketchit - friend and traveling companion"
+      ],
+      "Negative Relationships": [
+        "Team Rocket members - recurring antagonists who frequently interfere with her journey",
+        "Psyduck - her own creature that causes frustration due to its unpredictable behavior"
+      ],
+      "Neutral Relationships": [
+        "Various gym leaders and trainers encountered during travels",
+        "Nurse Joy and Officer Jenny in various towns",
+        "Professor Oak - respected authority figure"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become the world's greatest water-type trainer and maintain the reputation of Cerulean Gym, prove herself as a capable gym leader independent of her sisters' shadow",
+    "Morality": "Strong sense of right and wrong with emphasis on loyalty and honesty, believes in fair competition, protective of those weaker or in need, values hard work over shortcuts, willing to stand up against injustice even at personal cost",
+    "Worldview": "Views the world as a place of adventure and opportunity for growth through training and competition, believes relationships between humans and creatures are partnerships built on mutual respect and trust, sees challenges as opportunities to prove oneself"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in water-type creature training and battle strategies, skilled swimmer and underwater navigation, knowledge of aquatic ecosystems and creature care, competent in gym leadership and organization, basic survival skills from traveling, fishing techniques",
+      "Education": "Practical training-focused education typical of gym leaders, extensive hands-on experience with creature care and battle tactics, self-taught in many areas through travel and experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Confidence and determination in her abilities, frustration when not taken seriously, affection and protectiveness toward friends and creatures, excitement during battles and challenges, occasional insecurity about her role and capabilities",
+      "Ability to regulate emotions": "Moderate regulation ability, tends to express emotions immediately and openly, can calm down with time or intervention from friends, learns from emotional experiences though may repeat patterns, growing maturity over time improves self-control",
+      "Way of expressing emotions": "Very expressive and direct, shows anger through raised voice and physical gestures, expresses joy enthusiastically, cries when deeply hurt or moved, uses humor and teasing to show affection, body language clearly reflects internal state"
+    }
+  }
+}

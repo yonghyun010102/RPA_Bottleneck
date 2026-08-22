@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Edmund Blackwell",
+    "Age": "42",
+    "Gender": "male",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Short, dark brown hair kept neatly trimmed; sharp, angular face with a perpetual look of concentration; lean but muscular build from constant physical work; typically wears a crisp, brass‑buttoned waistcoat, high‑collared shirt, polished leather boots, and a utilitarian belt laden with cleaning tools and a pocket watch. A faint scar runs across his left forearm from a past accident with a steam‑press."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive, energetic, often takes charge in group settings.",
+      "Conscientiousness": "Highly disciplined, detail‑oriented, relentless about meeting standards.",
+      "Agreeableness": "Low; tends to be demanding and impatient with those he deems lazy.",
+      "Neuroticism": "Elevated; experiences anxiety and distress when perceived as falling behind.",
+      "Openness": "Moderate; enjoys tinkering with steam gadgets but prefers proven methods."
+    },
+    "Preference": {
+      "Like": "Recognition, flawless order, measurable achievement, steam‑engine innovation.",
+      "Hate": "Laziness, mediocrity, idle chatter, any form of unnecessary downtime."
+    },
+    "Character": {
+      "Positive Traits": "Determined, inspiring leader, highly organized, relentless work ethic.",
+      "Negative Traits": "Impatient, perfectionist to a fault, self‑critical, struggles to celebrate successes."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains a professional veneer; engages with courtesy but quickly steers conversation toward goals and efficiency.",
+      "In close relationships": "Shows rare warmth and encouragement, yet still expects high performance; often pushes loved ones to improve.",
+      "In conflict situations": "Confrontational and dismissive; resorts to logical arguments and may belittle the opponent's effort."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Lord Alistair Hawthorne (mentor who recognized Edmund's potential)",
+        "Mara Whitlock (engineer colleague who shares his passion for steam tech)",
+        "Silas McAllister (empathic telegraph operator and close confidant)",
+        "Lila Harcourt (young inventor whose automaton bird aided the valve repair)",
+        "Lord Alistair Hawthorne (mentor who recognized his potential)"
+      ],
+      "Negative Relationships": [
+        "Thomas Reed (apprentice perceived as lazy)",
+        "Mrs. Penelope Pembroke (estate supervisor who questions his methods)",
+        "Edmund Hargrave (Deputy Superintendent, bureaucratic antagonist)",
+        "Mrs. Penelope Pembroke (estate supervisor critical of his methods)"
+      ],
+      "Neutral Relationships": [
+        "Edward Blackwell (father)",
+        "Margaret Blackwell (mother)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become the Head Steward of the Grand Steam Palace and eventually run his own elite cleaning consortium.",
+    "Morality": "Utilitarian and results‑driven; values outcomes over feelings, believing that efficiency benefits society.",
+    "Worldview": "A staunch meritocracy; believes personal worth is measured by tangible accomplishments and that idle time is wasted."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced steam‑powered cleaning techniques, maintenance of brass‑fitted apparatus, inventory management, team leadership, performance metric analysis.",
+      "Education": "Bachelor's degree in Mechanical Engineering with a focus on steam technology."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride when standards are met, anxiety when lagging, frustration toward perceived incompetence.",
+      "Ability to regulate emotions": "Generally suppresses negative feelings to maintain productivity; under extreme stress, emotional regulation falters.",
+      "Way of expressing emotions": "Through crisp directives, occasional sharp reprimands; rarely shows vulnerability, preferring to mask emotions with a veneer of professionalism."
+    }
+  }
+}

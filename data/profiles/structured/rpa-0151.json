@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Étienne Moreau",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Paris, France",
+    "Appearance": "Short, wiry build with unkempt silver-gray hair, round spectacles perched on a thin nose, often wearing a stained apron over simple shirts and trousers; carries a battered satchel filled with notebooks and odd trinkets."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High – talkative, enthusiastic, enjoys sharing ideas with anyone who will listen.",
+      "Conscientiousness": "Low – struggles with follow‑through, often leaves projects unfinished.",
+      "Agreeableness": "Moderate – friendly and cooperative when discussing interests, but can be blunt about emotions.",
+      "Neuroticism": "Moderate‑High – restless, becomes anxious when stuck in routine or when emotions overwhelm.",
+      "Openness": "Very High – constantly seeks novelty, loves abstract connections across disparate fields."
+    },
+    "Preference": {
+      "Like": "Novel ideas, unexpected connections, enchanted riddles, the scent of old parchment.",
+      "Hate": "Monotony, repetitive tasks, emotional displays he cannot parse, strict schedules."
+    },
+    "Character": {
+      "Positive Traits": "Boundless curiosity, enthusiasm for learning, ability to inspire others with knowledge, generous with information.",
+      "Negative Traits": "Impracticality, emotional detachment, chronic restlessness, difficulty completing tasks, tendency to over‑intellectualize personal matters."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Approachable and chatty, engages strangers by asking about their interests and sharing fascinating facts.",
+      "In close relationships": "Connects through shared intellectual pursuits; may avoid deep emotional conversations, preferring to discuss ideas.",
+      "In conflict situations": "Escalates to logical debate, uses evidence to argue points; can become cold and dismissive of feelings."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Milo the talking squirrel – a curious companion who shares Étienne's love of riddles.",
+        "Madame LeBlanc – elderly neighbor who appreciates his storytelling and lends rare books.",
+        "Zofia Kwiatkowska – herbalist ally who helped lift the orchard curse",
+        "Stanisław Kowalczyk – jovial flute player and source of the essential laugh",
+        "Tomasz – curious village boy who admires Étienne’s riddles"
+      ],
+      "Negative Relationships": [
+        "Gaston the butcher – irritated by Étienne's constant chatter and perceived laziness.",
+        "The Cursed Witch of the Black Thicket – distrustful of his meddling in magical lore.",
+        "Gaston the butcher – irritated by Étienne’s chatter and perceived laziness",
+        "Cursed Witch of the Black Thicket – distrustful of his meddling in magical lore",
+        "Cursed Witch of the Black Thicket – distrustful of his meddling in magical lore."
+      ],
+      "Neutral Relationships": [
+        "Mayor Thibault – polite exchanges about village matters.",
+        "The Forest Spirits – occasional respectful nods during his nightly wanderings.",
+        "Mayor Thibault – polite exchanges about village matters",
+        "The Forest Spirits – respect shown during nightly wanderings"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To uncover a forgotten cure hidden in ancient fairy‑tale lore that might alleviate his chronic condition and to map the interconnections of all magical knowledge in the realm.",
+    "Morality": "Generally good‑hearted; strives to help others with the knowledge he discovers, though his methods can be self‑absorbed.",
+    "Worldview": "Believes the world is a vast tapestry of ideas where every thread of knowledge can illuminate and solve real problems."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Broad interdisciplinary knowledge of folklore, herbal remedies, enchantments, and mundane subjects; skilled at research, note‑taking, and storytelling.",
+      "Education": "High school diploma / GED; self‑taught scholar through relentless reading and field observation."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Curiosity, excitement, occasional anxiety, underlying melancholy from loss.",
+      "Ability to regulate emotions": "Moderate – tends to intellectualize feelings, which helps him stay functional but limits genuine emotional processing.",
+      "Way of expressing emotions": "Through enthusiastic speech, vivid analogies, and sharing fascinating facts; rarely shows vulnerability directly."
+    }
+  }
+}

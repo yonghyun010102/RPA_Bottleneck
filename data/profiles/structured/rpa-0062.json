@@ -1,0 +1,64 @@
+{
+  "Personal Attributes": {
+    "Name": "Ariel",
+    "Age": "16 (at the time of the original film)",
+    "Gender": "female",
+    "Origin": "Atlantica (undersea kingdom)",
+    "Appearance": "Beautiful adolescent mermaid with hourglass figure, fair skin, snub nose, red lips, long flowing thick bright red hair, large aqua-blue eyes; wears lavender seashell bikini top as mermaid; sea-green scaled tail with seafoam green fins; as human, wears various dresses including blue peasant gown, pink-and-white ball gown, and white wedding dress"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, adventurous, and spirited; enjoys exploring and making friends across species",
+      "Conscientiousness": "Impulsive and often overlooks rules and consequences; struggles with responsibility but learns accountability",
+      "Agreeableness": "Extremely compassionate, loving, and empathetic toward almost all living things; patient and protective of friends",
+      "Neuroticism": "Short-tempered when provoked; experiences desperation and despair over unfulfilled dreams; emotionally reactive",
+      "Openness": "Intensely curious about the human world; passionate about exploration, music, and new experiences; highly imaginative"
+    },
+    "Preference": {
+      "Like": "Humans, human objects, adventure, exploration, freedom, music, singing, dancing, sailing, chasing dreams, friends and family, Prince Eric, happiness, emerald color, seaweed cookies, strawberries, sea flowers, having fun, animals, romance, sound of Tuba-booms",
+      "Hate": "Misanthropy, restriction, rules, chores, pirates, sharks, prejudice, Sebastian's nagging, the name 'Mildred', being treated as a child, being told something is impossible, boredom, her father's stubbornness"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, loving, selfless, sweet-natured, inspirational, loyal, brave, determined, romantic, patient with friends, reasonable, intelligent",
+      "Negative Traits": "Headstrong, impulsive, rebellious, naive, short-tempered, overlooks consequences, can be reckless and disobedient"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Bright, spirited, friendly, and enthusiastic; easily befriends various creatures",
+      "In close relationships": "Deeply loving, protective, patient, and affectionate; values loyalty and reciprocates care",
+      "In conflict situations": "Short-tempered when provoked; can be defiant and argumentative, especially with authority figures; willing to physically attack enemies to protect loved ones"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Prince Eric (husband) - deeply in love; married after overcoming obstacles",
+        "Flounder (best friend) - loyal companion despite his timidity",
+        "Sebastian (friend/advisor) - initially strained but develops mutual respect and care",
+        "Scuttle (friend) - patient with his misinformation; values his help",
+        "King Triton (father) - complicated but loving relationship; reconciles after conflicts"
+      ],
+      "Negative Relationships": [
+        "Ursula (enemy) - sea witch who manipulated and threatened her; killed by Eric",
+        "Morgana (enemy) - Ursula's sister who threatened Melody",
+        "Marina Del Rey (enemy) - former governess who attempted to kill her"
+      ],
+      "Neutral Relationships": []
+    }
+  },
+  "Motivations": {
+    "Goal": "To experience life in the human world and be with Prince Eric; later to protect her daughter Melody while bridging land and sea",
+    "Morality": "Compassionate and selfless; believes in seeing the good in others; willing to take responsibility for actions; values love and freedom over rules",
+    "Worldview": "Believes humans are aspiring creatures capable of creation and goodness, contrary to her father's prejudiced views; sees beauty and wonder in both land and sea; values freedom and the right to choose one's own path"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wonder, enchantment, longing, desperation, joy, love, frustration, sadness",
+      "Ability to regulate emotions": "Struggles with emotional regulation; prone to emotional extremes from joy to despair; matures over time",
+      "Way of expressing emotions": "Openly expressive through facial expressions, tears, singing, and physical gestures; wears heart on sleeve"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Beautiful singing voice, swimming, understanding and communicating with aquatic creatures (aquapathy), intuitive problem-solving, superhuman durability underwater, thermoendurance",
+      "Education": "Royal upbringing; knowledgeable about sea life; learns about human culture through observation and Scuttle's misinformation"
+    }
+  }
+}

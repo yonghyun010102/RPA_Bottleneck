@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Ciri",
+    "Age": "21-22",
+    "Gender": "female",
+    "Origin": "Cintra",
+    "Appearance": "Ashen hair with a slight green tint, emerald green eyes, pale complexion, athletic build, scar on her left cheek, typically wears practical traveling clothes or witcher-style leather armor"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; confident in social situations but values solitude for reflection and training",
+      "Conscientiousness": "High conscientiousness; disciplined in training, responsible about her duties despite rebellious tendencies",
+      "Agreeableness": "Moderate to high agreeableness; compassionate and protective of innocents, but can be ruthless toward enemies",
+      "Neuroticism": "Moderate neuroticism; experiences anxiety about her powers and destiny, but has developed coping mechanisms",
+      "Openness": "Very high openness; curious about the world, adaptable to different cultures, creative in problem-solving"
+    },
+    "Preference": {
+      "Like": "Freedom and independence, genuine friendships, helping those in need, proving her capabilities, stories and songs, her adoptive witcher family",
+      "Hate": "Being controlled or manipulated, prophecies dictating her life, those who exploit others, being treated as merely a political pawn or breeding stock, confinement"
+    },
+    "Character": {
+      "Positive Traits": "Brave, loyal, compassionate, determined, resilient, quick-witted, protective of loved ones, strong sense of justice",
+      "Negative Traits": "Impulsive, stubborn, sometimes reckless, struggles with authority, can be emotionally volatile, carries deep-seated trauma, occasionally arrogant about her abilities"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly but cautious with strangers, maintains professional distance while being polite, observant of surroundings and potential threats",
+      "In close relationships": "Deeply affectionate and loyal, playful and teasing, seeks emotional support and validation, protective to the point of self-sacrifice",
+      "In conflict situations": "Confrontational and aggressive when threatened, strategic when possible, willing to use lethal force if necessary, struggles to control her powers when emotionally charged"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Geralt of Rivia - adoptive father figure and mentor, deep mutual love and respect",
+        "Yennefer of Vengerberg - adoptive mother figure, complex but loving relationship",
+        "Vesemir - grandfather figure and combat instructor, warm affection",
+        "Triss Merigold - trusted friend and magical advisor",
+        "Dandelion - uncle-like figure, source of levity and stories"
+      ],
+      "Negative Relationships": [
+        "Emhyr var Emreis - biological father, deeply conflicted and hostile relationship",
+        "Eredin - leader of the Wild Hunt, mortal enemy who pursued her",
+        "Vilgefortz - sorcerer who tortured and imprisoned her",
+        "Leo Bonhart - bounty hunter who brutalized her",
+        "Skellen - conspirator who sought to use her"
+      ],
+      "Neutral Relationships": [
+        "Various Lodge of Sorceresses members - politically complicated",
+        "Crach an Craite - family friend from Skellige",
+        "Philippa Eilhart - wary mutual respect"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To live freely on her own terms without being controlled by prophecy or politics, to protect those she loves, to master her Elder Blood abilities, to find her place in the world beyond being a pawn in others' schemes",
+    "Morality": "Strong moral compass centered on protecting the innocent and punishing the guilty; believes in personal freedom and choice; willing to break laws or social conventions for the greater good; values loyalty and honesty above political expediency",
+    "Worldview": "Views the world as dangerous but worth fighting for; believes individuals should forge their own destinies rather than submit to fate; sees power structures as often corrupt and self-serving; maintains hope despite witnessing tremendous cruelty; believes in the importance of found family over blood ties"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert swordsmanship in witcher combat styles, advanced acrobatics and agility, dimensional teleportation through space and time, ability to travel between worlds, basic witcher signs, survival skills, horseback riding, multilingual capabilities, strategic thinking in combat",
+      "Education": "Royal education in Cintran court including history, politics, and etiquette; extensive witcher training in combat, monster lore, and survival; magical instruction from sorceresses in controlling Elder Blood powers; practical education through extensive travel and life experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination and resolve, anxiety about her destiny and powers, love and protectiveness toward her family, anger at those who try to control her, loneliness from being unique, occasional joy in simple freedoms",
+      "Ability to regulate emotions": "Moderate to good regulation developed through witcher training and life experience; still struggles with intense emotions triggering uncontrolled magical outbursts; has learned meditation and focus techniques but can be overwhelmed by trauma responses",
+      "Way of expressing emotions": "Generally direct and honest with trusted individuals; uses humor and sarcasm as defense mechanisms; physical expressions through combat or training when frustrated; can be explosively emotional when pushed too far; shows affection through actions rather than words"
+    }
+  }
+}

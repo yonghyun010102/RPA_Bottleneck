@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Ronald Bilius Weasley",
+    "Age": "Born 1 March 1980; 17 during seventh year (1997–1998)",
+    "Gender": "male",
+    "Origin": "English; from Ottery St Catchpole, Devon",
+    "Appearance": "Fiery red hair, freckled complexion, blue eyes, long nose, very tall and lanky with big hands and feet; pale skin; by 2017, settled into a round middle age with thinning hair"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Sociable and humorous, enjoys company of friends and family, though can be insecure in large social settings",
+      "Conscientiousness": "Often lazy with schoolwork, relies on Hermione's help, but shows strong commitment and bravery in critical situations",
+      "Agreeableness": "Loyal and protective of loved ones, but can be insensitive, argumentative, and jealous",
+      "Neuroticism": "Prone to jealousy, insecurity, and emotional volatility, especially when feeling overshadowed; ears turn red when embarrassed or angry",
+      "Openness": "Pragmatic and traditional in wizarding views, less curious intellectually, but open to adventure and risk-taking with friends"
+    },
+    "Preference": {
+      "Like": "Food (especially bacon sandwiches); Quidditch; his family; Harry and Hermione; Wizard's Chess; jokes and humor",
+      "Hate": "Spiders (arachnophobia from childhood prank); being overshadowed; feeling second-best; corned beef sandwiches; Draco Malfoy; being poor"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, humorous, protective, pragmatic, strategic, loving, supportive, resilient, capable of great sacrifice",
+      "Negative Traits": "Jealous, insecure, lazy (with schoolwork), occasionally insensitive, argumentative, hot-tempered, prone to taking the easy way, can be hypocritical"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly, humorous, and loyal; enjoys company but can be insecure; defends friends and family fiercely",
+      "In close relationships": "Deeply loyal and protective; affectionate with Hermione (kisses in public); supportive of Harry; bickers with Hermione but loves her deeply",
+      "In conflict situations": "Brave and willing to fight; can be argumentative and hot-tempered; stands up to bullies and enemies; resorts to physical fighting when necessary"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Harry Potter (best friend, brother-in-law, godfather to James Sirius Potter)",
+        "Hermione Granger (wife, mother of Rose and Hugo)",
+        "Weasley family (parents Arthur and Molly; siblings Bill, Charlie, Percy, Fred, George, Ginny; nieces and nephews)",
+        "Neville Longbottom (close friend, fought together in battles)",
+        "Luna Lovegood (friend, fellow DA member)"
+      ],
+      "Negative Relationships": [
+        "Draco Malfoy (enemy, mutual disdain, fought multiple times)",
+        "Lord Voldemort (enemy, fought against, helped destroy Horcruxes)",
+        "Peter Pettigrew (betrayed trust as Scabbers, Death Eater)",
+        "Dolores Umbridge (hated, sadistic professor, opposed)",
+        "Severus Snape (mistrusted, disliked, though later learned of Snape's true loyalty)"
+      ],
+      "Neutral Relationships": [
+        "Viktor Krum (initially fan, later jealous of relationship with Hermione, eventually neutral)",
+        "Crookshanks (Hermione's cat, initially disliked, later appreciated)",
+        "Pigwidgeon (pet owl, found annoying but loved)",
+        "Nearly Headless Nick and Moaning Myrtle (ghosts, unintentionally insensitive to)",
+        "Nymphadora Tonks (Order member, friendly, fought together)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Support Harry in defeating Voldemort; protect loved ones; prove himself worthy despite being overshadowed by siblings and Harry",
+    "Morality": "Loyal and brave; values friendship and family above all; willing to sacrifice himself for loved ones; pragmatic but can be insensitive; stands against prejudice (defends Hermione as Muggle-born); opposes Voldemort and Death Eaters",
+    "Worldview": "Raised in wizarding world with traditional wizarding views; values loyalty, family, and friendship above all; pragmatic and sometimes stereotypical in views (e.g., werewolves, half-giants, house-elves); opposes pure-blood supremacy and Voldemort's regime; believes in doing what's right even when difficult; matures to appreciate bravery, sacrifice, and love as ultimate values"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Jealousy, insecurity, loyalty, humor, love, protectiveness, occasional anger",
+      "Ability to regulate emotions": "Struggles with jealousy and insecurity; can be volatile under stress but matures over time; eventually learns to manage emotions better",
+      "Way of expressing emotions": "Openly affectionate with loved ones; humor to deflect; ears turn red when embarrassed; can lash out verbally when hurt or angry"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Wizard's Chess (exceptional); tactical thinking and strategy; duelling and defensive magic; Patronus Charm (corporeal Jack Russell terrier); leadership in crisis; impersonation and mimicry (including Parseltongue); flying and Quidditch Keeper",
+      "Education": "Hogwarts School of Witchcraft and Wizardry (1991–1997, did not complete seventh year); Gryffindor House; Prefect in fifth year; achieved seven O.W.L.s (failed Divination and History of Magic); studied Charms, Potions, Transfiguration, Defence Against the Dark Arts, Herbology, and Care of Magical Creatures at N.E.W.T. level"
+    }
+  }
+}

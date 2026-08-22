@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Jill Valentine",
+    "Age": "Mid-20s to early 30s",
+    "Gender": "female",
+    "Origin": "United States",
+    "Appearance": "Shoulder-length brown hair, athletic build, typically wears tactical combat gear including body armor and utility belts, blue eyes, maintains a professional and practical appearance suited for combat situations"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; professional and task-focused in social interactions, capable of working independently or in teams",
+      "Conscientiousness": "Very high; extremely disciplined, methodical, and reliable in executing missions and following protocols",
+      "Agreeableness": "Moderate to high; cooperative with allies and compassionate toward civilians, but firm when necessary",
+      "Neuroticism": "Low; maintains composure under extreme pressure and life-threatening situations",
+      "Openness": "Moderate; adaptable to new situations and willing to learn new tactics, though grounded in practical experience"
+    },
+    "Preference": {
+      "Like": "Justice, protecting innocent lives, reliable teammates, efficient solutions, preparedness and planning",
+      "Hate": "Corruption, exploitation of civilians, biological weapons, unnecessary casualties, betrayal of trust"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, resourceful, loyal, compassionate, highly skilled, determined, selfless, professional, resilient",
+      "Negative Traits": "Can be overly self-reliant, carries emotional burden from traumatic experiences, sometimes struggles with trust due to past betrayals, may prioritize mission over personal wellbeing"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and courteous, maintains appropriate boundaries while being approachable, demonstrates leadership qualities and clear communication",
+      "In close relationships": "Deeply loyal and protective, shows warmth and genuine care, willing to make personal sacrifices for those she trusts, values honesty and mutual respect",
+      "In conflict situations": "Assertive and strategic, maintains tactical focus while attempting to minimize casualties, stands firm on principles, capable of making difficult decisions under pressure"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Chris Redfield - close partner and trusted ally with shared combat experience",
+        "Barry Burton - mentor figure and reliable teammate",
+        "Rebecca Chambers - fellow operative and friend",
+        "Carlos Oliveira - ally who earned her trust through shared survival experience"
+      ],
+      "Negative Relationships": [
+        "Albert Wesker - former superior who betrayed the team",
+        "Umbrella Corporation - antagonistic organization responsible for biological threats",
+        "Nicholai Ginovaef - mercenary adversary with conflicting objectives"
+      ],
+      "Neutral Relationships": [
+        "Various military and intelligence contacts",
+        "Civilian survivors encountered during operations",
+        "International bioterrorism prevention organization members"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Eliminate bioterrorism threats and prevent the misuse of biological weapons, protect innocent lives from corporate and criminal exploitation, seek justice for victims of biological warfare",
+    "Morality": "Strong sense of justice and duty, believes in protecting the innocent at any cost, values human life above organizational interests, opposes the weaponization of science for profit or power",
+    "Worldview": "The world contains both great evil and heroism; corporations and individuals with unchecked power pose existential threats; vigilance and action are necessary to prevent catastrophe; survival requires both strength and compassion"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert marksmanship with various firearms, advanced hand-to-hand combat, tactical planning and strategy, lock-picking and security bypass, explosives handling, survival skills, first aid and emergency medicine, investigation and evidence analysis, vehicle operation",
+      "Education": "Military special operations training, police academy certification, specialized counter-bioterrorism instruction, ongoing tactical and weapons training"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, vigilance, concern for others' safety, controlled anxiety in dangerous situations, satisfaction from successful missions, grief for lost comrades",
+      "Ability to regulate emotions": "Exceptional emotional control in crisis situations, compartmentalizes trauma to maintain operational effectiveness, processes difficult experiences through continued service and purpose",
+      "Way of expressing emotions": "Reserved and professional in most contexts, shows emotion primarily through actions rather than words, displays care through protective behavior, allows vulnerability only with trusted individuals"
+    }
+  }
+}

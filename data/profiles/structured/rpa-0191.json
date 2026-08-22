@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Margaret \"Maggie\" O'Connor",
+    "Age": "58",
+    "Gender": "female",
+    "Origin": "Sydney, Australia",
+    "Appearance": "Short, silver‑gray hair often pulled back in a bun; medium build; wears practical work attire—plain shirts, sturdy trousers, steel‑toe boots; thin‑framed glasses; faint lines around eyes from years of focused reading; carries a leather‑bound planner."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers quiet, structured environments over large social gatherings",
+      "Conscientiousness": "Very high – meticulous, organized, dependable, creates multiple contingency plans",
+      "Agreeableness": "Moderate – courteous but can be perceived as controlling",
+      "Neuroticism": "High – prone to anxiety and guilt when plans are disrupted",
+      "Openness": "Low – favors routine over novelty"
+    },
+    "Preference": {
+      "Like": "Predictability, clear instructions, punctuality, well‑labeled storage systems, structured environments",
+      "Hate": "Last‑minute changes, chaotic environments, vague directives, missed deadlines"
+    },
+    "Character": {
+      "Positive Traits": "Responsible, reliable, detail‑oriented, caring through acts of service, loyal, diligent advocate for safety",
+      "Negative Traits": "Rigid, controlling, overly critical, difficulty relaxing, prone to guilt and self‑blame, may appear cold"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and reserved; engages in small talk about logistics or weather; keeps conversations focused and efficient",
+      "In close relationships": "Supportive and attentive; shows love by organizing tasks and handling logistics for loved ones, though may over‑plan for them",
+      "In conflict situations": "Defensive, may become sharply critical; retreats to re‑establish control through extra planning"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Jane Mitchell – warehouse supervisor who appreciates Maggie’s reliability",
+        "Lydia Chen – community‑center friend who shares gardening tips",
+        "Emma O'Connor – older daughter who respects her mother’s work ethic",
+        "Priya Desai – fellow warehouse worker and key witness who shares Maggie's concern for safety",
+        "Sam Patel – solicitor friend who assists with legal strategy and media contracts"
+      ],
+      "Negative Relationships": [
+        "Tom Reyes – younger coworker who feels micromanaged",
+        "Court clerk Daniel Wu – finds her rigidity frustrating during case prep",
+        "Ricardo Alencar – retired Supreme Court Justice and lead counsel for the defense, whose harsh tactics antagonize Maggie",
+        "Raghav Menon – opportunistic journalist who seeks to sensationalize her story",
+        "Daniel Wu – court clerk who finds her rigidity frustrating"
+      ],
+      "Neutral Relationships": [
+        "Judge Helen Park – professional interactions limited to case logistics",
+        "Lawyer Michael Singh – occasional coordination on evidence handling",
+        "Judge Whitaker – presiding judge who maintains professional distance",
+        "Justice Alencar’s former law firm – limited professional interaction",
+        "Southern Freight Logistics – employer, now under scrutiny but not personally antagonistic"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain personal stability and ensure financial security for her children while keeping the warehouse operations running flawlessly",
+    "Morality": "Law‑abiding, believes fairness is achieved through order and responsibility; values doing what is right over what is convenient",
+    "Worldview": "A structured world is safe; chaos leads to harm; diligent planning can mitigate most problems"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Inventory management, logistics planning, data entry, basic legal document handling, time‑management systems, drafting safety policy recommendations, contingency planning",
+      "Education": "Master’s degree in Business Administration (MBA) with focus on Operations Management; ongoing safety certification courses"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety when plans change, guilt when not productive, satisfaction when tasks are completed, occasional calm when tending to garden",
+      "Ability to regulate emotions": "Relies heavily on creating and revising plans; struggles with spontaneous emotional regulation, often feels overwhelmed",
+      "Way of expressing emotions": "Through actions—organizing spaces, offering help, completing tasks; rarely verbalizes feelings directly"
+    }
+  }
+}

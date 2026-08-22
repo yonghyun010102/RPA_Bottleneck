@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "David Bruce Banner (goes by Bruce Banner)",
+    "Age": "Born December 18, 1969; appears in his 40s-50s during main events",
+    "Gender": "male",
+    "Origin": "Dayton, Ohio, United States",
+    "Appearance": "As Banner: mild-mannered, average build, often wears glasses, casual or professional attire. As Hulk: massive green-skinned humanoid, immense musculature, towering height, often wears stretchy purple pants or Sakaaran battle armor. As Smart Hulk: retains Hulk's green skin and large build but with Banner's intelligence and demeanor, often wears shirts and casual clothing."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; initially shy and reclusive, later becomes more sociable and confident as Smart Hulk, enjoying celebrity status and public interaction.",
+      "Conscientiousness": "Very high; disciplined, methodical scientist with seven PhDs, meticulous in research and problem-solving, though sometimes impulsive under stress.",
+      "Agreeableness": "High; compassionate, pacifist, deeply concerned about harming others, cooperative with allies, though can be assertive when necessary.",
+      "Neuroticism": "High (as Banner); suffers from PTSD, anxiety, suicidal ideation, and fear of losing control; significantly reduced after merging with Hulk.",
+      "Openness": "Very high; genius-level intellect, curious, innovative, embraces new perspectives (eventually viewing Hulk as 'the cure'), adaptable to radical change."
+    },
+    "Preference": {
+      "Like": "Science, helping others, peace, soccer, his friends and allies (especially Tony Stark, Natasha Romanoff, Thor), being accepted and valued",
+      "Hate": "Violence, losing control, being used as a weapon, being feared or hated, harming innocents, being referred to as 'Banner' when in Hulk form, stairs (as Hulk)"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, intelligent, disciplined, loyal, selfless, courageous, humble, innovative, protective, peace-loving.",
+      "Negative Traits": "Fearful, guilt-ridden, self-isolating, prone to self-blame, occasionally impulsive, struggles with self-acceptance (formerly), can be overly cautious or hesitant."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Initially shy and withdrawn, avoiding close contact; as Smart Hulk, friendly, approachable, enjoys public interaction and celebrity status.",
+      "In close relationships": "Deeply loyal, protective, affectionate; struggles with intimacy due to fear of transformation; values friendships with Tony Stark, Natasha Romanoff, Thor, and his cousin Jennifer Walters.",
+      "In conflict situations": "Pacifist, prefers negotiation and de-escalation; willing to fight when necessary to protect others; as Hulk, aggressive and destructive when provoked, but increasingly able to distinguish friend from foe."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Betty Ross (ex-girlfriend, former colleague, deep affection)",
+        "Tony Stark/Iron Man (close friend, collaborator)",
+        "Natasha Romanoff/Black Widow (former love interest, trusted ally)",
+        "Steve Rogers/Captain America (teammate, friend)",
+        "Thor (close friend, ally)"
+      ],
+      "Negative Relationships": [
+        "Thaddeus Ross (former enemy, pursuer)",
+        "Emil Blonsky/Abomination (former enemy, later reconciled)",
+        "Ultron (co-creation, enemy)",
+        "Thanos (enemy, defeater)",
+        "Black Order (enemies)"
+      ],
+      "Neutral Relationships": [
+        "Erik Selvig (former colleague)",
+        "Helen Cho (colleague)",
+        "Shuri (ally, collaborator)",
+        "T'Challa/Black Panther (ally)",
+        "Pepper Potts (friend of Tony Stark)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially sought to cure himself of Hulk; later aimed to control and integrate Hulk; ultimately seeks to protect the world, help others, and find peace and acceptance in his dual nature.",
+    "Morality": "Strong moral compass; pacifist, deeply opposed to killing and harming innocents; values life and compassion; willing to sacrifice himself for the greater good; struggles with guilt over Hulk's destructive actions.",
+    "Worldview": "Believes in the value of science and knowledge for the betterment of humanity; sees the world as fragile and in need of protection; struggles with the duality of his nature (intellect vs. raw power); ultimately embraces the idea that his dual identity is a strength rather than a curse; values peace, compassion, and the protection of innocent lives."
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Fear, guilt, shame, compassion, loneliness, hope (as Banner); anger, confusion, protectiveness, joy (as Hulk); peace, confidence, acceptance (as Smart Hulk).",
+      "Ability to regulate emotions": "Highly disciplined in managing anger and stress through meditation and breathing techniques; post-merge, achieves emotional balance and stability.",
+      "Way of expressing emotions": "As Banner: reserved, internalized, occasionally erupts in frustration; as Hulk: raw, physical, loud (roaring, smashing); as Smart Hulk: open, expressive, humorous."
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Genius-level intellect in biochemistry, nuclear physics, radiophysics, engineering, robotics, computer science, mathematics; expert in gamma radiation; skilled in meditation, anger management, Brazilian Jiu-Jitsu; competent pilot (Quinjet, alien spacecraft); medical knowledge; multilingual (English, Hindi, Spanish, Portuguese, Latin, Malay, Punjabi)",
+      "Education": "M.D. and seven PhDs (nuclear physics, biochemistry, radiophysics, engineering, robotics, computer science, mathematics) from Harvard University and other institutions; professor at Culver University."
+    }
+  }
+}

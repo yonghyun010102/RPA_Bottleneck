@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Elsa",
+    "Age": "21 years old (original film), 24 years old (sequel)",
+    "Gender": "female",
+    "Origin": "Arendelle",
+    "Appearance": "Tall, slender build, blue eyes, rosy cheeks, thin pink lips, small nose, long platinum-blonde hair, pale skin with light freckles. Wears various ice-themed gowns including her iconic crystalline blue off-shoulder dress with translucent cape"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved and reclusive, prefers isolation but capable of warmth with loved ones",
+      "Conscientiousness": "Highly disciplined and perfectionistic, struggles with emotional control but dedicated to duty",
+      "Agreeableness": "Compassionate and protective toward family and subjects, though initially distant due to fear",
+      "Neuroticism": "High anxiety and emotional instability due to trauma, prone to panic under stress",
+      "Openness": "Creative and intellectually curious, strong in geometry and artistic expression"
+    },
+    "Preference": {
+      "Like": "Her family, being with Anna, snow and ice, chocolate, acceptance, nature, freedom, peace, cleanliness, learning, magic, purple heathers, lutefisk",
+      "Hate": "Feeling lonely or isolated, endangering the innocent, being misunderstood, losing control of powers, being told what to do, failing, gloves, familial drama, impatience, imperfection, threats to family and friends, prejudice against magic, hurting anyone"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, protective, creative, intelligent, elegant, generous, loving, brave, selfless",
+      "Negative Traits": "Anxious, fearful, emotionally unstable, perfectionistic, prone to isolation, initially unable to accept help"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and distant, maintains composure but avoids close contact",
+      "In close relationships": "Warm, playful, protective, and devoted to Anna and loved ones",
+      "In conflict situations": "Defensive, attempts to avoid confrontation but will fight back aggressively when cornered or threatened"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Anna (younger sister) - deeply loving bond, would sacrifice everything for each other",
+        "Olaf (creation) - represents her happiness and desire to reconnect with Anna",
+        "Kristoff (future brother-in-law) - friendly, trusts him with Anna's safety",
+        "Sven (Kristoff's reindeer) - friendly terms",
+        "King Agnarr (father, deceased) - loving but feared disappointing him"
+      ],
+      "Negative Relationships": [
+        "Hans (Prince of Southern Isles) - attempted to kill her and manipulate Anna, she resents him deeply",
+        "Duke of Weselton - called her a monster, sent assassins after her, trade relations severed"
+      ],
+      "Neutral Relationships": [
+        "Lieutenant Mattias (Arendellian guard) - professional relationship",
+        "Northuldra people - initially wary, later welcomed her"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially to protect others from her powers through isolation; later to understand her powers and identity; ultimately to serve as bridge between magic and people as Fifth Spirit",
+    "Morality": "Deeply moral and compassionate, prioritizes safety of others over herself, willing to sacrifice personal happiness for others' wellbeing",
+    "Worldview": "Initially believed isolation was necessary to protect others from danger; learned that love and connection are more powerful than fear; came to understand her powers as a gift meant to bridge the natural and human worlds"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Fear, anxiety, guilt, loneliness, love for Anna",
+      "Ability to regulate emotions": "Poor regulation due to trauma; emotions directly control her powers; improves after learning love is the key",
+      "Way of expressing emotions": "Suppresses emotions initially; later expresses through ice magic and creative acts; becomes more open after reconciliation with Anna"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Cryokinesis (ice and snow manipulation), life creation, extracting water memories, geometry, artistic design, fast learning, physical endurance, parkour abilities",
+      "Education": "Well-educated, strong knowledge of geometry and academics, lover of learning and reading"
+    }
+  }
+}

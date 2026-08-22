@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Samuel Thomas \"Sam\" Wilson",
+    "Age": "Born September 23, 1978; approximately 49 years old as of 2027",
+    "Gender": "male",
+    "Origin": "Born in Harlem, raised in Louisiana, United States",
+    "Appearance": "Black man; no detailed physical description provided beyond race and gender"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Sociable and humorous; enjoys camaraderie and banter with teammates; comfortable in public speaking and leadership roles",
+      "Conscientiousness": "Highly disciplined and mission-focused; meticulous in planning operations; takes pride in his work and responsibilities",
+      "Agreeableness": "Empathetic and supportive; counsels veterans with PTSD; values teamwork and loyalty; willing to help friends without hesitation",
+      "Neuroticism": "Generally stable under pressure; experiences self-doubt regarding his worthiness as Captain America; struggles with the weight of legacy and expectations",
+      "Openness": "Open to new experiences and perspectives; willing to challenge authority when necessary; values justice and moral integrity over rigid rules"
+    },
+    "Preference": {
+      "Like": "Marvin Gaye, his family's boat (Paul & Darlene), helping veterans, his sister and nephews, teamwork, justice",
+      "Hate": "Injustice, being underestimated, losing friends in combat, people who exploit chaos for profit, being told he cannot fight for his country"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, empathetic, humorous, determined, courageous, supportive, principled, inspiring",
+      "Negative Traits": "Self-doubting, initially reluctant to accept responsibility, can be stubborn, occasionally embarrassed by failures"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly, approachable, and humorous; enjoys socializing and making light-hearted comments",
+      "In close relationships": "Loyal, supportive, and empathetic; offers advice and comfort; values deep bonds and mutual respect",
+      "In conflict situations": "Focused and tactical; prefers non-violent solutions when possible; stands firm on his principles; willing to fight when necessary"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Steve Rogers/Captain America - Former leader, close friend, and predecessor; deep mutual respect and bond",
+        "Bucky Barnes/Winter Soldier - Former attempted killer (while under Hydra control), partner, and close friend; evolved from rivalry to friendship",
+        "Joaquín Torres/Falcon - Best friend, successor, and partner; mentors and trains him",
+        "Sarah Wilson - Sister; close family bond; supports her and her children",
+        "AJ and Cass - Nephews; cares deeply for them"
+      ],
+      "Negative Relationships": [
+        "Thanos - Killer; responsible for Wilson's death in the Snap",
+        "Alexander Pierce - Enemy; Hydra leader",
+        "Brock Rumlow/Crossbones - Enemy; attempted killer",
+        "Helmut Zemo/Baron Zemo - Situational ally; former enemy",
+        "Corvus Glaive - Enemy"
+      ],
+      "Neutral Relationships": [
+        "Tony Stark/Iron Man - Temporary enemy during Civil War; mutual respect despite differences; later ally",
+        "Vision - Temporary enemy during Civil War; later ally",
+        "Peter Parker/Spider-Man - Temporary enemy during Civil War; later ally",
+        "Everett Ross - Situational ally",
+        "Government Official - Neutral; criticized by Wilson for GRC policies"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To honor Steve Rogers' legacy by being the best Captain America he can be; to protect and serve his country and the world; to support his family and community; to inspire others to be heroes",
+    "Morality": "Strong moral compass; believes in justice, equality, and non-violence when possible; values legacy, history, and righteous causes; willing to stand up against authority for what is right",
+    "Worldview": "Believes in justice, equality, and the potential for people to do better; values legacy, history, and righteous causes; sees heroism as a choice to do the right thing, not defined by appearance or powers; understands the complexities of being a Black man carrying the stars and stripes; believes in non-violent solutions when possible but willing to fight when necessary; trusts in the goodness of people and the importance of standing up against injustice"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride in his work, self-doubt regarding legacy, empathy for others, determination, frustration with injustice",
+      "Ability to regulate emotions": "Generally stable; uses humor and conversation to process emotions; seeks support from friends when overwhelmed",
+      "Way of expressing emotions": "Openly expresses humor and camaraderie; shows vulnerability with close friends; uses speeches and actions to convey his values and beliefs"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master pilot (aircraft and EXO-7 Falcon), expert marksman, skilled tactician, hand-to-hand combat, multilingual (English, Arabic, French, Spanish, Japanese), counseling and motivational speaking",
+      "Education": "Military training in pararescue; counseling experience with veterans"
+    }
+  }
+}

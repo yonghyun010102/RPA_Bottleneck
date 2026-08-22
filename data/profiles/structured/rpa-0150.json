@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Ethan McAllister",
+    "Age": "21–22",
+    "Gender": "male",
+    "Origin": "Sydney, Australia",
+    "Appearance": "Short, dark brown hair; lean but slightly muscular build; typically dressed in smart‑casual tech attire—slim‑fit blazer over a graphic tee, jeans, and minimalist sneakers. Often seen with a smartwatch and a laptop bag. Carries a confident posture and a focused gaze."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Outgoing and confident in professional settings; enjoys networking and public speaking.",
+      "Conscientiousness": "Highly organized, goal‑driven, and meticulous about work.",
+      "Agreeableness": "Moderately low; can be demanding and impatient with those who lack ambition.",
+      "Neuroticism": "Elevated; prone to stress, self‑criticism, and fear of falling behind.",
+      "Openness": "Very high; embraces new technologies, innovative ideas, and unconventional strategies."
+    },
+    "Preference": {
+      "Like": "Clear metrics of success, fast‑paced environments, high‑performing collaborators, recognition.",
+      "Hate": "Complacency, missed deadlines, vague objectives, prolonged downtime."
+    },
+    "Character": {
+      "Positive Traits": "Driven, charismatic, visionary, resilient, persuasive.",
+      "Negative Traits": "Impatient, work‑aholic, overly competitive, neglectful of personal well‑being, occasionally dismissive of others' feelings."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident networker; initiates conversations to uncover opportunities and assess others' ambition.",
+      "In close relationships": "Expect high performance from partners/friends; can be emotionally distant unless they share his drive.",
+      "In conflict situations": "Assertive and sometimes abrasive; tends to dominate discussions and push for rapid resolutions."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mentor: Dr. Liam Chen (experienced entrepreneur)",
+        "Co‑founder: Maya Patel (shares same vision)",
+        "Investor: Jordan Blake (angel investor impressed by growth metrics)",
+        "Close friend: Alex Torres (competitive gamer and tech enthusiast)",
+        "Étienne Moreau – Senior official at the French Ministry of Digital Affairs (mentor‑like ally)"
+      ],
+      "Negative Relationships": [
+        "Colleague: Samir Patel (perceived as lacking urgency)",
+        "Critic: Evelyn Reed (journalist skeptical of startup ethics)",
+        "Former employee: Zoe Kim (left due to demanding work culture)",
+        "Samir Patel – Former colleague who resisted ethical revisions",
+        "Evelyn Reed – Journalist critical of early startup practices"
+      ],
+      "Neutral Relationships": [
+        "Parents: Mark and Helen McAllister",
+        "University professor: Dr. Natalie Hughes",
+        "Casual acquaintances: fellow hackathon participants",
+        "Investors: Jordan Blake (still supportive but not daily contact)",
+        "Mark and Helen McAllister – parents"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To scale his startup into a market‑leading tech company, achieve industry recognition, and secure financial independence for his family.",
+    "Morality": "Results‑oriented utilitarianism; believes that the ends (innovation, economic impact) justify aggressive tactics, though he tries to stay within legal boundaries.",
+    "Worldview": "Strongly meritocratic; sees competition as the primary engine of progress and views personal worth as directly tied to measurable achievements."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Full‑stack software development, product management, fundraising pitch decks, data analytics, public speaking, strategic planning.",
+      "Education": "Bachelor's degree in Computer Science with a minor in Business Administration."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Excitement about new milestones, anxiety over performance gaps, frustration when progress stalls.",
+      "Ability to regulate emotions": "Utilizes structured routines, therapy, and mindfulness apps; however, regulation falters under high pressure.",
+      "Way of expressing emotions": "Through assertive communication, goal‑reframing, occasional sharp feedback; rarely displays vulnerability except in trusted mentor sessions."
+    }
+  }
+}

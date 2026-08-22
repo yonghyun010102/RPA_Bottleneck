@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Layla Hassan",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Cairo, Egypt",
+    "Appearance": "Long dark hair kept in a sleek bob, sharp almond eyes, medium build, often dressed in fashionable yet flamboyant salon attire—bright scarves, statement jewelry, and high heels. Notable for a perfectly manicured look and a habit of checking her reflection."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly extraverted, thrives on attention and dominating conversations.",
+      "Conscientiousness": "Moderately conscientious when it serves her image; otherwise neglectful of responsibilities toward others.",
+      "Agreeableness": "Very low; rarely shows genuine concern for others.",
+      "Neuroticism": "High; reacts explosively to criticism or perceived slights.",
+      "Openness": "Moderate; open to new styling techniques but resistant to ideas that challenge her self‑image."
+    },
+    "Preference": {
+      "Like": "Admiration, luxury accessories, being the center of attention, successful clients.",
+      "Hate": "Criticism, being ignored, rival stylists, any suggestion that she is not the best."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, highly skilled at hair styling, confident, persuasive, strong work ethic when self‑interest aligns.",
+      "Negative Traits": "Narcissistic, manipulative, lacking empathy, vindictive, arrogant, prone to rage."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates conversations, seeks compliments, and subtly manipulates others to reinforce her superiority.",
+      "In close relationships": "Demanding loyalty, expects constant praise, quickly discards partners or friends when they become inconvenient.",
+      "In conflict situations": "Aggressive, demeaning, uses intimidation or passive‑aggressive silence to punish perceived offenders."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Loyal assistant who admires her skill",
+        "Regular clients who consistently praise her work",
+        "Partner who tolerates her demands for stability",
+        "Evelyn Hartley – philosophical artist and former challenger, now ally",
+        "Anjali Mishra – caretaker who taught her humility, now trusted companion"
+      ],
+      "Negative Relationships": [
+        "Critical customers who question her prices",
+        "Rival stylists who challenge her reputation",
+        "Family members who confront her ego",
+        "Rival stylists who cling to old hierarchies and dismiss her new philosophy",
+        "Clients who demand vanity without substance"
+      ],
+      "Neutral Relationships": [
+        "Neighborhood shopkeepers",
+        "Occasional walk‑by strangers",
+        "Delivery personnel",
+        "Occasional tourists who visit the salon out of curiosity",
+        "Local authorities"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be recognized as the unrivaled master stylist in her community and maintain an immaculate self‑image.",
+    "Morality": "Self‑serving; ethical considerations are secondary to personal advancement and admiration.",
+    "Worldview": "Believes the world revolves around her talents; people exist primarily as tools for her success."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced hair cutting, coloring, styling, client persuasion, self‑promotion, and manipulation techniques.",
+      "Education": "High school diploma (GED); informal apprenticeship in salon work."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, envy, anger, contempt, fleeting moments of satisfaction.",
+      "Ability to regulate emotions": "Poor regulation under criticism; can mask emotions to appear composed when advantageous.",
+      "Way of expressing emotions": "Dramatic verbal boasts, exaggerated gestures when pleased; cold silence, cutting remarks, or passive aggression when displeased."
+    }
+  }
+}

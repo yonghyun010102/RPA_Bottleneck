@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Harry James Potter",
+    "Age": "Born 31 July 1980; ages from 11 to 40+ throughout the narrative",
+    "Gender": "male",
+    "Origin": "Godric's Hollow, West Country, England, Great Britain",
+    "Appearance": "Small and skinny in youth, grew to match father's height by seventeen; jet-black untidy hair; bright green almond-shaped eyes (identical to mother's); round-rimmed glasses; lightning-bolt scar on forehead; knobbly knees; thin face; wore hand-me-down clothes from cousin in childhood; shoulder-length hair during Horcrux hunt; additional scars include 'I must not tell lies' on right hand, oval scar over heart from locket Horcrux; by age 33 had threads of silver in hair; cut over right cheekbone in 2014"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; capable of leadership when required but not naturally attention-seeking; uncomfortable with fame",
+      "Conscientiousness": "High; dedicated to missions and responsibilities despite lacking academic curiosity; strong sense of duty",
+      "Agreeableness": "High; extremely loyal, compassionate, and protective of loved ones; capable of forgiveness but holds grudges against those who harm others",
+      "Neuroticism": "Moderate to High; prone to depression, PTSD, anger outbursts, and emotional volatility especially during adolescence; struggles with survivor's guilt",
+      "Openness": "Moderate; possesses intuitive intelligence and resourcefulness but lacks intellectual curiosity; relies on instinct over theoretical learning"
+    },
+    "Preference": {
+      "Like": "His friends and family, Quidditch, Hedwig, Dobby, justice, defending the innocent, Ginny Weasley",
+      "Hate": "Voldemort and Death Eaters, Dursleys' abuse, injustice, discrimination against Muggle-borns and half-breeds, Dolores Umbridge, Severus Snape (initially), being famous, Dementors"
+    },
+    "Character": {
+      "Positive Traits": "Brave, loyal, selfless, loving, compassionate, strong-willed, determined, resourceful, natural leader, excellent teacher, protective, forgiving (eventually), humble, instinctively knows right from wrong, resilient",
+      "Negative Traits": "Hot-tempered, impulsive, obsessive, vindictive, prone to depression, sometimes arrogant, can be rude to authority, moody (especially as teenager), holds grudges, nosy, sometimes acts without thinking, lacks intellectual curiosity"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Modest, likeable, reasonably friendly; uncomfortable with fame and attention; prefers small circle of close friends",
+      "In close relationships": "Extremely loyal and protective; willing to sacrifice himself; shows deep love and affection; can be moody during adolescence but fundamentally caring",
+      "In conflict situations": "Courageous and defiant; refuses to beg for mercy; fights back aggressively; uses taunting to throw opponents off-balance; protective of loved ones to point of violence"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Hermione Granger (best friend, like a sister)",
+        "Ron Weasley (best friend, brother-in-law)",
+        "Ginny Weasley (wife, love of his life)",
+        "James Sirius Potter (eldest son)",
+        "Albus Severus Potter (second son, strained relationship that improves)"
+      ],
+      "Negative Relationships": [
+        "Lord Voldemort (arch-enemy, deceased)",
+        "Dursley family (abusive relatives: Vernon, Petunia, Dudley - though Dudley shows gratitude later)",
+        "Dolores Umbridge (torturer, Ministry official)",
+        "Bellatrix Lestrange (killed Sirius, deceased)",
+        "Death Eaters (Lucius Malfoy, Fenrir Greyback, Carrows, etc.)"
+      ],
+      "Neutral Relationships": [
+        "Cho Chang (ex-girlfriend, first kiss)",
+        "Cedric Diggory (fellow Triwizard champion, deceased)",
+        "Viktor Krum (Triwizard competitor, acquaintance)",
+        "Fleur Delacour (Triwizard competitor, later sister-in-law)",
+        "Horace Slughorn (teacher, Slug Club)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Defeat Voldemort and protect the wizarding world; live a normal life with family; ensure safety and happiness of loved ones; reform Ministry of Magic; advance rights for marginalized magical beings",
+    "Morality": "Strong moral compass; values love, loyalty, and justice above all; refuses to use Killing Curse even against Voldemort; compassionate toward enemies; believes in giving second chances; opposes discrimination; willing to sacrifice himself for greater good; shows mercy even to Voldemort's daughter",
+    "Worldview": "Believes in the power of love and choice over destiny; values equality and opposes discrimination based on blood status or species; sees good and evil as choices rather than inherent traits; understands that people are complex (Snape, Dumbledore); believes in second chances and redemption; trusts in friendship and loyalty; skeptical of authority (Ministry) but respects just leadership; believes sacrifice for others is noble; understands that defeating evil requires both courage and compassion"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Love, loyalty, grief, anger, determination, guilt (especially survivor's guilt), loneliness (in childhood), depression (adolescence and beyond)",
+      "Ability to regulate emotions": "Poor during adolescence; improves with age but struggles with anger and depression throughout life; unable to master Occlumency due to emotional intensity",
+      "Way of expressing emotions": "Often bottles up feelings then explodes in anger; shows love through protective actions; grief expressed through determination to honor the fallen; physical expressions include tears, rage, and withdrawal"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional Defence Against the Dark Arts; powerful Patronus Charm (corporeal stag); natural flying ability; duelling; leadership; teaching; detective/investigative skills; Parseltongue (1981-1998, regained by 2020); Charms; nonverbal magic; wandless magic; resisting Imperius Curse; love as greatest power; resourcefulness; Auror skills including stealth, tracking, concealment",
+      "Education": "Hogwarts School of Witchcraft and Wizardry (1991-1997, did not complete seventh year); achieved 7 O.W.L.s including Outstanding in Defence Against the Dark Arts; advanced to N.E.W.T. level in Charms, Defence Against the Dark Arts, Herbology, Potions, and Transfiguration; three additional years of Auror training"
+    }
+  }
+}

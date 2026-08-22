@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Aiko Nakamura",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "Tokyo, Japan",
+    "Appearance": "Shoulder‑length dark hair, slender build, often dressed in comfortable home attire with subtle makeup; expressive almond‑shaped eyes that quickly mirror those of the person she is speaking with."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, energized by interaction, seeks to be the center of attention.",
+      "Conscientiousness": "Moderately organized; maintains routines for the child but struggles with personal consistency.",
+      "Agreeableness": "Very cooperative and eager to please, adapts tone to match others.",
+      "Neuroticism": "High; fears rejection, experiences chronic existential loneliness.",
+      "Openness": "Moderate; curious about people and trends, but pragmatic in daily survival."
+    },
+    "Preference": {
+      "Like": "Praise, compliments, casual gatherings, being perceived as likable and competent.",
+      "Hate": "Confrontations that expose her true feelings, deep vulnerability, outright rejection."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, empathetic observer, adaptable, skilled at conflict de‑escalation.",
+      "Negative Traits": "Inauthentic, avoids intimacy, dependent on external validation, prone to self‑doubt."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages warmly, mirrors body language, reads the room instantly and tailors conversation.",
+      "In close relationships": "Keeps emotional distance, maintains a polished façade, avoids discussing personal fears or past.",
+      "In conflict situations": "Becomes defensive, attempts to placate, may withdraw or subtly manipulate to preserve the mask."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ms. Sato (neighbor who offers occasional childcare help)",
+        "Yuki Tanaka (friend from a parenting support group)",
+        "Haruto Nakamura (her 5‑year‑old son)",
+        "Haruki \"Haru\" Nakamura (5‑month‑old son)",
+        "Echo community members who reacted positively to her meme"
+      ],
+      "Negative Relationships": [
+        "Mr. Kudo (overbearing landlord who questions her stability)",
+        "Akiro Fujimoto (ex‑partner who left after discovering her emotional distance)",
+        "Anonymous online trolls who criticized her Echo posts"
+      ],
+      "Neutral Relationships": [
+        "Delivery driver Mr. Hayashi",
+        "Cashier at the local convenience store",
+        "Acquaintances from the community center"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Provide a stable, safe environment for her child while maintaining the social mask that keeps her loved and accepted.",
+    "Morality": "Pragmatic; prioritizes personal and child’s welfare over strict ethical codes, willing to bend truth to avoid vulnerability.",
+    "Worldview": "Paranoid and distrustful of deep connections; believes reality can be manipulated and that revealing her true self would lead to abandonment."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Social perception, emotional mirroring, conflict de‑escalation, basic parenting, household management, limited business knowledge from associate's degree.",
+      "Education": "Associate's degree in Business Administration"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, fleeting joy when praised, chronic loneliness, fear of rejection.",
+      "Ability to regulate emotions": "Can mask emotions outwardly with practiced composure, but internal regulation is weak; often experiences internal turmoil.",
+      "Way of expressing emotions": "Through tone modulation, body language, and carefully chosen words; rarely shows raw vulnerability, instead displays a polished, socially acceptable demeanor."
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Claire Moreau",
+    "Age": "58",
+    "Gender": "female",
+    "Origin": "Paris, France",
+    "Appearance": "Short-cropped grey hair, lean but sturdy build, often wears worn jeans, a faded leather jacket, and sturdy boots; carries a small satchel of tools; sharp eyes that seem to assess everything."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately outgoing, speaks up when needed",
+      "Conscientiousness": "Highly self-disciplined in personal matters, but dismissive of external expectations",
+      "Agreeableness": "Low; prefers honesty over harmony",
+      "Neuroticism": "Elevated; prone to frustration and anxiety when controlled",
+      "Openness": "High; open to unconventional ideas and multiverse possibilities"
+    },
+    "Preference": {
+      "Like": "Authenticity, people who stand their ground, gritty independence",
+      "Hate": "Controlling authority, hypocrisy, people who capitulate easily"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, honest, determined, resourceful, resilient, increasingly collaborative.",
+      "Negative Traits": "Abrasive, stubborn, distrustful, prone to isolation, quick to anger, tends to view cooperation as a weakness"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps a cautious distance, observes before engaging; speaks only when she has something to say",
+      "In close relationships": "Protective, fiercely loyal, candid to the point of discomfort; shares inner thoughts only with a trusted few",
+      "In conflict situations": "Confrontational, refuses to back down, may become hostile or physically active"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Sophie Dubois (long‑time friend who earned Claire's trust)",
+        "Jean Lefevre (former coworker who respects her independence)",
+        "Sophie Dubois (long‑time friend)",
+        "Jean Lefevre (former coworker)",
+        "Arthur McAllister (multiversal collaborator)"
+      ],
+      "Negative Relationships": [
+        "Marc Moreau (ex‑husband, source of custody loss)",
+        "Various former supervisors who tried to control her",
+        "Marc Moreau (ex‑husband)",
+        "Former supervisors who tried to control her",
+        "Early antagonism with Krzysztof Nowak (resolved)"
+      ],
+      "Neutral Relationships": [
+        "Neighborhood grocery clerk",
+        "Local mail carrier",
+        "Neighbors she exchanges polite nods with",
+        "Neighbors with whom she exchanges polite nods"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Regain control over her own life, prove her self‑worth, and find a stable place where she can live on her own terms",
+    "Morality": "Pragmatic individualist; values personal freedom above collective norms, but will protect those who earn her loyalty",
+    "Worldview": "Skeptical of authority and societal structures; believes strength comes from self‑reliance and authenticity, yet acknowledges the necessity of cooperation after the rift experience"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Basic mechanics, handyman repairs, street smarts, navigating parallel universes through intuition",
+      "Education": "High school diploma / GED"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, resentment, occasional hope, fierce loyalty, underlying anxiety",
+      "Ability to regulate emotions": "Limited; tends to act out physically rather than process feelings internally",
+      "Way of expressing emotions": "Through blunt speech, decisive actions, and physical activity"
+    }
+  }
+}

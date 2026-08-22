@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Peeta Mellark",
+    "Age": "16-18 during the trilogy; 37+ in epilogue",
+    "Gender": "male",
+    "Origin": "District 12",
+    "Appearance": "Ashy blond hair that falls in waves over his forehead, blue eyes (books) or hazel eyes (films), pale skin, stocky and broad-shouldered build, 5'10\", long golden eyelashes. Lost his left leg below the knee (amputated after wolf mutt attack in 74th Games). After Capitol captivity, appeared gaunt, lost over 15 pounds, developed hand tremor and bags under eyes."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; charismatic, socially skilled, builds rapport easily with others and the public",
+      "Conscientiousness": "High; disciplined in training, strategic, reliable, and methodical (double-knots shoelaces, follows routines)",
+      "Agreeableness": "Very high; kind, gentle, empathetic, selfless, assumes the best in people, cooperative",
+      "Neuroticism": "Moderate to high after hijacking; experiences trauma, flashbacks, episodes of rage and confusion; prior to hijacking, relatively stable but capable of anger when provoked",
+      "Openness": "High; artistic, creative (painting, cake decorating, camouflage), curious, imaginative"
+    },
+    "Preference": {
+      "Like": "Sunset orange (favorite color), Katniss Everdeen",
+      "Hate": null
+    },
+    "Character": {
+      "Positive Traits": "Kind, gentle, loving, charismatic, selfless, loyal, artistic, intelligent, strategic, good sense of humor, assumes the best in people, comforting presence, resilient",
+      "Negative Traits": "Can be jealous, occasionally loses temper, pessimistic about his own survival (initially), struggles with feelings of inadequacy regarding his family's lack of faith in him"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Likable, friendly, easygoing, builds rapport easily, assumes the best in people",
+      "In close relationships": "Loving, deeply caring, selfless, protective, comforting, loyal, willing to sacrifice himself for loved ones",
+      "In conflict situations": "Reluctant to fight, non-violent by nature, but capable of bold action and anger when necessary; strategic and cooperative"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Katniss Everdeen (wife; deeply in love with her since age five; star-crossed lovers; married with two children)",
+        "Otho Mellark (father; kind and gentle)",
+        "Haymitch Abernathy (mentor and friend; mutual respect and care)",
+        "Finnick Odair (ally and friend; saved Peeta's life in 75th Games)",
+        "Delly Cartwright (childhood friend; helped him during hijacking recovery)"
+      ],
+      "Negative Relationships": [
+        "Mrs. Mellark (mother; physically and verbally abusive, beat him for mistakes, had no faith in him)",
+        "President Coriolanus Snow (enemy; orchestrated his capture and torture)",
+        "Cato (enemy; cut him severely in 74th Games)",
+        "The Capitol (enemy; tortured and hijacked him)"
+      ],
+      "Neutral Relationships": [
+        "First and second Mellark sons (older brothers; not close; both died in District 12 bombing)",
+        "Gale Hawthorne (complicated; Peeta was jealous of him but accepted Katniss's feelings; Gale helped rescue Peeta; they spoke as cautious acquaintances)",
+        "Johanna Mason (ally; tortured together in Capitol)",
+        "Beetee (ally in 75th Games)",
+        "Portia (stylist)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To die as himself and show the Capitol they don't own him; to protect Katniss and ensure her survival; to recover his true self after hijacking; to build a peaceful life with Katniss and their children",
+    "Morality": "Strong moral principles; values individual autonomy and humanity; refuses to be dehumanized by the Capitol; selfless and willing to sacrifice for others; gentle and non-violent by nature",
+    "Worldview": "Believes in preserving one's humanity and identity even in the face of dehumanizing systems like the Hunger Games; values individual autonomy and refuses to be merely 'a piece in their Games'; sees hope and rebirth as essential to survival and healing"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Love, devotion, jealousy (of Gale), hope, guilt, confusion and fear (after hijacking)",
+      "Ability to regulate emotions": "Generally good emotional regulation before hijacking; able to keep secrets and work strategically with Haymitch; after hijacking, severely impaired regulation, experiences uncontrollable rage and confusion",
+      "Way of expressing emotions": "Openly expresses love and care through words and actions; uses art to process emotions; after hijacking, expresses through violent outbursts or withdrawal"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert artist (frosting cakes, camouflage, painting); strong in hand-to-hand combat and wrestling (came in second in District 12 wrestling contest); skilled with knives, spears, and machetes; gifted public speaker and manipulator of words; excellent liar and deceiver; able to lift hundred-pound flour bags easily",
+      "Education": null
+    }
+  }
+}

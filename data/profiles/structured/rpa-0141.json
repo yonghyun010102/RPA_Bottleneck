@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Helga Weber",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Munich, Germany",
+    "Appearance": "Shoulder‑length ash‑blonde hair, gaunt build, faded coat with patches, a faint scar on her left cheek, tired but sharp eyes that constantly scan for attention."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly assertive, craves attention and dominates social settings",
+      "Conscientiousness": "Low; shows little discipline beyond self‑interest",
+      "Agreeableness": "Very low; manipulative and indifferent to others' needs",
+      "Neuroticism": "High; reacts explosively to criticism or perceived slights",
+      "Openness": "Moderate; adaptable enough to survive but not creatively inclined"
+    },
+    "Preference": {
+      "Like": "Admiration, control, being the center of attention, loyal followers",
+      "Hate": "Criticism, being ignored, anyone questioning her authority"
+    },
+    "Character": {
+      "Positive Traits": "Resourceful, quick decision‑making, charismatic when needed, strategic mind for survival logistics",
+      "Negative Traits": "Narcissistic, manipulative, cold, lacks genuine empathy, vindictive"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates conversation, steers topics back to herself, seeks validation from any listener",
+      "In close relationships": "Uses family and close allies as tools, offers superficial affection, discards them when no longer useful",
+      "In conflict situations": "Escalates to aggression, punishes dissenters, threatens violence to re‑assert dominance"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Her husband (as long as he supports her ambitions)",
+        "A small group of loyal followers who admire her perceived strength",
+        "Derrick Malone – council member, detail‑oriented notebook keeper",
+        "Victor Caldwell – bureaucratic overseer, keeper of forms and protocols",
+        "Maya – teenage sharpshooter, moral compass and voice of the youth"
+      ],
+      "Negative Relationships": [
+        "Other survivor group leaders who challenge her claim",
+        "Anyone who openly criticizes or refuses to obey her",
+        "The infected (zombies) – she views them as obstacles but not personal enemies",
+        "Rival survivor groups that challenge the settlement’s autonomy",
+        "Individuals who consistently undermine council decisions"
+      ],
+      "Neutral Relationships": [
+        "Random strangers encountered while scavenging",
+        "Former coworkers from her pre‑apocalypse life",
+        "Occasional scavengers passing through the hall",
+        "Former coworkers from Helga’s pre‑apocalypse office life",
+        "Former coworkers from her pre‑apocalypse office job"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become the undisputed leader of the survivor community and be revered as the ultimate authority",
+    "Morality": "Self‑serving and amoral; values personal power above all else",
+    "Worldview": "Believes she is inherently superior and destined to rule; everyone else exists to serve her needs"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Scavenging, basic firearms handling, improvised shelter construction, psychological manipulation, strategic planning for group control, rapid map drawing, improvisational leadership",
+      "Education": "High school diploma / GED"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Inflated pride, anger, jealousy, occasional fleeting insecurity",
+      "Ability to regulate emotions": "Can mask insecurity with confident bravado, but erupts violently when criticized",
+      "Way of expressing emotions": "Through grandiose storytelling, condescending remarks, and occasional violent outbursts"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "John (Homelander)",
+    "Age": "43 (as of Season 4)",
+    "Gender": "male",
+    "Origin": "Born in a Vought laboratory in spring 1981; biological father is Soldier Boy, surrogate mother was a homeless runaway",
+    "Appearance": "Tall, blond hair, fair skin, blue eyes. Wears a red, white, and blue suit with gold shoulder pads, red gloves and boots, and a cape resembling the American flag. Appears more muscular in suit than he actually is; lean build when nude."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Publicly charismatic and attention-seeking; privately isolated and emotionally detached",
+      "Conscientiousness": "Impulsive and reckless; lacks long-term planning despite strategic cunning",
+      "Agreeableness": "Extremely low; callous, manipulative, and lacking empathy or moral reservations",
+      "Neuroticism": "Highly unstable; suffers from PTSD, dissociative identity disorder, persecution complex, and extreme emotional volatility",
+      "Openness": "Moderate; intelligent and capable of strategic thinking but rigid in worldview and resistant to genuine self-reflection"
+    },
+    "Preference": {
+      "Like": "Being loved and adored by the public; his son Ryan; power and control; Madelyn Stillwell (formerly); Stormfront (formerly); respect from equals",
+      "Hate": "Being lied to or betrayed; feeling weak or inferior; being controlled or manipulated; his traumatic childhood; people who fear him instead of loving him; disabled Supes; being called 'John' (except by Barbara Findley)"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, intelligent, confident, capable of rare genuine affection (Ryan), respects strength and honesty (Butcher, Sister Sage), protective of Ryan (in his own way)",
+      "Negative Traits": "Narcissistic, psychopathic, sadistic, violent, manipulative, insecure, emotionally unstable, hypocritical, callous, impulsive, careless, prejudiced (against disabled Supes, Muslims), sexually abusive, murderous"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Performs a heroic, patriotic, modest persona for the public; charming and affable on camera",
+      "In close relationships": "Manipulative, controlling, and emotionally dependent; seeks maternal figures; capable of rare genuine affection (Ryan, Stormfront, Madelyn); respects equals (Butcher, Sister Sage)",
+      "In conflict situations": "Ruthless, sadistic, and violent; uses intimidation and threats; kills without hesitation; enjoys humiliating enemies; becomes unhinged when challenged"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ryan Butcher (son; genuinely loves in his own way)",
+        "Madelyn Stillwell (former boss and love interest; maternal figure; victim)",
+        "Stormfront (former girlfriend; passionate but limited love)",
+        "Black Noir (friend; valued partner; victim)",
+        "Sister Sage (advisor; respects her intelligence)"
+      ],
+      "Negative Relationships": [
+        "Stan Edgar (former boss; father figure; fears and resents him)",
+        "Jonah Vogelbaum (creator; father figure; victim)",
+        "Barbara Findley (creator; parental figure; tormentor)",
+        "Queen Maeve (ex-girlfriend; former subordinate; enemy)",
+        "Starlight/Annie January (former subordinate; enemy)"
+      ],
+      "Neutral Relationships": [
+        "Black Noir II (subordinate)",
+        "Cate Dunlap (ally)",
+        "Sam Riordan (ally)",
+        "Tek Knight (situational ally; victim)",
+        "Steven Calhoun (political ally)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be loved and adored by everyone; to have a real family; to be free from control; to prove his superiority; to create a Supe-dominated world; to overthrow the U.S. government and rule as a god",
+    "Morality": "Deeply immoral; sees himself as above human morality; willing to kill innocents, rape, and commit mass murder; no empathy or conscience; views humans as inferior 'toys'; hypocritical and self-serving",
+    "Worldview": "Sees himself as a god above all humans and Supes; believes he is superior and entitled to do whatever he wants; views humans as inferior 'toys for amusement'; paranoid about being controlled or persecuted; desires to be loved and worshiped; believes in Supe supremacy; rejects Stormfront's racial ideology but embraces power hierarchy with himself at top"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Rage, insecurity, loneliness, fear of abandonment, need for validation, sadness, paranoia",
+      "Ability to regulate emotions": "Extremely poor; prone to violent outbursts, emotional breakdowns, and impulsive actions; dissociates under extreme stress",
+      "Way of expressing emotions": "Public: fake smiles, tears, and speeches; Private: violence, screaming, crying, sexual acts, hallucinations"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Superhuman strength, nigh-invulnerability, superhuman speed, superhuman stamina, superhuman hearing, superhuman smell, heat vision, X-ray vision, flight, regenerative healing factor; charisma, acting, intimidation, expert combatant (improvised style relying on strength and speed), gifted intelligence, manipulation, stealth proficiency",
+      "Education": "Raised in laboratory; conditioned with American patriotic imagery, Jesus Christ, baseball; taught by tutors (many of whom he killed); no formal education; intelligent but lacks training in governance or business management"
+    }
+  }
+}

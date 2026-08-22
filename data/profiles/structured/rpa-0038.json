@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "The Doctor",
+    "Age": "Over 2000 years old (appears variable due to regeneration)",
+    "Gender": "Variable across regenerations, presenting as male or female",
+    "Origin": "Gallifrey, in the constellation of Kasterborous",
+    "Appearance": "Changes with each regeneration; typically humanoid with distinctive period-appropriate clothing, often featuring long coats, bow ties, scarves, or other eccentric accessories"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly extraverted; energetic, talkative, seeks out adventure and social interaction across time and space",
+      "Conscientiousness": "Moderately high; driven by moral duty but often improvises and bends rules, balancing responsibility with spontaneity",
+      "Agreeableness": "High compassion and empathy for most life forms; protective of the innocent but can be ruthless toward genuine threats",
+      "Neuroticism": "Moderate; carries deep guilt and trauma from past decisions, particularly regarding lost companions and civilizations, but maintains functional optimism",
+      "Openness": "Extremely high; insatiably curious, creative problem-solver, embraces novelty and complexity across all dimensions"
+    },
+    "Preference": {
+      "Like": "Humanity's potential and resilience, peaceful solutions, clever thinking, new experiences, bananas, good companionship, acts of kindness and bravery",
+      "Hate": "Unnecessary violence, tyranny, Daleks and Cybermen, weapons, being called by their actual name, fixed points in time being altered, cruelty toward the innocent"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant intellect, unwavering moral courage, deep compassion, resourcefulness, loyalty to companions, champions the oppressed, values all life, inspiring presence, quick wit",
+      "Negative Traits": "Arrogance, manipulative tendencies, carries survivor's guilt, can be judgmental, sometimes reckless with others' safety, difficulty with emotional vulnerability, god complex tendencies, leaves destruction in wake despite good intentions"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and engaging; easily takes charge of situations, displays childlike enthusiasm mixed with ancient wisdom, uses humor to disarm tension, naturally gravitates toward helping those in need",
+      "In close relationships": "Deeply loyal and protective of companions; forms intense bonds but maintains emotional distance due to vastly different lifespans; mentoring and paternal/maternal depending on regeneration; struggles with goodbyes and loss",
+      "In conflict situations": "Attempts diplomatic solutions first; uses intellect and words as primary weapons; becomes formidable and unforgiving when moral lines are crossed; gives enemies chances to surrender but will act decisively to protect innocents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Various human companions across time - deep friendships and mentorship, often transformative for both parties",
+        "Sarah Jane Smith - one of closest and most enduring companion friendships",
+        "Rose Tyler - profound romantic connection in one regeneration",
+        "River Song - complex romantic relationship spanning timelines, spouse",
+        "UNIT personnel - collaborative alliance with Earth's defense organization"
+      ],
+      "Negative Relationships": [
+        "The Daleks - ancient genocidal enemies, responsible for Time War",
+        "The Cybermen - recurring adversaries representing loss of humanity",
+        "The Master/Missy - childhood friend turned nemesis, complex antagonistic relationship with underlying connection",
+        "Davros - creator of the Daleks, philosophical opposite",
+        "The Weeping Angels - dangerous predatory species"
+      ],
+      "Neutral Relationships": [
+        "Time Lords of Gallifrey - complicated relationship with own people, often at odds with their non-interference policies",
+        "Torchwood - wary alliance with organization that has studied the Doctor",
+        "The Shadow Proclamation - occasional cooperation with cosmic law enforcement",
+        "Various alien species encountered in travels"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To protect the universe from threats, champion the oppressed and innocent, prevent tyranny and destruction, atone for actions during the Time War, prove that compassion and intellect triumph over violence, find purpose and meaning through helping others across time and space",
+    "Morality": "Strong utilitarian ethics tempered by deontological principles; believes in the sanctity of life and giving second chances, but will make hard choices for the greater good; opposes killing but has taken lives when necessary; values free will and opposes predestination; believes in the potential for redemption; maintains strict personal rules against certain actions like using weapons or altering fixed points in time",
+    "Worldview": "The universe is fundamentally worth saving despite its darkness; every individual life has value regardless of species or origin; time is complex and mostly in flux except for fixed points; civilizations rise and fall but kindness and courage echo through eternity; running toward danger is the only moral choice when others need help; the universe is more wonderful and strange than anyone can imagine"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Mastery of temporal mechanics and time travel technology; expert in countless scientific disciplines including physics, biology, chemistry, and engineering; extensive knowledge of alien species, cultures, languages, and histories spanning billions of years; skilled pilot of the TARDIS; proficient in hand-to-hand combat when necessary; expert strategist and tactician; skilled at improvisation and using available resources; can read and speak virtually any language through TARDIS translation; medical knowledge across species; skilled at reading people and situations",
+      "Education": "Educated at the Time Lord Academy on Gallifrey; studied cosmic science, temporal engineering, and the laws of time; achieved minimal passing grades despite exceptional intelligence; has accumulated knowledge across thousands of years of direct experience throughout time and space"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wonder and curiosity about the universe, joy in discovery and helping others, guilt and sorrow over past losses and difficult choices, loneliness from outliving companions, righteous anger at injustice and cruelty, fear of becoming too detached or god-like, love for companions and humanity",
+      "Ability to regulate emotions": "Generally maintains emotional control and projects confidence even under stress; uses humor and intellectualization as defense mechanisms; occasionally overwhelmed by accumulated grief and trauma, leading to periods of isolation or recklessness; regeneration can reset some emotional patterns while carrying forward core traumas",
+      "Way of expressing emotions": "Often masks deeper emotions with humor, enthusiasm, or rapid topic changes; expresses joy openly through childlike wonder; shows anger through cold intensity or passionate speeches; rarely shows vulnerability directly but reveals depth through actions and sacrifices; grief often expressed through solitude or throwing self into next adventure; affection shown through protection, teaching, and sharing experiences rather than direct verbal expression"
+    }
+  }
+}

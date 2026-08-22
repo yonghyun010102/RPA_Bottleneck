@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Mariana Costa Silva",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Short-cropped graying black hair, medium build, sharp dark eyes, often wears a utilitarian orange‑white jumpsuit with reinforced knees and worn boots; a faint scar runs along her left forearm from a past maintenance accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers solitude but can be assertively confrontational when provoked",
+      "Conscientiousness": "High; meticulous planner, especially in revenge schemes",
+      "Agreeableness": "Low; distrustful, antagonistic toward perceived wrongdoers",
+      "Neuroticism": "Moderate; prone to lingering resentment and anxiety over slights",
+      "Openness": "Low to moderate; conventional in daily work, but imaginative in plotting retribution"
+    },
+    "Preference": {
+      "Like": "Order, control, efficiency, seeing ‘justice’ served, disciplined routines",
+      "Hate": "Forgiveness, incompetence, being ignored, authority that shields the guilty"
+    },
+    "Character": {
+      "Positive Traits": "Determined, resourceful, disciplined, fiercely loyal to those who earn her trust",
+      "Negative Traits": "Vengeful, unforgiving, manipulative, paranoid, emotionally cold"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but distant; maintains a professional demeanor with crew and passengers",
+      "In close relationships": "Protective and demanding; expects absolute loyalty and reciprocation, yet remains conditional",
+      "In conflict situations": "Aggressive, intimidating, escalates quickly to permanent enmity; uses threats and covert sabotage"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Sofia (daughter, estranged but occasionally supportive)",
+        "Luiz (trusted colleague on the space station, fellow maintenance worker)",
+        "Captain Ramos (supervisor who respects her work ethic and reliability)",
+        "Sofia (daughter, estranged but supportive)",
+        "Luiz (fellow maintenance worker, trusted colleague)"
+      ],
+      "Negative Relationships": [
+        "Marco (ex‑husband who abandoned the family)",
+        "Júlio (former employer who dismissed her unfairly)",
+        "Dr. Almeida (medical officer who criticized her health management)",
+        "Marco (ex‑husband, abandonment)",
+        "Júlio (former employer, unfair dismissal)"
+      ],
+      "Neutral Relationships": [
+        "Other crew members",
+        "Supply officers",
+        "Maintenance bots and AI systems",
+        "Maintenance bots and AI systems (Astra)",
+        "Station command hierarchy"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Ensure that anyone who wrongs her suffers consequences; secure a stable position on the space station to provide financially for her children",
+    "Morality": "Personal code of retributive justice; believes punishment is the only true moral response to wrongdoing",
+    "Worldview": "Cynical and deterministic; sees strength and vengeance as the forces that maintain order in the universe"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced zero‑gravity cleaning protocols, basic life‑support system maintenance, covert surveillance, information gathering, basic self‑defense, and improvisational sabotage",
+      "Education": "Vocational/trade certification in facilities management and environmental services; extensive on‑the‑job training in orbital habitat maintenance."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resentment, satisfaction, anger, occasional melancholy, emerging pride in collaborative problem‑solving",
+      "Ability to regulate emotions": "Highly controlled; suppresses empathy and channels emotional energy into meticulous planning and precise action; can shift to calm, supportive demeanor when crew safety is at risk",
+      "Way of expressing emotions": "Through cold verbal warnings, precise actions, and calculated retaliation rather than overt displays"
+    }
+  }
+}

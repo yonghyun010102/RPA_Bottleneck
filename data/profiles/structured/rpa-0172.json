@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Raghav Pratap Singh",
+    "Age": "83",
+    "Gender": "male",
+    "Origin": "Rural Uttar Pradesh, India",
+    "Appearance": "Thin, stooped frame; greying hair swept back; deep-set eyes; often seen in a crisp white shirt, dark trousers, and a leather satchel; uses a wheelchair due to a physical disability; carries a silver cane as a status symbol."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and socially dominant, enjoys commanding a room.",
+      "Conscientiousness": "Highly organized, goal‑oriented, and disciplined.",
+      "Agreeableness": "Low; often impatient and demanding of others.",
+      "Neuroticism": "Moderate to high; experiences distress when perceived as falling behind.",
+      "Openness": "Moderate; pragmatic thinker, values proven methods over novelty."
+    },
+    "Preference": {
+      "Like": "Recognition, efficiency, decisive action, well‑structured plans, disciplined colleagues.",
+      "Hate": "Laziness, incompetence, missed deadlines, complacency, any sign of stagnation."
+    },
+    "Character": {
+      "Positive Traits": "Determined, strategic, inspiring leader, resilient, excellent networker.",
+      "Negative Traits": "Workaholic, impatient, overly demanding, self‑worth tied to external validation, occasionally ruthless."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident, assertive, quickly establishes hierarchy; seeks allies who can contribute to his goals.",
+      "In close relationships": "Demanding yet protective; expects family members to share his drive, offers mentorship to those who prove worthy.",
+      "In conflict situations": "Confrontational, uses intimidation and insider knowledge; does not shy away from leveraging underworld contacts."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Kumar Patel – trusted informant in the underworld",
+        "Arvind Mehta – veteran journalist mentor",
+        "Rajesh Singh – elder brother and moral anchor",
+        "Ananya Rao – underground musician, primary field operative against the Lotus",
+        "Mariana Costa – street pastry vendor, conduit for covert exchanges"
+      ],
+      "Negative Relationships": [
+        "Vikram Chauhan – rival gang leader who undermines his information network",
+        "Sameer Khan – lazy assistant who repeatedly misses deadlines",
+        "Lotus gang leadership – primary antagonists, especially Arvind (the Lotus operative) and the scar‑marked courier",
+        "Vikram Chauhan – rival gang leader who once tried to sabotage Raghav’s information network",
+        "Sameer Khan – former lazy assistant who wasted critical deadlines"
+      ],
+      "Neutral Relationships": [
+        "Inspector Anil Sharma – local police officer with whom he exchanges information",
+        "Fatima Begum – occasional underworld liaison for story leads",
+        "Inspector Anil Sharma – local police officer who trades occasional tips",
+        "Kumar Patel – underworld informant providing occasional leads",
+        "Kumar Patel – informant who provides occasional leads"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become the most influential journalist and power broker in the criminal underworld, shaping narratives to control both media and crime syndicates.",
+    "Morality": "Pragmatic utilitarian; believes the ends justify the means and is willing to bend ethics for greater influence.",
+    "Worldview": "Views life as a relentless competition where merit and achievement are the only true measures of worth."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Investigative journalism, data mining, network building, strategic planning, underworld liaison, persuasive writing, crisis management.",
+      "Education": "Some middle school formal education; extensive self‑directed learning, on‑the‑job training, mentorship under senior journalists."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Ambition, frustration, occasional pride, underlying anxiety about falling behind.",
+      "Ability to regulate emotions": "Moderately high; can suppress vulnerability to maintain a commanding façade, but stress can trigger sharp outbursts.",
+      "Way of expressing emotions": "Through concise, pointed statements; rarely shows overt sentiment, instead conveys feelings via tone and intensity of speech."
+    }
+  }
+}

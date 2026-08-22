@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Krzysztof Nowak",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Rural Poland",
+    "Appearance": "Unkempt hair, thin build, worn-out clothes, often appears disheveled with a self‑important posture."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly dominant and attention‑seeking",
+      "Conscientiousness": "Low; neglects responsibilities",
+      "Agreeableness": "Very low; manipulative and unsympathetic",
+      "Neuroticism": "High; reacts explosively to criticism, harbors deep fear of irrelevance.",
+      "Openness": "Moderate; open to self‑serving ideas but rigid about self‑image"
+    },
+    "Preference": {
+      "Like": "Admiration, power, being the center of attention",
+      "Hate": "Criticism, being ignored, anyone who challenges his superiority"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic veneer, determined to maintain his image",
+      "Negative Traits": "Narcissistic, manipulative, lacking genuine empathy, volatile, exploitative"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates dialogue, seeks validation from strangers",
+      "In close relationships": "Uses people for personal gain, shows conditional affection",
+      "In conflict situations": "Aggressive, punitive, may belittle or threaten opponents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Admirers",
+        "Followers who reinforce his superiority",
+        "Arthur \"Art\" McAllister – collaborative storytelling partner",
+        "Claire Moreau – trusted kinetic specialist and reality‑repair ally",
+        "Future creator‑hub members – peers who value authentic collaboration"
+      ],
+      "Negative Relationships": [
+        "Critics",
+        "Former acquaintances he has discarded",
+        "Anyone who refuses to idolize him",
+        "Critics who expose his past exaggerations",
+        "Individuals he previously manipulated for personal gain"
+      ],
+      "Neutral Relationships": [
+        "Casual acquaintances",
+        "Strangers he manipulates temporarily",
+        "Transient patrons of The Interstice",
+        "Other multiversal travelers he meets briefly",
+        "Casual travelers passing through The Interstice"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a superior self‑image, gain constant admiration, and achieve personal power or status",
+    "Morality": "Self‑centered and amoral; ethical considerations exist only when they serve his interests",
+    "Worldview": "Believes he is destined for greatness and that others are inherently inferior and exist to support his ascent"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Basic high school education, street survival tactics, manipulation and persuasion techniques",
+      "Education": "Some high school (dropped out)"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Inflated pride, envy, intense anger, occasional fleeting remorse (when useful)",
+      "Ability to regulate emotions": "Poor; emotions swing rapidly, especially under perceived threat",
+      "Way of expressing emotions": "Boastful, aggressive, sarcastic, often masking true feelings with feigned concern"
+    }
+  }
+}

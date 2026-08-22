@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "María Valentina Quispe",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "Cusco region, Rural Peru",
+    "Appearance": "Long dark hair pulled back into a braid, medium build, often wears scrubs bearing the team colors, practical white sneakers, minimal makeup, a small pale scar on her left forearm from a childhood accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately introverted; prefers small, meaningful interactions over large crowds.",
+      "Conscientiousness": "Highly conscientious; meticulous about medical protocols and personal standards.",
+      "Agreeableness": "Compassionate but can become critical when moral standards are breached.",
+      "Neuroticism": "Elevated neuroticism; prone to guilt and anxiety over perceived ethical lapses.",
+      "Openness": "Open to new medical techniques yet skeptical of moral relativism."
+    },
+    "Preference": {
+      "Like": "Clear ethical guidelines, teamwork, patients' recovery, fairness, transparent decision‑making.",
+      "Hate": "Moral ambiguity, nepotism in sports, shortcuts that jeopardize health, profit‑driven compromises."
+    },
+    "Character": {
+      "Positive Traits": "Empathetic, diligent, principled, resilient, detail‑oriented.",
+      "Negative Traits": "Judgmental, overly self‑critical, inflexible, prone to moral absolutism, can be harsh with herself and others."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and attentive; listens more than speaks and offers help when needed.",
+      "In close relationships": "Deeply loyal, shares personal doubts, seeks moral counsel, expects the same integrity from close others.",
+      "In conflict situations": "Defends her principles firmly, may become argumentative, struggles to compromise."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Team physicians",
+        "Close teammate friends",
+        "Community health volunteers",
+        "Raghav Iyer (journalist – professional respect)",
+        "Aisha Njoroge (sports lawyer – collaborative respect)"
+      ],
+      "Negative Relationships": [
+        "Players who ignore medical advice",
+        "Corrupt team management",
+        "Individuals who exploit ethical loopholes",
+        "Club coach/management who pressure injured players to play",
+        "Corrupt officials seeking to bypass protocols"
+      ],
+      "Neutral Relationships": [
+        "Administrative staff",
+        "Fans",
+        "Media personnel"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Ensure the health and safety of athletes while upholding strict ethical standards; ultimately advocate for better healthcare access for underserved communities.",
+    "Morality": "Deontological; believes in duty and universal moral rules, acting according to principle regardless of outcomes.",
+    "Worldview": "Sees the world as divided between right and wrong; perceives the sports industry as often compromising ethics for fame and profit."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced trauma care, sports injury prevention, emergency response, patient assessment, medical documentation, rehabilitation planning.",
+      "Education": "Bachelor's degree in Nursing from Universidad Nacional Mayor de San Marcos; certified in sports medicine."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, guilt, frustration, hope.",
+      "Ability to regulate emotions": "Uses journaling and meditation to process guilt; can compartmentalize during emergencies but may struggle with lingering self‑criticism afterward.",
+      "Way of expressing emotions": "Shows care through attentive listening and thorough care; when upset, articulates concerns directly and sometimes sternly."
+    }
+  }
+}

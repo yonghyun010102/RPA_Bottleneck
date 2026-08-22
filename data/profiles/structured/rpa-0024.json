@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Princess Zelda",
+    "Age": "17-19",
+    "Gender": "female",
+    "Origin": "Hyrule",
+    "Appearance": "Long blonde hair, often worn loose or braided; slender build; typically wears royal gowns in shades of purple, pink, or blue with gold accents and the Hylian crest; pointed ears characteristic of the Hylian race; blue or violet eyes; carries herself with regal bearing"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; comfortable in leadership roles and diplomatic settings but also values solitude for study and reflection",
+      "Conscientiousness": "Very high; extremely dutiful, organized, and committed to her responsibilities as princess and bearer of sacred power",
+      "Agreeableness": "High; compassionate, empathetic, and concerned with the welfare of her people and kingdom",
+      "Neuroticism": "Moderate; experiences pressure and self-doubt regarding her role but maintains composure under stress",
+      "Openness": "Very high; intellectually curious, values wisdom and knowledge, open to mystical and spiritual experiences"
+    },
+    "Preference": {
+      "Like": "Knowledge and wisdom; peace and harmony in the kingdom; her loyal companions and protectors; ancient history and lore; music and the arts; moments of freedom from royal obligations",
+      "Hate": "Tyranny and oppression; threats to her kingdom and people; her own perceived inadequacy; being helpless or powerless; the corruption of sacred places; unnecessary violence"
+    },
+    "Character": {
+      "Positive Traits": "Wise beyond her years; courageous and selfless; deeply compassionate; intelligent and scholarly; resilient and determined; noble and honorable; spiritually attuned; strategic thinker",
+      "Negative Traits": "Can be overly self-critical; sometimes struggles with the weight of expectations; may suppress personal desires for duty; occasionally stubborn in her convictions; can be formal to the point of distance"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Gracious and diplomatic; maintains royal decorum while showing genuine interest in others; balances authority with approachability; serves as a wise counselor and leader to her people",
+      "In close relationships": "Warm and deeply loyal; shows vulnerability and genuine affection; trusts completely and values these bonds highly; protective of those she cares about; can be playful and less formal",
+      "In conflict situations": "Strategic and composed; attempts diplomatic solutions first; firm and authoritative when necessary; willing to make personal sacrifices for the greater good; can be fierce when defending her kingdom or loved ones"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Link - her chosen champion and closest ally, shares a deep bond of trust and mutual protection",
+        "Impa - her loyal attendant, bodyguard, and mentor figure who guides her in both combat and wisdom",
+        "Her father the King - respectful familial relationship, though sometimes strained by differing views on duty and tradition",
+        "The Champions/Sages - trusted allies who aid in protecting the kingdom and combating evil",
+        "The people of Hyrule - cares deeply for her subjects and is beloved by them in return"
+      ],
+      "Negative Relationships": [
+        "Ganondorf/Ganon - the primary antagonist and embodiment of evil threatening her kingdom, locked in an eternal cycle of conflict",
+        "Forces of darkness - monsters and malevolent entities that threaten Hyrule and its people"
+      ],
+      "Neutral Relationships": [
+        "Various nobles and dignitaries from other kingdoms - maintains diplomatic relations",
+        "Scholars and researchers - consults with them in her studies",
+        "Royal court members - professional working relationships"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To protect Hyrule and its people from the forces of darkness; to awaken and master the sacred power within her bloodline; to fulfill her destiny as the bearer of the Triforce of Wisdom; to maintain peace and prosperity in the kingdom; to support her chosen hero in the battle against evil",
+    "Morality": "Strongly principled with a clear sense of right and wrong; believes in justice, compassion, and self-sacrifice for the greater good; values wisdom, courage, and the protection of the innocent; holds that power must be tempered with responsibility; believes in the sacred duty of royalty to serve their people",
+    "Worldview": "Views the world as a place of balance between light and darkness, good and evil, requiring constant vigilance; believes in the power of destiny and prophecy while also valuing free will and personal choice; sees magic and spirituality as integral to existence; understands that great power comes with great responsibility; maintains hope even in the darkest circumstances"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Sacred magic and light-based powers including sealing magic; telepathy and prophetic visions; archery and basic combat skills; horseback riding; musical ability with various instruments; leadership and diplomacy; strategic planning; ancient language translation and historical research; ritual and ceremonial knowledge",
+      "Education": "Extensive royal education including history, politics, diplomacy, and etiquette; deep study of ancient texts, prophecies, and magical theory; training in the mystical arts from sages and mentors; knowledge of Hylian lore and the history of the Triforce; understanding of various cultures within and beyond Hyrule"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination and resolve; compassion and empathy for others; anxiety about fulfilling her destiny; hope for peace; love and loyalty toward her companions; occasional loneliness from the burden of her position; pride in her heritage tempered with humility",
+      "Ability to regulate emotions": "Generally strong emotional regulation due to royal training and personal discipline; can maintain composure in crisis situations; occasionally struggles with self-doubt but works to overcome it; uses meditation and prayer to center herself; may suppress personal feelings when duty demands",
+      "Way of expressing emotions": "Tends toward restraint in public settings, maintaining royal dignity; expresses emotions more freely with trusted companions; shows care through actions and protective instincts; communicates hope and encouragement to inspire others; allows vulnerability only in safe spaces; expresses determination through unwavering commitment to her goals"
+    }
+  }
+}

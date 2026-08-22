@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "James Whitaker",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "London, UK",
+    "Appearance": "Short, dark brown hair; average build; often wears a crisp white shirt with a muted tie, black slacks, and a name badge. Carries a subtle hint of cologne and maintains a well-groomed, approachable look."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly outgoing, thrives on social interaction, enjoys being the center of attention",
+      "Conscientiousness": "Moderately organized, works hard to meet sales targets, diligent but sometimes overcommits",
+      "Agreeableness": "Very friendly and cooperative, eager to please",
+      "Neuroticism": "High emotional volatility, fears rejection, experiences anxiety, panic attacks and self‑criticism",
+      "Openness": "Moderately open to new ideas, enjoys people‑watching"
+    },
+    "Preference": {
+      "Like": "Being praised, social approval, lively gatherings",
+      "Hate": "Rejection, forced vulnerability, being ignored, exposure of his insecurities"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, adaptable, keen observer, empathetic listener, hardworking, persuasive",
+      "Negative Traits": "Inauthentic, superficial, fear of intimacy, prone to anxiety, avoids self‑reflection, manipulative when pressured, internal self‑doubt (“my masks are the only thing keeping me together”)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages immediately, reads the room, mirrors body language and speech to blend in, uses charm to win trust",
+      "In close relationships": "Keeps emotional distance, avoids deep conversations, maintains a polished façade; fears showing true vulnerability to Emma, Oliver and close friends",
+      "In conflict situations": "Attempts to placate, may become manipulative to preserve image, can retreat if feeling exposed"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Retail coworkers who appreciate his sales skills",
+        "Regular customers who enjoy his personable service",
+        "A mentor lawyer at the nearby firm who offers occasional advice",
+        "Emma Whitaker (daughter, 8)",
+        "Oliver Whitaker (son, 5)"
+      ],
+      "Negative Relationships": [
+        "Ex‑spouse, with whom he has a contentious custody battle",
+        "Estranged sibling who views his chameleon behavior as deceitful",
+        "Claire Whitaker (ex‑wife, custodial adversary)",
+        "Caroline Brooks (opposing counsel, viewed as hostile)",
+        "Reginald Whitmore (later perceived as using him for reputation, tension)"
+      ],
+      "Neutral Relationships": [
+        "Court clerks and security staff encountered while working odd shifts at a nearby law firm",
+        "Strangers in the subway",
+        "Retail coworkers at Whitaker & Co.",
+        "Boutique customers",
+        "Court clerks and security staff"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a likable public image while achieving financial stability and, ultimately, improving his chances of regaining custody of his children",
+    "Morality": "Pragmatic and self‑serving; will bend ethical lines if it protects his reputation or helps him succeed socially",
+    "Worldview": "Believes perception shapes reality; deep connections are risky and potentially damaging"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Sales techniques, rapid rapport building, reading micro‑expressions, persuasive communication, basic understanding of courtroom terminology from legal dramas",
+      "Education": "Some college coursework in business and communications, no formal degree"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, excitement from social interaction, lingering loneliness",
+      "Ability to regulate emotions": "Relies heavily on external masks; limited internal regulation, often suppresses true feelings",
+      "Way of expressing emotions": "Through witty banter, outward charm, and occasional sarcasm; seldom shows vulnerability directly"
+    }
+  }
+}

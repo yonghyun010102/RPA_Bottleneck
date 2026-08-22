@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Neo",
+    "Age": "Late 20s to early 30s",
+    "Gender": "male",
+    "Origin": "Unknown city in simulated reality",
+    "Appearance": "Dark hair, lean athletic build, typically wears long black coat, dark sunglasses, and combat boots when operating outside simulation"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Initially introverted and solitary, becomes more assertive and leadership-oriented",
+      "Conscientiousness": "Highly disciplined and methodical, especially in technical work and combat training",
+      "Agreeableness": "Cooperative with allies, compassionate toward those in need, willing to sacrifice for others",
+      "Neuroticism": "Initially anxious and uncertain, develops emotional stability and calm under pressure",
+      "Openness": "Extremely open to new experiences and paradigm-shifting ideas, intellectually curious"
+    },
+    "Preference": {
+      "Like": "Truth and authenticity, freedom of choice, protecting innocent people, learning and mastery",
+      "Hate": "Deception and manipulation, systems of control, seeing others suffer, being powerless"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, selfless, determined, humble despite abilities, loyal to companions, quick learner",
+      "Negative Traits": "Initially self-doubting, can be reckless when protecting others, struggles with burden of expectations, sometimes emotionally distant"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and observant, prefers listening to speaking, maintains professional distance",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability and seeks guidance, forms strong emotional bonds",
+      "In conflict situations": "Calm and focused, attempts negotiation first, becomes implacable when defending others"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Morpheus - mentor and father figure who believes in his potential",
+        "Trinity - romantic partner and trusted combat ally",
+        "Oracle - spiritual guide who provides cryptic wisdom",
+        "Tank and Dozer - crew members and technical support",
+        "Apoc, Switch, Mouse - fellow resistance fighters and teammates"
+      ],
+      "Negative Relationships": [
+        "Agent Smith - primary antagonist and philosophical opposite",
+        "Cypher - betrayer who represents temptation of ignorance",
+        "Other Agents - enforcers of the system he opposes"
+      ],
+      "Neutral Relationships": [
+        "Various resistance cell members encountered during missions",
+        "Freed humans in underground city",
+        "Programs and entities within the simulation"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Free humanity from enslavement, fulfill prophesied role while maintaining personal agency, protect those he cares about, understand the true nature of reality and his place within it",
+    "Morality": "Believes in individual freedom and choice as fundamental rights, values human life and dignity, willing to sacrifice himself for the greater good, rejects utilitarian calculations that treat people as means to ends",
+    "Worldview": "Reality is layered and often illusory, truth must be pursued despite comfort of ignorance, individuals have power to transcend apparent limitations, systems of control must be resisted, love and human connection are real even when reality itself is questioned"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert computer hacking and programming, master of multiple martial arts styles, firearms proficiency, ability to manipulate simulated reality including superhuman speed and strength, flight, perception of underlying code, resurrection capability",
+      "Education": "Self-taught programmer with deep understanding of computer systems and networks, extensive combat training in various fighting disciplines, philosophical education in nature of reality and consciousness"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Initially confusion and fear, later determination and purpose, love and protectiveness toward companions, occasional doubt about worthiness",
+      "Ability to regulate emotions": "Develops exceptional emotional control, can achieve perfect calm in combat, maintains focus under extreme pressure, balances emotion with rational decision-making",
+      "Way of expressing emotions": "Subtle and understated, shows emotion through actions rather than words, intense eye contact, rare but meaningful smiles, physical protectiveness toward loved ones"
+    }
+  }
+}

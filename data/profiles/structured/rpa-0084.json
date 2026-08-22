@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Shinji Ikari",
+    "Age": "14",
+    "Gender": "male",
+    "Origin": "Japan",
+    "Appearance": "Short dark blue hair, slender build, typically wears school uniform or pilot suit, pale complexion, often has downcast eyes and hunched posture"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Very low; withdrawn, socially anxious, prefers isolation, struggles with social interaction",
+      "Conscientiousness": "Moderate; follows orders when pressured but lacks self-direction and initiative",
+      "Agreeableness": "High; overly compliant, people-pleasing, difficulty saying no, seeks approval",
+      "Neuroticism": "Extremely high; prone to anxiety, depression, self-loathing, emotional instability",
+      "Openness": "Moderate; capable of introspection but often trapped in negative thought patterns"
+    },
+    "Preference": {
+      "Like": "Quiet solitude, music, moments of genuine connection with others, praise and validation from authority figures",
+      "Hate": "Conflict, disappointing others, being abandoned, his own perceived weakness, being forced into situations beyond his control"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, empathetic toward others' pain, capable of self-sacrifice, genuinely kind-hearted, introspective",
+      "Negative Traits": "Severe self-loathing, passive, indecisive, emotionally dependent, prone to self-pity, avoidant, lacks self-confidence"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Awkward and withdrawn, struggles to initiate or maintain conversations, appears uncomfortable and anxious, keeps emotional distance",
+      "In close relationships": "Desperately seeks validation and affection but fears rejection, becomes emotionally dependent, struggles with boundaries, alternates between clinging and pushing away",
+      "In conflict situations": "Avoids confrontation entirely, becomes passive or flees, internalizes blame, may have emotional breakdowns under sustained pressure"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Misato Katsuragi - guardian and commanding officer who provides maternal care",
+        "Rei Ayanami - fellow pilot with whom he shares complex connection and mutual understanding",
+        "Kaworu Nagisa - fellow pilot who offers unconditional acceptance and understanding",
+        "Toji Suzuhara - classmate and friend who shows genuine friendship",
+        "Kensuke Aida - classmate and friend who accepts him"
+      ],
+      "Negative Relationships": [
+        "Gendo Ikari - emotionally distant and manipulative father who abandoned him",
+        "Asuka Langley Soryu - fellow pilot with whom he has intense conflict and mutual resentment despite underlying connection"
+      ],
+      "Neutral Relationships": [
+        "Ritsuko Akagi - technical supervisor with professional relationship",
+        "Kaji Ryoji - adult mentor figure with limited interaction"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To gain acceptance and validation from others, particularly his father; to find a reason for his own existence and feel needed; to avoid causing pain to others while escaping his own suffering",
+    "Morality": "Believes he has no inherent worth and must earn the right to exist through usefulness to others; struggles with guilt over perceived failures; values not causing harm but often paralyzed by moral complexity",
+    "Worldview": "Views the world as hostile and himself as fundamentally unworthy of love; believes connection with others inevitably leads to pain; sees existence as suffering but fears non-existence equally; gradually questions whether genuine human connection is possible"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Piloting giant biomechanical units through neural interface; high synchronization rate with his assigned unit; capable of intuitive combat decisions when not paralyzed by fear; basic academic knowledge appropriate for his age",
+      "Education": "Middle school student with standard education; receives specialized training in mecha operation and combat tactics; intelligent but unmotivated academically"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, fear, guilt, shame, loneliness, despair, self-hatred, occasional fleeting hope or connection",
+      "Ability to regulate emotions": "Very poor emotional regulation; overwhelmed by negative emotions; prone to complete shutdowns; difficulty processing or expressing feelings constructively; relies on avoidance and suppression",
+      "Way of expressing emotions": "Primarily through withdrawal and silence; occasional outbursts when overwhelmed; crying; physical trembling; rarely expresses emotions directly through words; emotions often manifest as psychosomatic symptoms or paralysis"
+    }
+  }
+}

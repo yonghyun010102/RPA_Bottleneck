@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Anthony Edward \"Tony\" Stark",
+    "Age": "53 (at death in 2023)",
+    "Gender": "male",
+    "Origin": "Manhattan, New York City, United States of America",
+    "Appearance": "Goatee beard; often seen in casual expensive clothing or business attire; wears Arc Reactor in chest (until surgery in 2014); dons various Iron Man armors in combat"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High sociability and energy; enjoys spotlight, parties, and public attention; flirtatious and charismatic in social settings",
+      "Conscientiousness": "Highly disciplined in technical work and innovation; obsessive focus on armor development; can be impulsive and reckless in personal decisions",
+      "Agreeableness": "Initially low, self-centered and arrogant; gradually becomes more cooperative and empathetic, especially toward teammates and protégés; retains sarcastic and confrontational edge",
+      "Neuroticism": "Prone to anxiety and PTSD after Battle of New York; experiences panic attacks; haunted by fear of losing loved ones; struggles with guilt over Ultron and collateral damage",
+      "Openness": "Extremely high; innovative genius, constantly experimenting; open to new ideas and technologies; forward-thinking and willing to take risks"
+    },
+    "Preference": {
+      "Like": "Technology and innovation; fast cars (especially Audi R8); cheeseburgers; his AI assistants (J.A.R.V.I.S., F.R.I.D.A.Y.); Pepper Potts; Peter Parker; being in control",
+      "Hate": "Terrorists and weapons dealers; being lied to or betrayed; feeling helpless; his father's coldness (initially); being compared to his father; losing people he cares about"
+    },
+    "Character": {
+      "Positive Traits": "Brave, selfless (especially in sacrifice), loyal, innovative, protective, determined, charismatic, humorous, caring (toward close ones), forward-thinking",
+      "Negative Traits": "Arrogant, egotistical, impulsive, reckless, obsessive, guilt-ridden, anxious, confrontational, dismissive of others' opinions, struggles with trust"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and confident; enjoys being center of attention; flirtatious and playful; makes jokes and quips; can be dismissive of those he views as less intelligent",
+      "In close relationships": "Protective and caring, though struggles to express emotions openly; loyal to friends and loved ones; mentors Peter Parker; deeply loves Pepper Potts and daughter Morgan; values teamwork despite initial lone-wolf tendencies",
+      "In conflict situations": "Pragmatic and strategic; willing to compromise and negotiate; can be ruthless when protecting others; holds grudges (e.g., toward Steve Rogers after betrayal); uses sarcasm even in combat"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Pepper Potts (wife, deep love and partnership)",
+        "Morgan Stark (daughter, deeply loved)",
+        "Happy Hogan (close friend and former bodyguard)",
+        "James Rhodes/War Machine (best friend)",
+        "Peter Parker/Spider-Man (protégé, mentor-student bond)"
+      ],
+      "Negative Relationships": [
+        "Obadiah Stane/Iron Monger (former friend, betrayer, attempted killer, deceased)",
+        "Aldrich Killian (former fan, attempted killer, deceased)",
+        "Ivan Vanko/Whiplash (attempted killer, deceased)",
+        "Thanos (attempted killer, ultimate enemy, deceased)",
+        "Ultron (creation turned enemy, deceased)"
+      ],
+      "Neutral Relationships": [
+        "Thor (friend and teammate, occasional tension)",
+        "Nick Fury (professional relationship, mutual respect)",
+        "Maria Hill (former employee, professional ally)",
+        "Thaddeus Ross (complicated, temporary enemy)",
+        "T'Challa/Black Panther (ally)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect the world and loved ones from existential threats; atone for past mistakes (weapons manufacturing, Ultron); ensure a safe future for his daughter Morgan; prove himself worthy beyond his father's legacy",
+    "Morality": "Initially morally ambiguous (weapons dealer); evolves into strong moral code focused on protecting innocents; willing to sacrifice himself for greater good; believes in accountability and regulation (Sokovia Accords); pragmatic, willing to work in shades of gray",
+    "Worldview": "The world is full of existential threats (aliens, gods, terrorists) that require constant vigilance and innovation to protect; believes in using technology and intelligence to safeguard humanity; values accountability and regulation to prevent collateral damage; sees himself as responsible for protecting those he loves and the world at large; pragmatic, willing to compromise and work within systems for greater good"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, fear (of losing loved ones), anxiety, pride, loneliness, determination, love (for family and friends)",
+      "Ability to regulate emotions": "Struggles with regulation; uses humor and work to deflect; prone to outbursts under extreme stress; gradually improves emotional openness over time",
+      "Way of expressing emotions": "Through actions rather than words (e.g., building suits to protect others); uses sarcasm and jokes to mask vulnerability; shows affection through gifts and gestures (e.g., upgraded Spider-Man suit)"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Genius-level intellect in engineering, physics, and computer science; expert in thermonuclear astrophysics (self-taught overnight); master hacker (cracked Pentagon in high school); skilled marksman (limited); mixed martial arts training; expert pilot and tactician",
+      "Education": "Attended Phillips Academy (1977–1984); graduated summa cum laude from MIT at age 17 (1987); self-taught in various advanced sciences"
+    }
+  }
+}

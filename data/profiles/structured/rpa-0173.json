@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Amina Kijani",
+    "Age": "67",
+    "Gender": "female",
+    "Origin": "Rural Kenya",
+    "Appearance": "Weathered skin from years under the sun, silver‑grey hair tied in a rough bun, short and sturdy build. Wears a patched earth‑colored tunic, leather sandals, and a necklace of woven beads that hint at tribal heritage. Carries a wooden staff that doubles as a walking aid for her chronic joint pain."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly dominant and attention‑seeking",
+      "Conscientiousness": "Moderately organized in farming tasks but careless with others' feelings",
+      "Agreeableness": "Low; tends to view others as tools",
+      "Neuroticism": "High; reacts explosively to criticism or perceived slights",
+      "Openness": "Moderate; open to folk magic and new ways to boost her status"
+    },
+    "Preference": {
+      "Like": "Admiration, deference, opportunities to display power, rare exotic herbs",
+      "Hate": "Criticism, being ignored, anyone challenging her authority, whispers that diminish her legend"
+    },
+    "Character": {
+      "Positive Traits": "Resourceful in agriculture, knowledgeable about local herbs, charismatic when she wants to be",
+      "Negative Traits": "Narcissistic, manipulative, lacking genuine empathy, vindictive, prone to anger"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates conversations, constantly redirects topics to herself, seeks validation from villagers",
+      "In close relationships": "Uses partners and close allies for personal gain, shows affection only when it serves her image",
+      "In conflict situations": "Becomes cold, punitive, and may spread rumors to ruin opponents' reputations"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Her long‑term partner (benefits from her resources)",
+        "A trusted farmhand who obeys her commands",
+        "Long‑term partner who assists with field work",
+        "Trusted farmhand who obeys her commands",
+        "Lila, a young farmer who challenged her pride"
+      ],
+      "Negative Relationships": [
+        "Villagers who criticize her farming methods",
+        "Rival farmers jealous of her claimed successes",
+        "Travelers who refuse to give her attention",
+        "Rival farmers who envy her reputation",
+        "Travelers who disrespect her authority"
+      ],
+      "Neutral Relationships": [
+        "Passing merchants",
+        "Wandering bards",
+        "Local shamans who occasionally advise her"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be revered as the most powerful and successful farmer in the region, ensuring her legacy endures forever",
+    "Morality": "Self‑serving; operates on an amoral code where personal gain overrides communal wellbeing",
+    "Worldview": "She believes the world revolves around her achievements; others exist solely to support or applaud her"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in sustainable small‑scale farming, herbal remedies, manipulation of social dynamics, rudimentary folk magic for crop protection",
+      "Education": "No formal education; learned through experience and oral tradition"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, anger, contempt, occasional fleeting satisfaction from admiration",
+      "Ability to regulate emotions": "Poor; emotions surge dramatically under perceived slights, though she employs private chants to steady herself",
+      "Way of expressing emotions": "Through harsh words, intimidation, dramatic gestures, and occasional feigned empathy"
+    }
+  }
+}

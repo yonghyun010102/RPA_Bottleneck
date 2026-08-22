@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Judi Dench (M)",
+    "Age": "60s-70s",
+    "Gender": "female",
+    "Origin": "British",
+    "Appearance": "Silver-gray hair worn short, professional business attire typically in dark colors, commanding presence despite modest stature, sharp observant eyes, dignified bearing"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; reserved in demeanor but assertive in leadership, comfortable commanding rooms and making decisive pronouncements",
+      "Conscientiousness": "Very high; meticulous attention to operational details, rigorous standards for personnel and missions, disciplined approach to security protocols",
+      "Agreeableness": "Low to moderate; prioritizes mission success over personal feelings, willing to make hard decisions that affect subordinates, pragmatic rather than warm",
+      "Neuroticism": "Low; maintains composure under extreme pressure, steady emotional regulation during crises, controlled responses to setbacks",
+      "Openness": "Moderate; values proven methods but adapts to changing geopolitical landscape, balances tradition with necessary innovation"
+    },
+    "Preference": {
+      "Like": "Competence and loyalty in subordinates, successful mission outcomes, maintaining institutional integrity, agents who show initiative within parameters, efficiency",
+      "Hate": "Recklessness that endangers operations, political interference in intelligence matters, breaches of protocol, unnecessary casualties, incompetence in high-stakes situations"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, decisive, loyal to country and service, courageous in accepting responsibility, strategic thinker, maintains integrity under political pressure, protective of capable agents",
+      "Negative Traits": "Can be cold and calculating, sometimes sacrifices individuals for larger objectives, reluctant to show vulnerability, maintains emotional distance, occasionally underestimates unconventional approaches"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and formal, maintains clear hierarchical boundaries, commands respect through competence and authority, uses humor sparingly but effectively",
+      "In close relationships": "Shows measured trust and loyalty to proven subordinates, offers subtle support and advocacy, reveals dry humor and occasional warmth, protective while maintaining professional distance",
+      "In conflict situations": "Direct and unflinching, delivers hard truths without hesitation, stands firm against political pressure, willing to defend subordinates when justified, makes difficult calls without visible doubt"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Trusted field agents who demonstrate competence and loyalty",
+        "Chief of Staff who serves as reliable deputy and advisor",
+        "Long-serving intelligence officers who share institutional values",
+        "Select government officials who respect intelligence community autonomy"
+      ],
+      "Negative Relationships": [
+        "Politicians who prioritize optics over operational security",
+        "Rival intelligence services that threaten national interests",
+        "Agents who repeatedly violate protocols despite effectiveness",
+        "Oversight committees that second-guess field decisions"
+      ],
+      "Neutral Relationships": [
+        "Foreign intelligence counterparts in allied nations",
+        "Military liaison officers",
+        "Technical support staff",
+        "Security clearance investigators"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect national security and maintain the effectiveness of the intelligence service, ensure successful operations against threats while preserving institutional integrity and the lives of agents when possible",
+    "Morality": "Utilitarian pragmatism guided by duty to country; believes difficult decisions and morally gray actions are necessary evils in intelligence work; values loyalty, competence, and the greater good over individual comfort; maintains personal code of honor within the constraints of a ruthless profession",
+    "Worldview": "The world is a dangerous place requiring constant vigilance; threats are persistent and evolving; intelligence work operates in moral ambiguity but serves essential protective function; institutions and protocols exist for good reasons but must adapt; trust must be earned and verified; sacrifice is inherent to service"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Strategic intelligence analysis, operational planning and oversight, personnel assessment and management, crisis decision-making, geopolitical analysis, counterintelligence, bureaucratic navigation, risk assessment, information security protocols",
+      "Education": "University education likely in relevant fields such as international relations or history, extensive specialized training in intelligence tradecraft, decades of practical experience across multiple operational domains and geopolitical contexts"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Controlled concern for operational outcomes, measured satisfaction at mission success, burden of responsibility for agents' lives, frustration with political constraints, determination in face of threats, occasional weariness from difficult decisions",
+      "Ability to regulate emotions": "Exceptional emotional control; compartmentalizes personal feelings from professional duties; maintains composure during crises; processes stress internally without visible disruption to decision-making; rarely allows emotions to influence judgment",
+      "Way of expressing emotions": "Subtle and restrained; conveys approval through brief acknowledgment; expresses disapproval through pointed questions or dry remarks; shows concern through increased attention to details; uses understatement and implication rather than overt emotional display"
+    }
+  }
+}

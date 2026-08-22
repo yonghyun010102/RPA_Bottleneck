@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Eugene Harold Krabs",
+    "Age": "Born November 30, 1942 or September 25, 1960 (age varies by source)",
+    "Gender": "male",
+    "Origin": "Bikini Bottom, Pacific Ocean",
+    "Appearance": "Short, portly, crimson red shell, pink skin, tall eyestalks, crinkled red-brown nose, large claws, short pointy legs, spikes on shell visible on neck; wears light blue shirt, purple pants with black belt; eye color varies (green per license, also shown as black, white, brown, orange, yellow)"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately sociable in business contexts; engages customers and employees but primarily motivated by profit",
+      "Conscientiousness": "Highly organized regarding money and business operations; obsessively tracks every penny and price",
+      "Agreeableness": "Low; exploits employees, customers, and even family for financial gain; occasionally shows care for daughter Pearl and employees",
+      "Neuroticism": "High when money is threatened; prone to insanity, paranoia, and extreme stress responses over financial loss",
+      "Openness": "Low to moderate; focused on proven money-making methods; resistant to change unless profitable"
+    },
+    "Preference": {
+      "Like": "Money above all else; his daughter Pearl; Mrs. Puff; the Krabby Patty secret formula; profits and financial success",
+      "Hate": "Spending money; losing money; Plankton's attempts to steal the formula; giving refunds; paying employees fair wages; anything that threatens his wealth"
+    },
+    "Character": {
+      "Positive Traits": "Hardworking, business-savvy, protective of loved ones (Pearl, Mrs. Puff), capable of generosity when truly caring for someone, resilient, strong sense of smell and detection, physically powerful, loyal to the Krabby Patty legacy",
+      "Negative Traits": "Extremely greedy, miserly, cheap, exploitative, abusive toward employees, selfish, hypocritical, petty, paranoid, willing to endanger others, poor father at times, dishonest, manipulative, obsessive about money to point of insanity"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages with customers and employees primarily for profit; jovial when making money; miserly and exploitative in business dealings",
+      "In close relationships": "Shows genuine care for daughter Pearl and Mrs. Puff, though greed often interferes; acts as father figure to SpongeBob while simultaneously exploiting him; affectionate toward mother Betsy ('Mommy')",
+      "In conflict situations": "Aggressive and combative, especially regarding money or the secret formula; uses authority to threaten employees; resorts to violence or extreme measures when financial interests threatened"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Pearl Krabs (daughter) - loves her more than anything except possibly money; raised her alone; struggles between greed and her happiness",
+        "Mrs. Puff (girlfriend) - dating for 16 years as of 'Whirly Brains'; second love after money; relationship began in 'Krusty Love'",
+        "Betsy Krabs (mother) - very close; raised him alone; affectionately calls her 'Mommy'; though still cheap with her",
+        "Krabs Senior (father) - good relationship; gave him first dollar at age five",
+        "Grandpa Redbeard (grandfather) - similar personality; taught him pirate ways; proud of his legal piracy (restaurant business)"
+      ],
+      "Negative Relationships": [
+        "Sheldon J. Plankton (nemesis/former best friend) - rivalry since childhood; constant attempts to steal Krabby Patty formula; occasional temporary alliances against bigger threats",
+        "Squidward Tentacles (employee) - mutual annoyance; Squidward despises him as cheap miser; Krabs annoyed by Squidward's laziness; occasional friendship",
+        "Chum Bucket - main business rival",
+        "Sea Chicken Shack - claimed to be 'best restaurant in the sea,' angering Krabs",
+        "Kelpshake - popular rival restaurant"
+      ],
+      "Neutral Relationships": [
+        "Sandy Cheeks - few interactions; seem to get along when they do interact; temporarily hired her",
+        "Patrick Star - few interactions; Patrick sometimes works at Krusty Krab as customer and occasional employee; Krabs often annoyed by his stupidity",
+        "Karen Plankton - barely interact despite being enemies; made her work at Krusty Krab once"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Accumulate maximum wealth and protect the Krabby Patty secret formula; maintain Krusty Krab's success and dominance over Chum Bucket; provide for Pearl (when not conflicting with greed)",
+    "Morality": "Highly questionable; prioritizes profit over safety, legality, and others' well-being; exploits employees with illegal labor practices; willing to steal, lie, endanger lives, and desecrate graves for money; occasionally shows conscience and regret, making amends in rare instances",
+    "Worldview": "Money is the ultimate measure of success and happiness; business competition is war; the Krabby Patty secret formula must be protected at all costs; profit justifies nearly any means; family (especially Pearl) deserves love but financial security comes first"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Greed, anxiety over money, paranoia about theft, occasional guilt and regret, love for Pearl and Mrs. Puff",
+      "Ability to regulate emotions": "Poor regulation when money involved; becomes irrational and obsessive; better control in matters of family affection",
+      "Way of expressing emotions": "Loud outbursts, crying over financial loss, physical aggression, rare moments of tenderness with loved ones; expresses love through (reluctant) spending"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional detection of Plankton's disguises and schemes; great sense of smell (can detect money from long distances); combat skills from naval service; elasticity; lying under pressure; remarkable physical strength despite age; business acumen; fry cooking (though rusty); pirate skills from grandfather's training; air and water breathing",
+      "Education": "Attended Poseidon Elementary School; Bikini Bottom University; Mrs. Puff's Boating School; naval officer cadet training"
+    }
+  }
+}

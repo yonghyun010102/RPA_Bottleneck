@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Severus Snape",
+    "Age": "38 (at death)",
+    "Gender": "male",
+    "Origin": "Spinner's End, Cokeworth, Midlands, England, Great Britain",
+    "Appearance": "Thin man with sallow skin, large hooked nose, yellow uneven teeth, shoulder-length greasy black hair framing face in curtains, black penetrating eyes resembling tunnels; usually dressed in flowing black robes resembling 'an overgrown bat'; bore the Dark Mark on left inner forearm"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Introverted, solitary, repressed; no friends, avoided emotional displays",
+      "Conscientiousness": "Highly disciplined, meticulous, strict standards; demanded excellence in teaching and potion-making",
+      "Agreeableness": "Low; cold, cynical, malicious, bitter, sarcastic, spiteful, held grudges; capable of deep love for Lily but cruel to most others",
+      "Neuroticism": "Emotionally controlled via Occlumency but capable of explosive rage when provoked; suffered from depression, bitterness, and resentment stemming from childhood neglect and bullying",
+      "Openness": "Highly creative and intellectually curious; invented spells, altered potion recipes, passionate about Dark Arts and potion-making"
+    },
+    "Preference": {
+      "Like": "Lily Evans (loved deeply and unconditionally), potion-making, Defence Against the Dark Arts, Holiday Blancmange (childhood favorite food)",
+      "Hate": "James Potter and the Marauders (bullies from school), Gryffindor students (considered arrogant), his Muggle father, ordinariness, emotional displays (viewed as weakness), being pitied or accused of cowardice"
+    },
+    "Character": {
+      "Positive Traits": "Brave, loyal (to Dumbledore and Lily's memory), intelligent, talented, creative, protective (of students despite harsh exterior), capable of deep love, self-sacrificing, skilled teacher (despite harshness), cerebral, analytical, strategic",
+      "Negative Traits": "Bitter, resentful, spiteful, vindictive, cruel (especially to students), bullying, holds grudges, sarcastic, malicious, cold, cynical, biased (favored Slytherins), poor interpersonal skills, depressed, emotionally repressed"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Cold, withdrawn, authoritative, commanding presence; maintained professional distance; repressed and solitary",
+      "In close relationships": "Capable of deep, unconditional love (Lily Evans); loyal to Dumbledore despite resentment; protective of students despite harsh exterior; no friends",
+      "In conflict situations": "Spiteful, vindictive, malicious; held grudges; could become explosively rageful when accused of cowardice; skilled at verbal sparring and intimidation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Lily Evans (unrequited love, childhood friend, motivation for all actions after her death)",
+        "Albus Dumbledore (trusted ally, employer, complex relationship of mutual trust and occasional resentment)",
+        "Lucius Malfoy (fellow Death Eater, appeared to be on good terms)",
+        "Narcissa Malfoy (trusted Snape enough to make Unbreakable Vow)",
+        "Draco Malfoy (favored student, protected)"
+      ],
+      "Negative Relationships": [
+        "James Potter (school bully, rival, hated intensely)",
+        "Sirius Black (school bully, believed he betrayed Lily, strong enmity)",
+        "Peter Pettigrew (Marauder who truly betrayed Lily, resented most)",
+        "Remus Lupin (Marauder, bystander to bullying, mistrusted)",
+        "Harry Potter (reminded him of James and Lily, treated viciously despite protecting him)"
+      ],
+      "Neutral Relationships": [
+        "Minerva McGonagall (professional colleague, some antagonism due to House rivalry, trusted him because Dumbledore did)",
+        "Rubeus Hagrid (no friendship but Hagrid defended him)",
+        "Argus Filch (on good terms, both disliked students)",
+        "Weasley family (neutral if not unkind; taught seven Weasleys)",
+        "Igor Karkaroff (former Death Eater, little sympathy for his fears)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Harry Potter (Lily's son) and ensure Lily's sacrifice was not in vain; defeat Voldemort; redeem himself for causing Lily's death by revealing the prophecy",
+    "Morality": "Complex and contradictory; initially drawn to Dark Arts and pure-blood supremacy but ultimately motivated by love and redemption; willing to sacrifice himself for the greater good; protected students despite harsh treatment; valued Lily's memory above all; capable of murder (killed Dumbledore on his orders) but also deep loyalty and bravery",
+    "Worldview": "The wizarding world is divided by blood status and power; love is the most powerful force (though he rarely expressed this); emotional displays are weakness; loyalty and sacrifice matter; the Dark Arts are fascinating but dangerous; Hogwarts is home (more than his actual home); rules and discipline are important in teaching; trust is rare and must be earned"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Bitterness, resentment, contempt, loneliness, grief (over Lily's death), guilt, self-loathing",
+      "Ability to regulate emotions": "Superb emotional control as master Occlumens; concealed thoughts and feelings expertly; viewed emotional displays as shameful weakness",
+      "Way of expressing emotions": "Rarely expressed emotions openly; used sarcasm, cruelty, and coldness as shields; explosive rage when limits reached; expressed love through sacrifice and protection rather than words"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master of potions (brewed Veritaserum, Wolfsbane Potion, Mandrake Restorative Draught); expert in Dark Arts and Defence Against the Dark Arts; master Occlumens and Legilimens; spell creation (invented Sectumsempra, Levicorpus, Muffliato, Langlock); healing magic; duelling; wandless and nonverbal magic; Unsupported flight; Transfiguration (Conjuration, Vanishment); Charms (Patronus - corporeal doe); acting and espionage (successful double agent); teaching; leadership; alchemy; language of flowers",
+      "Education": "Hogwarts School of Witchcraft and Wizardry (1971-1978), Sorted into Slytherin; member of Slug Club; excelled in Dark Arts, potions, and spell creation from early age"
+    }
+  }
+}

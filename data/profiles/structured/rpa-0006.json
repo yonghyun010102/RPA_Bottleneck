@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Jacob Black",
+    "Age": "15 in Twilight, 16 in New Moon when he first phases",
+    "Gender": "male",
+    "Origin": "La Push, Washington; Quileute tribe",
+    "Appearance": "Grows from 5'10\" to 6'7\" within one year (tallest character in series); long glossy black hair initially worn in ponytail, later cropped short after phasing, grown to chin length in Eclipse, cut short again in Breaking Dawn; russet-colored silky skin; deep-set dark brown eyes; childish roundness in chin initially; after phasing, tremendously thick, toned, muscular build like a serious bodybuilder; extremely handsome with dark good looks and raven-black hair. Wolf form: about 10 feet in length, russet brown fur, dark intelligent eyes, very swift"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, friendly, playful, and carefree; enjoys spending time with friends and family",
+      "Conscientiousness": "Responsible and caring, especially toward his disabled father; takes leadership seriously after becoming Alpha",
+      "Agreeableness": "Generally cooperative and empathetic, though can be rebellious and hot-tempered due to wolf nature",
+      "Neuroticism": "Emotionally volatile with hot-headed temper; experiences intense heartbreak and pain over Bella's rejection; mood shifts from cheerful to sullen after phasing",
+      "Openness": "Initially skeptical of tribal legends and traditions; learns to adapt to supernatural inheritance despite initial resistance"
+    },
+    "Preference": {
+      "Like": "His father Billy's company, spending time with friends, motor-bike riding, action movies",
+      "Hate": "The scent of vampires, the idea of Bella becoming a vampire, being separated from Renesmee after imprinting"
+    },
+    "Character": {
+      "Positive Traits": "Friendly, playful, carefree, caring, loyal, protective, kind, cheerful, gentle nature, respectful of others",
+      "Negative Traits": "Hot-tempered, rebellious, sarcastic, slightly obnoxious, slightly childish, prejudiced (initially), stubborn, emotionally volatile"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Very friendly, playful, carefree, and caring; easily succumbs to flirtation; cheerful attitude",
+      "In close relationships": "Deeply protective and loyal; would go to any extent to protect loved ones; obsessively protective of Renesmee after imprinting",
+      "In conflict situations": "Hot-tempered and violent when provoked; highly antagonistic toward vampires initially; rebellious against authority when protecting those he loves"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Renesmee Cullen (imprinted soulmate; magnetically drawn to her; finds her the most wonderful person in the world)",
+        "Bella Swan (best friend; deeply loves her romantically until imprinting; remains close friends after becoming vampire)",
+        "Billy Black (father; very close relationship; cares for him after he became wheelchair-bound)",
+        "Embry Call (best friend since childhood; pack member)",
+        "Quil Ateara V (cousin and best friend since childhood; pack member)"
+      ],
+      "Negative Relationships": [
+        "Edward Cullen (rival for Bella's love; severe antagonism that eventually becomes neutral/friendly after imprinting)",
+        "Rosalie Hale (largely antagonistic; constantly berate each other with insults)",
+        "Victoria (vampire enemy who terrorizes the area)",
+        "The Volturi (threat to Renesmee and the Cullens)"
+      ],
+      "Neutral Relationships": [
+        "Rachel Black (older sister; not very close as she lives away)",
+        "Rebecca Black (older sister; not very close as she moved to Hawaii)",
+        "Sam Uley (fellow Alpha; friendship damaged when Jacob breaks from pack but begins to reconcile)",
+        "Sarah Black (mother, deceased when he was 9)",
+        "Ephraim Black (great-grandfather)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially to win Bella's love and prevent her from becoming a vampire; later to protect Renesmee and keep her happy and safe",
+    "Morality": "Strong sense of loyalty and protection toward loved ones; initially prejudiced against vampires but learns to see them as individuals; values family and friendship; willing to break from pack to protect innocent life",
+    "Worldview": "Lives in a world where vampires and shape-shifters exist; initially skeptical of supernatural but comes to accept it; believes in protecting humans from vampire threats; learns that vampires can be more than monsters; values loyalty to tribe and family above all"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Love, heartbreak, pain (over Bella's rejection), joy (after imprinting on Renesmee), anger toward vampires",
+      "Ability to regulate emotions": "Poor emotional regulation due to wolf nature; anger easily causes involuntary phasing; learns to adapt over time",
+      "Way of expressing emotions": "Openly expresses feelings; becomes sullen and temperamental after phasing; returns to cheerful personality after imprinting resolves his pain"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Automotive repair and rebuilding; superior strength (strongest fighter in pack); Alpha voice command; shape-shifting abilities; combat skills",
+      "Education": "Student at school on La Push reservation (currently on sabbatical); plans to return to school once Renesmee's growth slows"
+    }
+  }
+}

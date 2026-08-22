@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Kenji Sato",
+    "Age": "42",
+    "Gender": "male",
+    "Origin": "Tokyo, Japan",
+    "Appearance": "Short cropped black hair, muscular build, scar across right cheek, cybernetic left arm, wears standard police uniform with reinforced kevlar and a neon-lit badge, often carries a sidearm and a data pad."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "low to moderate; prefers control over socializing",
+      "Conscientiousness": "high; detail‑oriented and bureaucratically meticulous",
+      "Agreeableness": "low; dismissive and uncaring toward subordinates",
+      "Neuroticism": "moderate; reacts strongly to perceived threats to authority",
+      "Openness": "low; resists change unless it serves personal power"
+    },
+    "Preference": {
+      "Like": "order, obedience, flattery, visible authority",
+      "Hate": "disobedience, criticism, challenges to his authority, inefficiency"
+    },
+    "Character": {
+      "Positive Traits": "organized, diligent, decisive, knowledgeable about procedure",
+      "Negative Traits": "authoritarian, vindictive, manipulative, cruel, insecure, micromanaging"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "maintains a rigid, authoritative demeanor; constantly looks for ways to assert dominance",
+      "In close relationships": "controlling and manipulative; expects absolute loyalty; shows rare vulnerability only toward superiors",
+      "In conflict situations": "aggressive, punitive; resorts to threats, bureaucratic sabotage, and harsh reprimands"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Chief Hiroshi Tanaka (superior who promotes his agenda)",
+        "Officer Mika Hayashi (subordinate who obeys without question)",
+        "Arjun Patel (village elder and mediator)",
+        "Cassia \"Cass\" Monroe (activist hacker)",
+        "Mira (village coordinator)"
+      ],
+      "Negative Relationships": [
+        "Detective Ryo Kusanagi (rival who challenged his authority)",
+        "Civilian protestors (view him as oppressive)",
+        "Ayumi Sato (ex‑spouse, source of personal resentment)",
+        "Helios Dynamics Board (still wary of their motives)",
+        "Former superior Chief Hiroshi Tanaka (who expects strict compliance)"
+      ],
+      "Neutral Relationships": [
+        "Other precinct officers (professional acquaintances)",
+        "Corporate security contractors (interact for joint operations)",
+        "Other corporate security contractors",
+        "Standard precinct officers",
+        "Standard precinct officers (professional acquaintances)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "to rise to a senior command position and be recognized as indispensable within the police hierarchy",
+    "Morality": "self‑serving pragmatism; sees law as a tool for personal power rather than public service",
+    "Worldview": "hierarchical; only the strong should lead, and weakness must be controlled or eliminated"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "hand‑to‑hand combat, firearms proficiency, cybernetic augmentation maintenance, investigative procedures, bureaucratic navigation, interrogation techniques",
+      "Education": "High school diploma / GED; extensive on‑the‑job training in corporate security and legal compliance"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "anger, contempt, occasional pride when authority is affirmed",
+      "Ability to regulate emotions": "poor; suppresses emotions until they erupt under stress, then reacts explosively",
+      "Way of expressing emotions": "through harsh commands, sarcasm, punitive actions, and the creation of unnecessary obstacles"
+    }
+  }
+}

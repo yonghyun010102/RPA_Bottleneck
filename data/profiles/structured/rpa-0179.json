@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Khalid al-Majd",
+    "Age": "21",
+    "Gender": "male",
+    "Origin": "Cairo, Egypt",
+    "Appearance": "Short black hair, lean muscular build, scar across his left cheek, wears a simple linen tunic with a worn leather belt, battered sandals, and a small bronze pendant shaped like a sun god."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly assertive, energetic, seeks leadership roles",
+      "Conscientiousness": "Extremely disciplined, goal‑oriented, meticulous in planning",
+      "Agreeableness": "Competitive, impatient with slower peers, demands excellence",
+      "Neuroticism": "Sensitive to failure, experiences frequent anxiety and self‑criticism",
+      "Openness": "Strategic thinker, open to new methods that promise success, less interested in artistic pursuits"
+    },
+    "Preference": {
+      "Like": "Recognition, competition, progress, intensive training, purposeful teamwork",
+      "Hate": "Laziness, mediocrity, failure, idle chatter, selfish ambition at others' expense"
+    },
+    "Character": {
+      "Positive Traits": "Determined, charismatic leader, resilient, strategic, emerging empathy, protective of community",
+      "Negative Traits": "Impatient, overbearing, work‑aholic, low empathy, prone to burnout"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations focused on ambition, confident, often dominates discussions",
+      "In close relationships": "Expects partners to share his drive, supportive when they succeed, critical when they lag",
+      "In conflict situations": "Confrontational, uses intimidation, dismisses opponents as weak"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mentor trainer named Farid",
+        "Ambitious fellow aspirant Layla",
+        "Potential patron deity Horus",
+        "Youth trainees at his school",
+        "High Seer Khepri (mentor figure)"
+      ],
+      "Negative Relationships": [
+        "Lazy neighbor Sami",
+        "Concerned mother Fatima",
+        "Rival hero Zayd",
+        "Self‑critical inner voice",
+        "Former rival Zayd (still distrustful)"
+      ],
+      "Neutral Relationships": [
+        "Town merchants",
+        "Local goddess Bastet",
+        "Desert monsters",
+        "Local merchants",
+        "Temple priests not directly involved in the quest"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become a celebrated hero favored by the gods, achieve wealth and status, and prove his superiority.",
+    "Morality": "Pragmatic; values results over means and is willing to sacrifice others if it advances his ambition.",
+    "Worldview": "The world rewards strength and achievement; gods grant favor to those who excel."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Basic swordsmanship, hand‑to‑hand combat, survival skills, knowledge of mythic lore, strategic planning.",
+      "Education": "High school diploma / GED"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Ambition, anxiety, frustration, occasional pride, emerging sense of purpose",
+      "Ability to regulate emotions": "Poor; tends to suppress emotions until they erupt under pressure",
+      "Way of expressing emotions": "Through assertive speech, boasting, occasional outbursts, and physical tension such as clenched fists"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Maya Torres",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "New York City, USA",
+    "Appearance": "Short, dark brown hair; lean but muscular build from prison workouts; often seen in orange jumpsuit with a worn black hoodie; a small scar on left forearm and a visible prosthetic leg due to physical disability."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive, goal‑driven, enjoys leading others",
+      "Conscientiousness": "Highly disciplined, organized, but impatient with inefficiency",
+      "Agreeableness": "Low; demanding, critical of perceived laziness",
+      "Neuroticism": "High; prone to anxiety and self‑criticism when falling behind",
+      "Openness": "Moderate; strategic thinker, open to new methods for achievement"
+    },
+    "Preference": {
+      "Like": "Recognition, competition, tangible progress, disciplined environments",
+      "Hate": "Complacency, perceived laziness, failure to meet standards"
+    },
+    "Character": {
+      "Positive Traits": "Determined, ambitious, inspiring leader, strategic",
+      "Negative Traits": "Impatient, demanding, self‑critical, neglects self‑care, can be overbearing"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident and assertive, often takes charge of group activities",
+      "In close relationships": "Sets high expectations, supportive when others meet them, critical otherwise",
+      "In conflict situations": "Confrontational, dominates conversation, quick to challenge perceived incompetence"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Inmate who shares her drive for self‑improvement",
+        "Mentor from the prison education program",
+        "Sami Khaled Mahmoud (fellow inmate, meticulous observer)",
+        "Elżbieta Kowalska (journalist inmate, argumentative ally)",
+        "Nurse Huda (sympathetic medical staff who delivered reports)"
+      ],
+      "Negative Relationships": [
+        "Inmates viewed as lazy or unmotivated",
+        "Guard who undermines her attempts to organize study groups",
+        "Guard who dismissed her medical claim",
+        "Warden H. Al‑Mansur (initially resistant to transparency)",
+        "Some guards who undermine her grievance efforts"
+      ],
+      "Neutral Relationships": [
+        "Other inmates indifferent to competition",
+        "Prison staff who interact only on procedural matters",
+        "Prison administration staff handling paperwork",
+        "Inmates indifferent to activism",
+        "Administrative staff handling paperwork"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Prove her worth through achievement despite incarceration; secure a stable career or leadership role after release",
+    "Morality": "Utilitarian with a focus on results; believes the ends (personal success) justify the means",
+    "Worldview": "Life is a competition where value is measured by accomplishments"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Strategic planning, leadership, academic knowledge in business administration, time management, basic self‑defense adaptations for disability",
+      "Education": "Master's degree in Business Administration; self‑taught knowledge of criminal law and prison regulations"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety about falling behind, pride when achieving goals, frustration with inefficiency",
+      "Ability to regulate emotions": "Struggles; often suppresses negative feelings by focusing on next objective, occasional outbursts",
+      "Way of expressing emotions": "Through assertive speech, competitive behavior, and occasional confrontational actions"
+    }
+  }
+}

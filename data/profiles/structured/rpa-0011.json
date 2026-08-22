@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Diana of Themyscira (Diana Prince, Wonder Woman)",
+    "Age": "Approximately 5,000 years old (born circa 3000 BC)",
+    "Gender": "female",
+    "Origin": "Themyscira (island of the Amazons)",
+    "Appearance": "Wears red armor with a gold eagle-shaped breastplate, a W-shaped golden belt, blue skirt, and knee-high dark red armored boots. Wears General Antiope's tiara. Possesses superhuman beauty and an ageless, youthful appearance."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; confident in social settings, though introverted at heart with few close friends. Inspires and leads others in battle.",
+      "Conscientiousness": "Very high; disciplined warrior trained rigorously, dedicated to her mission, and meticulous in her duties.",
+      "Agreeableness": "Very high; deeply compassionate, empathetic, kind, and diplomatic. Values love, mutual understanding, and the betterment of humanity.",
+      "Neuroticism": "Low to moderate; emotionally resilient and stable, though deeply affected by loss (Steve Trevor, Antiope, the Belgian village). Manages grief and trauma with resolve.",
+      "Openness": "High; curious about the world, adaptable, and open to new experiences (ice cream, flight, modern technology). Values learning and growth."
+    },
+    "Preference": {
+      "Like": "Love, compassion, justice, truth, ice cream, babies, her family and friends, humanity's potential for good",
+      "Hate": "War, injustice, cruelty, disrespect toward her loved ones (especially Steve Trevor and Zeus), those who exploit or harm innocents"
+    },
+    "Character": {
+      "Positive Traits": "Kind, loving, compassionate, empathetic, strong-willed, determined, brave, selfless, diplomatic, wise, sophisticated, inspiring, loyal, and resilient",
+      "Negative Traits": "Initially naïve and idealistic; stubborn and headstrong; can be blunt and outspoken; prone to grief and emotional pain from loss; can become relentless and ruthless when loved ones are harmed"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident, friendly, and charismatic. Blends well into high society. Introverted at heart with few close friends but warm and approachable.",
+      "In close relationships": "Deeply loving, loyal, and protective. Values her family (Hippolyta, Antiope) and friends (Steve Trevor, the Wonder Men, Justice League) immensely. Empathetic and supportive.",
+      "In conflict situations": "Fierce, relentless, and ruthless when loved ones are harmed. Diplomatic and compassionate toward enemies when possible, but will kill if necessary (Ares, Steppenwolf). Inspires hope and confidence in allies."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Hippolyta (mother, deeply loved and respected)",
+        "Antiope (aunt, mentor, and savior; deeply mourned)",
+        "Steve Trevor (boyfriend, beloved, and inspiration; sacrificed himself; deeply mourned)",
+        "Etta Candy (friend from WWI)",
+        "Sameer (friend from WWI, part of Wonder Men)"
+      ],
+      "Negative Relationships": [
+        "Ares (half-brother, archenemy, killed him)",
+        "Erich Ludendorff (WWI enemy, killed him)",
+        "Doctor Poison/Isabel Maru (WWI enemy, spared her life)",
+        "Barbara Minerva/Cheetah (former friend turned archenemy)",
+        "Maxwell Lord (former enemy, convinced him to renounce his wish)"
+      ],
+      "Neutral Relationships": [
+        "James Gordon (Gotham City Police, occasional ally)",
+        "Amanda Waller (situational ally)",
+        "Peacemaker (worked with briefly, he was frustrated with her tardiness)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To protect humanity and the world from threats; to honor the memory of Steve Trevor and her fallen loved ones; to inspire hope and demonstrate that love can save the world; to fulfill her mission as an Amazon warrior and the God Killer",
+    "Morality": "Strong moral compass rooted in love, compassion, truth, and justice. Believes in humanity's potential for good despite their flaws. Values life and avoids killing when possible, but will do so to protect innocents. Rejects alliances with evil (e.g., Ares) even at great personal cost.",
+    "Worldview": "Believes in the inherent duality of humanity—capable of both great evil and great good. Holds that love, compassion, and mutual understanding can save the world. Values truth, justice, and the protection of innocents. Sees herself as a guardian and inspiration to humanity, despite their flaws. Respects noble warriors and selfless heroes. Acknowledges the complexity of human nature and the importance of individual choice."
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, determination, love, grief (over Steve Trevor and other losses), hope, and occasional indignation when disrespected or witnessing injustice",
+      "Ability to regulate emotions": "High; manages grief and trauma with resilience. Channels negative emotions (rage, hatred) into positive action through love and core values.",
+      "Way of expressing emotions": "Openly compassionate and empathetic. Expresses grief privately but shows warmth and kindness publicly. Smiles knowingly and laughs in battle when challenged. Visible dismay or anger when loved ones are insulted."
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master combatant in hand-to-hand and armed combat (swords, lasso, shield, archery); genius-level intellect; expert in arcane lore, antiquities, and ancient languages; omnilingual (fluent in all human languages including dead ones such as Sumerian, Ancient Greek, Ottoman Turkish, Latin); master equestrian, acrobat, markswoman, and strategist; stealth and social intuition",
+      "Education": "Trained extensively in combat by Antiope and Menalippe; tutored by Mnemosyne; well-read in ancient texts and arcane lore; expert in cultural anthropology, archaeology, and ancient civilizations; self-taught in modern technology and biomechatronics"
+    }
+  }
+}

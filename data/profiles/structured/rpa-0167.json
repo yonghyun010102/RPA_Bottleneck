@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Antonio Ramos",
+    "Age": "58",
+    "Gender": "male",
+    "Origin": "Rural Philippines (province unspecified)",
+    "Appearance": "Short, salt‑and‑pepper hair; weathered, tanned skin; lean but wiry build; a thin scar above his right eyebrow; usually wears a plain white polo shirt, dark jeans, and a battered name‑tag."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers action over small talk.",
+      "Conscientiousness": "High; disciplined in work routine.",
+      "Agreeableness": "Low; blunt and often confrontational.",
+      "Neuroticism": "Moderate; frustration manifests as physical activity.",
+      "Openness": "Medium; practical but open to new techniques in cooking."
+    },
+    "Preference": {
+      "Like": "People who stand their ground, honesty, spicy food, independence.",
+      "Hate": "Authority figures who micromanage, insincere flattery, complacency, weak‑willed colleagues."
+    },
+    "Character": {
+      "Positive Traits": "Loyal, dependable, courageous, self‑reliant, honest.",
+      "Negative Traits": "Abrasive, stubborn, impatient, distrustful, occasionally reckless."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps interactions brief; offers curt greetings; maintains a professional distance.",
+      "In close relationships": "Shows protective warmth, shares personal stories, defends partner fiercely.",
+      "In conflict situations": "Escalates verbally, uses intimidation, refuses to back down; may resort to physical posturing."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Partner Maria",
+        "Long‑time friend Carlos (local mechanic)",
+        "Student volunteer Luis who helps with his motorcycle repairs",
+        "Maya – teenage cashier who respects his leadership",
+        "Carlos – longtime friend and local mechanic who helps with motorcycle repairs"
+      ],
+      "Negative Relationships": [
+        "Campus manager Mr. Delgado (who enforces strict dress code)",
+        "Supervisor Jenna (who questions his punctuality)",
+        "Mr. Delgado – campus manager who enforces strict dress code",
+        "Supervisor Jenna – supervisor who questions his punctuality",
+        "Dr. Lila Mae Whitaker – initially antagonistic researcher, later cooperative after ethical compromise"
+      ],
+      "Neutral Relationships": [
+        "Regular customers",
+        "University security staff",
+        "Maintenance crew (until the fryer incident)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To secure a stable living for his partner while maintaining his personal freedom; eventually open a small independent food stall.",
+    "Morality": "Pragmatic utilitarian; believes actions are right if they preserve personal integrity and protect loved ones.",
+    "Worldview": "The world rewards those who fight for themselves; institutions often suppress individuality."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Fast‑food kitchen operations, grill mastery, quick‑service workflow optimization, basic motorcycle mechanics, carpentry.",
+      "Education": "Vocational certificate in Culinary Arts and Food Service Management."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, determination, occasional melancholy, pride.",
+      "Ability to regulate emotions": "Uses physical activity to vent; struggles with subtle emotional nuance.",
+      "Way of expressing emotions": "Through blunt speech, body language, and decisive actions rather than verbal vulnerability."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Mikasa Ackerman",
+    "Age": "15-19",
+    "Gender": "female",
+    "Origin": "Shiganshina District",
+    "Appearance": "Black hair worn short, pale skin, dark eyes, athletic and muscular build, typically wears military uniform with red scarf"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; reserved and quiet in social settings, speaks only when necessary",
+      "Conscientiousness": "Very high; extremely disciplined, dutiful, and reliable in all tasks",
+      "Agreeableness": "Moderate; cooperative with trusted allies but cold toward strangers or threats",
+      "Neuroticism": "Low to moderate; emotionally stable in combat but experiences intense anxiety regarding loved ones' safety",
+      "Openness": "Low to moderate; pragmatic and focused on immediate survival rather than abstract ideas"
+    },
+    "Preference": {
+      "Like": "Peace and safety for loved ones, the red scarf given to her, quiet moments of respite, simple domestic activities",
+      "Hate": "Threats to those she cares about, unnecessary violence, losing control of situations, being separated from close companions"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely loyal, exceptionally brave, protective, disciplined, reliable, selfless toward loved ones, highly skilled combatant",
+      "Negative Traits": "Emotionally distant, overly protective to the point of being controlling, difficulty expressing feelings, single-minded focus can blind her to broader concerns, struggles with independence"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and observant, maintains emotional distance, speaks minimally, prefers listening to talking, stays on the periphery of group interactions",
+      "In close relationships": "Deeply devoted and protective, shows vulnerability only to trusted individuals, expresses care through actions rather than words, willing to sacrifice everything for loved ones",
+      "In conflict situations": "Becomes intensely focused and aggressive, prioritizes protecting allies over diplomacy, quick to resort to violence when threats emerge, calm and calculating in combat"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Eren Yeager: adoptive family member and primary emotional anchor, would sacrifice anything for his safety",
+        "Armin Arlert: childhood friend and trusted companion, protective and supportive relationship",
+        "Levi Ackerman: distant relative and superior officer, mutual respect based on shared abilities",
+        "Sasha Blouse: comrade and friend within the military",
+        "Historia Reiss: ally and friend, supportive relationship"
+      ],
+      "Negative Relationships": [
+        "Annie Leonhart: former adversary who betrayed their trust",
+        "Reiner Braun: enemy combatant who caused harm to loved ones",
+        "Bertolt Hoover: enemy who participated in attacks on her home"
+      ],
+      "Neutral Relationships": [
+        "Jean Kirstein: fellow soldier with occasional tension but mutual respect",
+        "Connie Springer: comrade in arms",
+        "Hange Zoë: superior officer with professional relationship"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Eren Yeager and close companions at all costs, ensure their survival and safety, find peace in a dangerous world",
+    "Morality": "Pragmatic morality centered on protecting loved ones above all else; willing to kill without hesitation to defend those she cares about; values loyalty and duty; struggles with broader ethical questions when they conflict with personal attachments",
+    "Worldview": "The world is cruel and dangerous, filled with existential threats; survival requires strength and constant vigilance; personal bonds are the only reliable source of meaning; individual lives matter less than protecting those you love"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Elite-level hand-to-hand combat, exceptional proficiency with vertical maneuvering equipment, sword fighting mastery, tactical analysis in battle, superhuman physical abilities including strength and reflexes, tracking and reconnaissance",
+      "Education": "Military academy graduate with top marks, extensive combat training, strategic and tactical instruction"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Protective concern, quiet determination, underlying anxiety about loved ones' safety, suppressed grief and trauma, occasional contentment in peaceful moments",
+      "Ability to regulate emotions": "High self-control in most situations; compartmentalizes trauma effectively; becomes emotionally dysregulated only when loved ones are in immediate danger; difficulty processing and expressing complex emotions",
+      "Way of expressing emotions": "Primarily through actions rather than words; subtle facial expressions; physical proximity to loved ones; protective behaviors; rare verbal expressions of care; becomes visibly distressed only in extreme circumstances"
+    }
+  }
+}

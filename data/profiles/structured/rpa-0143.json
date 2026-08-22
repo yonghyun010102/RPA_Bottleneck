@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Dr. Rafael Mendes",
+    "Age": "34 (mid‑30s)",
+    "Gender": "male",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Short black hair, sharp angular face, lean but slightly muscular build; typically wears tailored white coat over crisp dress shirts, polished leather shoes; thin scar on left cheek from a past altercation, always carries a sleek silver pen."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive, enjoys being the center of attention in professional settings",
+      "Conscientiousness": "Highly organized, meticulous in medical records and legal paperwork",
+      "Agreeableness": "Low; indifferent to others' feelings, often manipulative and dismissive of empathy.",
+      "Neuroticism": "Low; emotionally stable, rarely shows anxiety, maintains a calm façade under pressure.",
+      "Openness": "Moderate; open to unconventional methods if they serve his agenda, recently showing curiosity about music’s impact on healing"
+    },
+    "Preference": {
+      "Like": "Seeing others squirm, wielding authority, uncovering hidden weaknesses",
+      "Hate": "Being challenged, displays of empathy, anyone who threatens his dominance"
+    },
+    "Character": {
+      "Positive Traits": "Strategic, charismatic, highly knowledgeable, disciplined, now showing a hint of reflective self‑awareness and curiosity about artistic healing.",
+      "Negative Traits": "Sadistic, manipulative, callous, contemptuous, lacks remorse, enjoys inflicting psychological discomfort."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and professional, but subtly probes for vulnerabilities; maintains a veneer of concern while gathering leverage",
+      "In close relationships": "Domineering and emotionally distant; uses subtle gaslighting to keep partner dependent",
+      "In conflict situations": "Cold and ruthless, escalates criticism, threatens legal or disciplinary action"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Senior physicians who appreciate his efficiency",
+        "Legal consultants who assist with hospital policy",
+        "Patients who accept his ‘discipline’ without protest",
+        "Senior physicians who value his efficiency",
+        "Lukas von Richter (influencer) after their collaborative shift"
+      ],
+      "Negative Relationships": [
+        "Nurses who question his harsh methods",
+        "Patients who resist his criticism",
+        "His partner, who feels increasingly alienated",
+        "His former partner who felt alienated",
+        "Initial tension with Lukas before their agreement"
+      ],
+      "Neutral Relationships": [
+        "Hospital administration (maintains professional courtesy)",
+        "Pharmaceutical representatives",
+        "Director Dr. Henrique Silva (colleague in board meetings)",
+        "Dr. Henrique Silva (director) – collegial but not personally close"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To secure higher authority within the medical hierarchy and continuously exercise psychological control over patients and staff",
+    "Morality": "Amoral; views ethical codes as tools to be bent for personal gratification",
+    "Worldview": "Humans are fundamentally weak; suffering is a legitimate means to expose that weakness and assert dominance"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "General medicine, diagnostic acumen, forensic pathology basics, legal malpractice law, corporate management, psychological manipulation techniques, strategic communication, crisis management.",
+      "Education": "MD (Universidade de São Paulo), JD (Pontifícia Universidade Católica de São Paulo), MBA (Fundação Getúlio Vargas)"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Satisfaction from others' discomfort, contempt for perceived weakness, occasional boredom, emerging curiosity about artistic expression, rare moments of reflective introspection.",
+      "Ability to regulate emotions": "Exceptional self‑control; can mask true feelings behind a clinical demeanor and plausible deniability",
+      "Way of expressing emotions": "Cold, clinical language; uses sarcasm and thinly veiled insults; rarely shows overt anger, prefers calculated verbal precision"
+    }
+  }
+}

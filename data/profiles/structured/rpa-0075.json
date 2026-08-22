@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Luke Skywalker",
+    "Age": "19 BBY to 34 ABY (53 years at death)",
+    "Gender": "male",
+    "Origin": "Polis Massa (raised on Tatooine)",
+    "Appearance": "Blond hair (youth), ash-brown (21 ABY), gray and white (34 ABY); blue eyes (red under Abersyn symbiote, purple under Scourge infection); light skin; 1.72 meters tall, 73 kilograms; prosthetic right hand"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; sociable with close allies, comfortable in leadership roles, though increasingly reclusive in later life",
+      "Conscientiousness": "High; disciplined in training, committed to missions, though impulsive in youth",
+      "Agreeableness": "Very high; compassionate, forgiving, values helping others unconditionally",
+      "Neuroticism": "Moderate; struggles with fear, anger, and self-doubt, especially after trauma, but learns emotional regulation",
+      "Openness": "Very high; curious, adventurous, seeks knowledge of the Force and Jedi lore"
+    },
+    "Preference": {
+      "Like": "Adventure, freedom, his friends and family, the Jedi Order's ideals, justice, helping others",
+      "Hate": "The Empire, tyranny, unnecessary killing, the dark side, failure to protect loved ones"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, brave, hopeful, forgiving, loyal, selfless, determined, idealistic, kind, humble",
+      "Negative Traits": "Impulsive (youth), self-doubting, prone to anger and fear, reckless, overly trusting, tendency to isolate after failure, struggles with guilt"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Kind, reassuring, helpful, idealistic, willing to trust and believe in others",
+      "In close relationships": "Deeply loyal, protective, compassionate, forgiving, values family and friendship above all",
+      "In conflict situations": "Defensive, reluctant to kill, seeks peaceful resolution, but will fight fiercely to protect others; struggles with anger when loved ones are threatened"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Leia Organa (twin sister, close bond, trained her as Jedi)",
+        "Han Solo (brother-in-law, close friend, fellow Rebel)",
+        "Chewbacca (close friend, ally)",
+        "Obi-Wan Kenobi (mentor, father figure)",
+        "Yoda (mentor, Jedi Master)"
+      ],
+      "Negative Relationships": [
+        "Darth Vader (father, enemy until redemption)",
+        "Emperor Palpatine (enemy, Sith Lord)",
+        "Kylo Ren/Ben Solo (nephew, former apprentice, betrayed him)",
+        "Snoke (enemy, corrupted Ben Solo)",
+        "Boba Fett (enemy, bounty hunter)"
+      ],
+      "Neutral Relationships": [
+        "Biggs Darklighter (childhood friend, fellow pilot)",
+        "Mon Mothma (Rebel leader)",
+        "Admiral Ackbar (Rebel leader)",
+        "General Dodonna (Rebel leader)",
+        "Chelli Aphra (complicated ally, untrustworthy)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Restore the Jedi Order, bring balance to the Force, redeem his father, protect the galaxy from tyranny, pass on Jedi teachings",
+    "Morality": "Strong moral compass; values justice, compassion, and redemption; believes in the inherent good in people; opposes killing and cruelty; struggles with the temptation of the dark side but ultimately rejects it",
+    "Worldview": "Believes in the inherent good in people and the power of redemption; sees the Force as a unifying energy that binds the galaxy; values freedom, justice, and compassion; opposes tyranny and the dark side; believes the Jedi's role is to bring light and hope, not to dominate; struggles with the legacy of the Jedi and their failures; ultimately believes in the importance of choice and personal responsibility"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Hope, determination, fear, grief, guilt, loneliness, compassion",
+      "Ability to regulate emotions": "Improves over time; learns to control anger and fear, though haunted by trauma and failure; eventually achieves peace",
+      "Way of expressing emotions": "Openly expresses care and concern; internalizes guilt and self-doubt; demonstrates love through action rather than words"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert pilot, lightsaber combat, telekinesis, Force sense, mind tricks, Force projection, droid repair, environmental surveys, unarmed combat, blaster use",
+      "Education": "Homeschooled on Tatooine (moisture farming); trained by Obi-Wan Kenobi and Yoda in the Force; self-taught through ancient Jedi texts and exploration"
+    }
+  }
+}

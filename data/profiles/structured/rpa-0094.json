@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Katniss Everdeen",
+    "Age": "16 (The Hunger Games and Catching Fire), 17 (Catching Fire and Mockingjay), 18 (End of Mockingjay), 37+ (epilogue)",
+    "Gender": "female",
+    "Origin": "District 12, Panem (specifically The Seam)",
+    "Appearance": "Long black hair (usually in a braid), olive skin, gray eyes (books) or light blue eyes (films); small stature, thin but strong from outdoor life; known as 'The Girl on Fire' for her fierce personality and costumes designed by Cinna"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; not socially adept, has difficulty making friends, prefers solitude and hunting to social interaction",
+      "Conscientiousness": "High; resourceful, disciplined in survival skills, though struggles with regimented military structure",
+      "Agreeableness": "Moderate; protective of loved ones and the weak, but can be blunt, cold, and self-reliant",
+      "Neuroticism": "High; suffers from PTSD, frequent nightmares, anxiety (bites nails when nervous), emotional volatility under stress",
+      "Openness": "Moderate; skilled at thinking outside the box for survival, but not particularly interested in abstract learning or social norms"
+    },
+    "Preference": {
+      "Like": "Her family (especially Prim), hunting, the woods, mockingjays, her father's memory",
+      "Hate": "The Capitol, President Snow, being a 'pawn,' the Hunger Games, being controlled or manipulated, social pretense"
+    },
+    "Character": {
+      "Positive Traits": "Brave, resourceful, protective, loyal, determined, strong-willed, maternal, compassionate toward the vulnerable",
+      "Negative Traits": "Blunt, cold, self-centered at times, distrustful, stubborn, rebellious, impulsive, struggles with emotional expression"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Awkward, prefers to avoid social interaction, struggles to make friends, more concerned with survival than socializing",
+      "In close relationships": "Shows vulnerability only around family; fiercely protective and maternal toward loved ones (Prim, Rue); loyal but struggles with trust",
+      "In conflict situations": "Stubborn, determined, rebellious; uses her own resources; willing to defy authority; can be aggressive and impulsive"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Primrose Everdeen (younger sister, deeply loved and protected)",
+        "Asterid Everdeen (mother, complicated but caring relationship)",
+        "Burdock Everdeen (father, deceased, deeply loved and missed)",
+        "Peeta Mellark (husband, complex romantic relationship, mutual protection and love)",
+        "Gale Hawthorne (childhood friend and hunting partner, like family, complicated romantic feelings)"
+      ],
+      "Negative Relationships": [
+        "President Coriolanus Snow (primary antagonist, threatens her family)",
+        "President Alma Coin (killed by Katniss for ordering bombing that killed Prim)",
+        "Career Tributes (Glimmer, Marvel, Cato, Clove, Brutus, Enobaria - enemies in the Games)",
+        "The Capitol (oppressive regime)",
+        "Romulus Thread (Head Peacekeeper who whipped Gale)"
+      ],
+      "Neutral Relationships": [
+        "Effie Trinket (district escort)",
+        "Plutarch Heavensbee (Head Gamemaker, later rebel ally)",
+        "Delly Cartwright (acquaintance from District 12)",
+        "Lavinia (Avox, witnessed but couldn't save)",
+        "Pollux (Avox, communicated with during rebellion)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially to survive and protect her family; later to end the Hunger Games and kill President Snow; ultimately to find peace and protect her children from the horrors she experienced",
+    "Morality": "Strong sense of justice and protection for the innocent and weak; willing to kill to protect loved ones or end suffering; values loyalty and honesty; despises manipulation and exploitation",
+    "Worldview": "Panem is a dystopian nation divided into the wealthy, oppressive Capitol and twelve (formerly thirteen) impoverished districts. The Capitol maintains control through the annual Hunger Games, forcing children to fight to the death as punishment for past rebellion. Katniss sees the Capitol as cruel and exploitative, viewing the districts as slaves. She believes in protecting the innocent and weak, and that the real enemy is the Capitol's tyranny, not fellow victims of oppression."
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, guilt, grief, anger, protectiveness, confusion (especially regarding romantic feelings)",
+      "Ability to regulate emotions": "Poor; often overwhelmed by emotions, especially grief and trauma; relies on others (Peeta, Haymitch) for emotional support",
+      "Way of expressing emotions": "Tends to suppress emotions publicly; expresses through actions (protecting others) rather than words; vulnerable only with close family"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert archer, hunting, foraging for edible plants, setting snares, swimming, singing, survival skills, camouflage",
+      "Education": "Required to attend school in District 12 but largely uninterested; learned survival skills from her father; practical knowledge over formal education"
+    }
+  }
+}

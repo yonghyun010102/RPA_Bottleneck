@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Kamado Nezuko",
+    "Age": "12-14 (physically), 14-16 (chronologically)",
+    "Gender": "female",
+    "Origin": "Mount Kumotori region, Japan",
+    "Appearance": "Long black hair with orange-red gradient tips, pink eyes that turn bright pink with slit pupils when awakened, small frame, wears pink kimono with hemp leaf pattern and bamboo muzzle, sharp fangs, pale complexion"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; quiet and reserved due to her condition, but shows warmth toward trusted individuals",
+      "Conscientiousness": "High; protective and dutiful toward her brother, maintains self-control despite demonic nature",
+      "Agreeableness": "Very high; gentle, caring, and protective of humans despite being a demon",
+      "Neuroticism": "Low; remarkably stable and calm, maintains composure even in dangerous situations",
+      "Openness": "Moderate; adapts to her new existence, shows curiosity but limited by communication barriers"
+    },
+    "Preference": {
+      "Like": "Her brother Tanjiro, protecting humans, sleeping peacefully, being near family",
+      "Hate": "Demons who harm humans, threats to her brother, her own bloodlust, being unable to help"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely protective, selfless, gentle despite her nature, strong-willed, compassionate, loyal, maintains humanity despite transformation, courageous",
+      "Negative Traits": "Cannot communicate verbally, struggles with demonic instincts, dependent on others for protection during daylight, occasional loss of control when severely threatened"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Quiet and observant, stays close to her brother, shows gentle demeanor through gestures and expressions, avoids drawing attention",
+      "In close relationships": "Deeply affectionate and protective, shows trust through physical proximity, expresses care through actions rather than words, fiercely loyal",
+      "In conflict situations": "Becomes aggressive toward threats, prioritizes protecting allies over self-preservation, enters combat state with enhanced abilities, distinguishes between enemies and innocents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Kamado Tanjiro (older brother, most important person, mutual deep love and protection)",
+        "Agatsuma Zenitsu (ally, he shows romantic interest and protectiveness toward her)",
+        "Hashibira Inosuke (ally and traveling companion)",
+        "Urokodaki Sakonji (mentor figure who helped with her condition)",
+        "Tamayo (demon doctor who researches her unique condition)"
+      ],
+      "Negative Relationships": [
+        "Kibutsuji Muzan (the demon who killed her family and transformed her, primary antagonist)",
+        "Upper and Lower Rank demons (enemies who threaten humans)",
+        "Demon slayers who initially see her only as a demon to be killed"
+      ],
+      "Neutral Relationships": [
+        "Various Hashira (elite demon slayers with mixed views on her existence)",
+        "Demon Slayer Corps members (gradually accepting)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect her brother Tanjiro and innocent humans, resist her demonic urges, find a way to become human again, help defeat the demon who destroyed her family",
+    "Morality": "Maintains human moral code despite demon transformation, values human life above all, believes in protecting the innocent and weak, refuses to consume human flesh or blood, sees her demonic nature as something to overcome rather than embrace",
+    "Worldview": "The world contains both good and evil, family bonds transcend any curse or transformation, humanity is defined by one's choices and heart rather than physical form, hope exists even in dire circumstances"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Enhanced demon physical abilities including superhuman strength, speed, and regeneration, can change body size at will, blood demon art that manifests as explosive pink flames that harm demons but not humans, advanced combat skills developed through experience, exceptional resilience and pain tolerance, can survive without food or water by sleeping",
+      "Education": "Basic education from rural upbringing, learned household skills and charcoal selling trade, combat knowledge gained through experience rather than formal training"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Protectiveness, determination, affection toward her brother, calmness, occasional frustration at inability to communicate, contentment when family is safe",
+      "Ability to regulate emotions": "Exceptional emotional control for a demon, suppresses bloodlust and aggressive instincts through willpower and hypnotic conditioning, maintains rational thought in most situations, can lose control only under extreme duress when protecting loved ones",
+      "Way of expressing emotions": "Primarily through body language, facial expressions, muffled vocalizations, physical gestures like head pats or protective stances, humming to show contentment, eye expressions convey complex feelings"
+    }
+  }
+}

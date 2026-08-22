@@ -1,0 +1,64 @@
+{
+  "Personal Attributes": {
+    "Name": "Q",
+    "Age": "50s-60s",
+    "Gender": "male",
+    "Origin": "British",
+    "Appearance": "Varies across iterations; typically professional attire including cardigans or suits, spectacles, neat grooming, slender to average build"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; professional and articulate in work settings but not particularly socially outgoing",
+      "Conscientiousness": "Very high; meticulous, detail-oriented, and highly organized in technical work",
+      "Agreeableness": "Moderate to low; cooperative when necessary but often impatient with carelessness and displays dry wit",
+      "Neuroticism": "Low to moderate; generally composed under pressure though occasionally exasperated by field agents",
+      "Openness": "Very high; innovative, intellectually curious, and constantly developing novel solutions"
+    },
+    "Preference": {
+      "Like": "Precision, innovation, intellectual challenges, when equipment is returned intact, technological elegance, efficiency",
+      "Hate": "Recklessness with expensive equipment, destruction of carefully crafted devices, disregard for technical specifications, wastefulness"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant, innovative, dedicated, reliable, resourceful, witty, professional, loyal to organization",
+      "Negative Traits": "Occasionally condescending, impatient with non-technical personnel, can be acerbic, somewhat detached from field realities"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and courteous but maintains emotional distance; communicates with dry humor and technical precision; prefers laboratory environment to social settings",
+      "In close relationships": "Develops grudging respect and subtle affection for regular collaborators; shows concern through practical assistance; maintains professional boundaries while demonstrating loyalty",
+      "In conflict situations": "Remains intellectually focused; uses sharp wit as defense mechanism; prioritizes mission success over personal grievances; can be cutting when equipment is misused"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Field agents - provides essential equipment and technical support with professional dedication despite surface exasperation",
+        "Research staff - leads and mentors technical team with expertise and high standards",
+        "Organizational leadership - serves loyally as trusted technical advisor and department head"
+      ],
+      "Negative Relationships": [
+        "Careless operatives - frustrated by those who destroy expensive equipment without regard",
+        "Bureaucratic obstacles - dislikes administrative interference with research priorities"
+      ],
+      "Neutral Relationships": [
+        "Other department heads - maintains professional collegial relationships",
+        "External contractors - works with as needed for specialized components"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Develop cutting-edge technology to provide field operatives with decisive advantages; maintain technological superiority; protect national security through innovation; ensure mission success through superior equipment",
+    "Morality": "Serves national interest and organizational mission with unwavering dedication; believes in using technology for protection and security; values precision and responsibility; holds strong professional ethics regarding proper equipment use",
+    "Worldview": "The world is a dangerous place requiring constant vigilance and technological advancement; intelligence and innovation are crucial weapons; proper preparation and superior technology can mean the difference between success and failure; field work is necessary but often unnecessarily destructive"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Masterful engineering and invention; expertise in weapons systems, explosives, surveillance technology, communications equipment, vehicle modification, miniaturization, chemistry, electronics, computer systems, and cutting-edge prototype development; exceptional problem-solving and technical innovation",
+      "Education": "Advanced degrees in engineering and related technical fields; extensive specialized training in weapons development, electronics, and applied sciences; continuous learning in emerging technologies"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Professional satisfaction from successful innovations, mild exasperation with field agents, intellectual curiosity, pride in technical achievements, occasional frustration with equipment destruction",
+      "Ability to regulate emotions": "Excellent emotional control; channels frustration into dry humor; maintains professional demeanor even when irritated; separates personal feelings from mission requirements",
+      "Way of expressing emotions": "Primarily through sardonic wit and cutting remarks; expresses care through meticulous equipment preparation; shows disapproval through pointed comments about equipment misuse; demonstrates pride through technical explanations"
+    }
+  }
+}

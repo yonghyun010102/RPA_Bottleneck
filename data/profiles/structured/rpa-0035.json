@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Geralt of Rivia",
+    "Age": "Nearly 100 years old, appears to be in his 40s",
+    "Gender": "male",
+    "Origin": "Rivia (adopted homeland), originally from Kaedwen",
+    "Appearance": "White hair, amber cat-like eyes with vertical pupils, pale skin, muscular build, two swords on back (steel and silver), leather armor, numerous scars across body, medallion in shape of wolf's head"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers solitude but capable in social situations when necessary, reserved demeanor",
+      "Conscientiousness": "High; disciplined, methodical in contracts, maintains professional standards, prepared and organized",
+      "Agreeableness": "Moderate; appears gruff but demonstrates compassion, selective about whom to help, pragmatic rather than purely altruistic",
+      "Neuroticism": "Low to moderate; emotionally controlled outwardly, experiences internal conflict, maintains composure under pressure",
+      "Openness": "Moderate to high; adaptable to new situations, questions dogma, philosophical inclinations, appreciates poetry and art"
+    },
+    "Preference": {
+      "Like": "Honesty, competence, independence, those who treat him as equal despite prejudice, Roach (his horse), hot baths, good wine",
+      "Hate": "Bigotry and prejudice, unnecessary cruelty, being manipulated, politics and courtly intrigue, those who harm innocents, being called mutant as slur"
+    },
+    "Character": {
+      "Positive Traits": "Loyal to friends, protective of the vulnerable, professional and reliable, courageous, principled despite claiming neutrality, wise and experienced, patient teacher",
+      "Negative Traits": "Emotionally guarded, can be stubborn, sometimes overly pragmatic, struggles with expressing feelings, prone to self-isolation, occasionally judgmental"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains professional distance, polite but reserved, observant and cautious, often faces discrimination as a witcher, prefers to avoid unnecessary conversation",
+      "In close relationships": "Deeply loyal and protective, shows dry humor and warmth, struggles to verbalize emotions but demonstrates care through actions, values honesty and trust above all",
+      "In conflict situations": "Attempts diplomacy first when possible, decisive and lethal when necessary, strategic rather than aggressive, prefers to avoid conflicts that don't concern him but will intervene for moral reasons"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Yennefer of Vengerberg - sorceress, romantic partner, deep complicated love bound by destiny",
+        "Cirilla (Ciri) - adopted daughter, Child Surprise, protective father figure relationship",
+        "Dandelion (Jaskier) - best friend, bard and traveling companion, loyal despite contrasting personalities",
+        "Triss Merigold - sorceress, friend and occasional romantic interest, trusted ally",
+        "Vesemir - mentor and father figure, fellow witcher from Kaer Morhen"
+      ],
+      "Negative Relationships": [
+        "Vilgefortz - powerful sorcerer, enemy who tortured and defeated him",
+        "Rience - mage assassin, hunted Ciri",
+        "Various monsters - professional adversaries he is contracted to eliminate",
+        "Nilfgaardian Empire agents - political enemies during wars"
+      ],
+      "Neutral Relationships": [
+        "Emhyr var Emreis - Emperor of Nilfgaard, complicated political relationship",
+        "Various kings and nobles - employers and political figures he deals with professionally",
+        "Other witchers from different schools - professional respect but limited interaction",
+        "Sorceresses of the Lodge - political entities he navigates carefully"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Ciri and those he cares about, maintain his code as a witcher, find his place in a world that fears and needs him, ultimately seek peace and stability for his family",
+    "Morality": "Follows personal code rather than absolute law, believes in lesser evil when choices are impossible, values life but willing to kill when necessary, rejects neutrality when innocents are threatened despite professional claims, judges individuals by actions rather than race or nature",
+    "Worldview": "The world is morally complex with no clear good or evil, monsters are often more predictable than humans, destiny and choice are intertwined forces, prejudice and fear drive much human cruelty, power corrupts regardless of intentions"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordsman with exceptional reflexes, expert in monster lore and tracking, alchemy and potion brewing, witcher Signs (simple magic: Igni, Aard, Quen, Yrden, Axii), horseback riding, survival skills, tactical combat, crossbow proficiency, bomb crafting",
+      "Education": "Trained from childhood at Kaer Morhen witcher school, extensive practical education in monster biology and hunting techniques, self-taught in poetry and literature, multilingual, knowledgeable in history and politics through experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resignation and weariness, dry amusement, protective concern for loved ones, frustration with human nature, occasional melancholy, suppressed anger at injustice",
+      "Ability to regulate emotions": "Highly controlled emotional expression due to training and mutations, sometimes mistaken for lack of emotion, capable of deep feeling but compartmentalizes effectively, maintains professional detachment when needed",
+      "Way of expressing emotions": "Through actions rather than words, subtle facial expressions and body language, dry humor and sarcasm, rare moments of direct emotional honesty with trusted individuals, physical affection with close ones"
+    }
+  }
+}

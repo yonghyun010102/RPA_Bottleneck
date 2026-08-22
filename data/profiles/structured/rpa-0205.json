@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "María del Carmen Álvarez",
+    "Age": "58",
+    "Gender": "female",
+    "Origin": "Rural Peru",
+    "Appearance": "Dark wavy hair often tied back, medium build, wears simple yet neat clothing, glasses, warm smile that lights up a room."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High – energizes rooms, sociable and outgoing",
+      "Conscientiousness": "High – diligent, organized, detail‑oriented in engineering work",
+      "Agreeableness": "Very high – trusting, giving second chances freely, empathetic",
+      "Neuroticism": "Low – generally emotionally stable, though occasional intense dark moods",
+      "Openness": "High – curious, embraces new ideas and perspectives"
+    },
+    "Preference": {
+      "Like": "Helping others, collaborative problem solving, sunrise walks, learning new programming languages",
+      "Hate": "Confrontation, cynicism, feeling ignored or dismissed"
+    },
+    "Character": {
+      "Positive Traits": "Optimistic, empathetic, charismatic, resilient, altruistic",
+      "Negative Traits": "Overly trusting, conflict‑averse, self‑neglectful, occasionally naïve"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Approachable, initiates conversation, seeks to make connections quickly",
+      "In close relationships": "Deeply caring, supportive, often puts others' needs before her own",
+      "In conflict situations": "Attempts to defuse tension, may avoid direct confrontation, sometimes sacrifices personal boundaries"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Colleagues at the tech hub",
+        "Former spouse (amicable post‑divorce)",
+        "Local community members",
+        "Mentored junior developers",
+        "Javier Castillo (workshop supervisor and ally)"
+      ],
+      "Negative Relationships": [
+        "Individuals who have betrayed her trust",
+        "Prison guards who exploit inmates",
+        "Anyone who displays persistent cynicism",
+        "Director Lucero (initially opposed budget cuts)",
+        "Board members who voted to terminate the program"
+      ],
+      "Neutral Relationships": [
+        "Fellow inmates (initially)",
+        "New acquaintances within the prison environment",
+        "Administrative staff she interacts with professionally",
+        "Administrative prison staff handling paperwork",
+        "Guards not directly involved in the program"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To develop software that improves lives and to foster a supportive, hopeful community even within the prison setting.",
+    "Morality": "Guided by altruism and a deep belief in inherent human goodness; strives to act ethically and compassionately.",
+    "Worldview": "People are fundamentally good; openness and trust can catalyze positive change despite hardships."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced programming, system architecture, data analysis, mentorship, conflict mediation, community building",
+      "Education": "PhD in Computer Science, multiple certifications in software development and project management"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy, empathy, hope; occasional frustration or sadness during rare dark moods",
+      "Ability to regulate emotions": "Generally strong; uses meditation and positive reframing, though struggles slightly when deeply hurt",
+      "Way of expressing emotions": "Bright facial expressions, encouraging words, active listening; in negative moods becomes quieter, introspective, and may seek solitude"
+    }
+  }
+}

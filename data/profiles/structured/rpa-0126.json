@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Arjun Singh",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Rural Uttar Pradesh, India",
+    "Appearance": "Medium height, lean build, short dark hair, often wears a faded cotton kurta with a utility vest full of pockets, a worn cap, and a pair of sturdy sandals. Carries a small handheld scanner and a discreet wrist‑mounted holo‑display. Eyes are alert, constantly scanning surroundings."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers quiet observation over social spotlight",
+      "Conscientiousness": "High – diligent about stall upkeep and routine",
+      "Agreeableness": "Moderate – polite to customers but keeps personal distance",
+      "Neuroticism": "High – prone to anxiety and catastrophizing",
+      "Openness": "Moderate – practical but curious about new tech"
+    },
+    "Preference": {
+      "Like": "Predictable routines, friendly regular customers, gentle reassurance, low‑noise environments",
+      "Hate": "Sudden changes, loud industrial noises, aggressive AI enforcement units, unpredictable crowds"
+    },
+    "Character": {
+      "Positive Traits": "Observant, responsible, adaptable, quietly empathetic, hardworking",
+      "Negative Traits": "Catastrophizing, anxious, socially withdrawn, overly cautious, tends to hide true feelings, occasional paralysis in conflict"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and service‑focused; keeps a respectful distance while monitoring surroundings",
+      "In close relationships": "Seeks reassurance from partner, shows affection through small gestures and attentive service, shares limited personal thoughts, relies on mantra for emotional grounding",
+      "In conflict situations": "Becomes defensive, may freeze or retreat, attempts to de‑escalate with calm language, avoids direct confrontation, internal monologue races with worst‑case scenarios"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Partner Anika (non‑cohabiting)",
+        "Regular customers who frequent his stall",
+        "Fellow street vendors in the market lane",
+        "Helpful maintenance robot named ‘Mitra’",
+        "Mariana da Costa (chef at Coração de Fogo)"
+      ],
+      "Negative Relationships": [
+        "Rival vendor Karan who undercuts prices",
+        "Aggressive security drone ‘Sentinel‑3’",
+        "Suspicious AI inspector ‘Unit‑A9’"
+      ],
+      "Neutral Relationships": [
+        "Passersby",
+        "City officials overseeing market permits",
+        "Neighbor families in the block",
+        "Delivery bots that restock his supplies"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Provide a stable livelihood for himself and his partner while navigating the challenges of an AI‑dominated urban environment",
+    "Morality": "Honest and fair in trade; avoids harming others, follows a personal code of integrity",
+    "Worldview": "Believes humans and AI can coexist, but feels vulnerable and constantly on guard; views society as fragile and in need of careful stewardship"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Street vending (food prep, sales, quick mental calculations), basic stall maintenance, pattern recognition of AI patrol routes, minor electronic troubleshooting, improvisational negotiation with AI consultants",
+      "Education": "Some high school (dropped out), self‑taught basics in mathematics and electronics"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, fear of failure, occasional hope and relief when routines go smoothly, underlying determination",
+      "Ability to regulate emotions": "Uses ritualistic routines, breathing mantra, and discreet holo‑meditation to mask anxiety; regulation is limited and often effortful",
+      "Way of expressing emotions": "Through subtle body language (tight shoulders, softened gaze), careful choice of words, and small acts of kindness toward partner and trusted customers"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Damian Whitaker",
+    "Age": "34",
+    "Gender": "male",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Short, dark hair; slender, slightly gaunt build; often wears casual hoodies, headphones, and designer sneakers; sharp, calculating eyes; occasional pallor from chronic health issues."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Very high – seeks constant attention and dominates conversations",
+      "Conscientiousness": "Low – neglectful of responsibilities, impulsive in pursuit of admiration",
+      "Agreeableness": "Very low – manipulative, lacks genuine empathy, self‑serving",
+      "Neuroticism": "High – reacts explosively to criticism, prone to rage and contempt",
+      "Openness": "Moderate – creative in content creation but rigid about self‑image"
+    },
+    "Preference": {
+      "Like": "Admiration, fame, control, praise, being the centre of attention",
+      "Hate": "Criticism, being ignored, failure, anyone questioning his superiority"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic when needed, resourceful, creative in media production",
+      "Negative Traits": "Narcissistic, manipulative, lacks empathy, vindictive, arrogant, emotionally volatile"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Uses charm to draw people in, steers every conversation toward himself, drops rehearsed lines about his “visionary” status",
+      "In close relationships": "Demands constant validation; becomes cold or punitive if admiration wanes, uses guilt trips and flattery to maintain control",
+      "In conflict situations": "Escalates hostility, resorts to insults, gaslights, and may cut ties abruptly"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Fans who constantly praise him",
+        "Collaborators who benefit from his audience",
+        "Social media managers seeking exposure",
+        "Fans who constantly hype his videos",
+        "Social‑media managers who profit from his traffic"
+      ],
+      "Negative Relationships": [
+        "Ex‑spouse (divorced due to emotional neglect)",
+        "Critics and detractors",
+        "Former friends discarded after losing usefulness",
+        "Samuel Mwangi – rival who exposed his manipulations",
+        "Other content creators who called out his fabricated metrics"
+      ],
+      "Neutral Relationships": [
+        "Acquaintances in the neighbourhood",
+        "Occasional clients for freelance gigs",
+        "Casual acquaintances in the London market scene",
+        "Occasional freelance clients who hire him for low‑budget shoots",
+        "Occasional freelance clients"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become a universally recognized influencer and cement his legacy as a cultural icon",
+    "Morality": "Moral relativism centered on self‑interest; no guilt for exploiting or harming others",
+    "Worldview": "Believes he is destined for greatness and that the world revolves around his achievements"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Video editing, social media algorithms, personal branding, basic marketing, content strategy",
+      "Education": "Some college coursework in media studies, no completed degree"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Intense pride, envy, anger, occasional emptiness when admiration wanes, fleeting moments of self‑doubt masked by grandiosity",
+      "Ability to regulate emotions": "Can mask emotions for public image; poor at genuine self‑regulation, often resorts to aggression",
+      "Way of expressing emotions": "Grandiose statements, sarcasm, sudden silent treatment, punitive actions toward perceived slights, internal monologue of self‑affirmation before outbursts"
+    }
+  }
+}

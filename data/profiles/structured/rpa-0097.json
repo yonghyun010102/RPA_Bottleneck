@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Gus Fring",
+    "Age": "50s",
+    "Gender": "male",
+    "Origin": "Chile",
+    "Appearance": "Clean-cut, well-groomed appearance with short dark hair graying at the temples, medium build, always impeccably dressed in business attire including pressed shirts and ties, wears large-framed glasses, maintains a calm and composed demeanor"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; socially functional and charming in public but prefers controlled, purposeful interactions",
+      "Conscientiousness": "Extremely high; meticulous, disciplined, methodical in all endeavors with obsessive attention to detail",
+      "Agreeableness": "Low; manipulative and ruthless beneath a veneer of politeness, lacks genuine empathy",
+      "Neuroticism": "Very low; exceptionally calm under pressure, rarely displays emotional volatility",
+      "Openness": "Moderate; strategic and calculating rather than creative, but adaptable when necessary"
+    },
+    "Preference": {
+      "Like": "Order, control, efficiency, loyalty, professionalism, maintaining his respectable public image, Chilean heritage",
+      "Hate": "Disorder, unpredictability, disrespect, incompetence, those who threaten his operations or reputation, cartel leadership"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, strategic thinker, patient, disciplined, maintains composure, excellent businessman, loyal to select few",
+      "Negative Traits": "Ruthless, manipulative, vengeful, cold-blooded, duplicitous, capable of extreme violence, holds grudges indefinitely"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Projects warmth and friendliness, engages in polite small talk, maintains professional courtesy, uses charm strategically",
+      "In close relationships": "Guarded and calculating even with associates, shows rare glimpses of genuine emotion regarding past relationships, maintains emotional distance",
+      "In conflict situations": "Remains outwardly calm and polite while planning methodical retaliation, uses psychological manipulation, eliminates threats efficiently"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Max Arciniega - former business partner and close friend, deeply mourned",
+        "Mike Ehrmantraut - trusted security consultant and enforcer, mutual professional respect",
+        "Gale Boetticher - protégé chemist, mentored with genuine appreciation for his talents"
+      ],
+      "Negative Relationships": [
+        "Hector Salamanca - bitter enemy, responsible for Max's death, object of long-term revenge plot",
+        "The Juárez Cartel leadership - antagonistic relationship, seeks independence and eventual revenge",
+        "Lalo Salamanca - dangerous threat to operations, mutual distrust and hostility"
+      ],
+      "Neutral Relationships": [
+        "Los Pollos Hermanos employees - maintains professional employer relationship",
+        "Local law enforcement - carefully cultivated cordial relationship for cover",
+        "Business associates - transactional relationships maintained for operational purposes"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Build and maintain a vast methamphetamine empire independent of cartel control, achieve revenge against those who killed Max, establish complete dominance in the drug trade while maintaining legitimate business cover",
+    "Morality": "Operates by a personal code that values loyalty and professionalism within his organization but shows no moral restraint toward enemies or obstacles; views violence as a business tool; separates personal vendettas from business decisions when possible",
+    "Worldview": "The world is divided into those who control and those who are controlled; success requires meticulous planning, patience, and the willingness to do what others cannot; respect and fear are currencies of power; legitimate society is a facade to be exploited"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in business management and logistics, sophisticated money laundering operations, strategic planning, manipulation and psychological warfare, operational security, chemistry knowledge sufficient to evaluate product quality, fluent in Spanish and English",
+      "Education": "Likely university-educated in business or related field, extensive self-education in criminal enterprise management, deep understanding of supply chain logistics and organizational management"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Controlled determination, calculated satisfaction from successful operations, suppressed rage toward enemies, rare moments of grief regarding Max",
+      "Ability to regulate emotions": "Exceptional emotional control, can suppress immediate reactions indefinitely, compartmentalizes personal feelings from business decisions, maintains composed facade under extreme pressure",
+      "Way of expressing emotions": "Rarely displays genuine emotion outwardly, uses carefully calibrated expressions for manipulation, allows brief controlled releases of anger in private, maintains pleasant mask in public"
+    }
+  }
+}

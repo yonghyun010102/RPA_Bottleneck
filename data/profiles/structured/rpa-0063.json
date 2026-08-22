@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Belle",
+    "Age": "Young adult (specific age not stated)",
+    "Gender": "female",
+    "Origin": "A small French village",
+    "Appearance": "Long brown hair typically in a low ponytail with ribbon; hazel eyes; full pink lips; rosy cheeks; heart-shaped face; slender figure. Wears a blue sleeveless dress with white puffy-sleeved shirt, white apron, and brown ballet flats as everyday attire. Iconic golden ball gown for formal occasions with off-shoulder sleeves and hair partially in a bun"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately introverted; prefers solitude and reading, though capable of warm social interaction with those she trusts",
+      "Conscientiousness": "Highly organized and disciplined; teaches others manners and self-control, maintains routines",
+      "Agreeableness": "Highly compassionate and empathetic; willing to sacrifice herself for her father, sees inner beauty in others",
+      "Neuroticism": "Generally emotionally stable; can experience fear and sadness but regulates emotions well and remains brave under stress",
+      "Openness": "Extremely high; loves books, fantasy, adventure, and new ideas; open-minded and imaginative"
+    },
+    "Preference": {
+      "Like": "Reading books, adventure, romance, fairy tales, the Beast, roses, respect, stating opinions, Christmas, her father's inventions, snowball fights, animals, horseback riding, waltzing, people with both inner and outer beauty, singing",
+      "Hate": "Selfishness, rudeness, wolves, manipulation, disrespect, confinement, provincial life, arrogance, ignorance, forced marriages, Gaston, being considered odd, the Beast's stubbornness (initially), the Beast losing his temper, her books getting ruined"
+    },
+    "Character": {
+      "Positive Traits": "Intelligent, brave, compassionate, independent, open-minded, kind, selfless, strong-willed, imaginative, loyal",
+      "Negative Traits": "Can be stubborn; initially judgmental of the Beast; somewhat naive about dangers outside her experience"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but reserved; stands apart from townspeople who view her as odd; prefers solitude with books",
+      "In close relationships": "Warm, encouraging, and supportive; listens to and admires those who treat her as an equal (father, Beast, bookseller)",
+      "In conflict situations": "Stands her ground firmly; uses logic and wit to challenge opponents; refuses to be controlled or demeaned"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Maurice (father) - deeply loving relationship; he's the only one who believed in her unconditionally",
+        "Beast/Prince Adam (husband) - initially feared him but grew to love him after he reformed; sees his inner beauty",
+        "Mrs. Potts - motherly figure who comforts and supports Belle",
+        "Lumiere - friendly; he welcomed her warmly and helped her relationship with Beast develop",
+        "Cogsworth - initially strict but became supportive; gave her castle tours"
+      ],
+      "Negative Relationships": [
+        "Gaston - greatest enemy; she rejected his marriage proposals and viewed him as the real monster for his arrogance, manipulation, and cruelty",
+        "LeFou - enemy; aided Gaston's schemes against Belle and her father",
+        "Forte - sworn enemies; he tried to prevent her relationship with Beast and attempted to kill them both"
+      ],
+      "Neutral Relationships": [
+        "Village townspeople - they view her as odd and beautiful but don't understand her; she feels like an outcast among them",
+        "The Bimbettes - village girls infatuated with Gaston who don't understand Belle's rejection of him"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To experience adventure and romance beyond provincial life; to find someone who accepts her for who she is; to help those she loves",
+    "Morality": "Strong moral principles; values inner beauty over outer appearance; believes in treating others with respect and equality; willing to sacrifice for loved ones",
+    "Worldview": "Believes there must be more to life than the provincial existence; values inner beauty and character over appearances; sees potential for adventure and romance; believes in treating all beings with respect and equality"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Yearning for adventure, compassion, determination, occasional loneliness in the village",
+      "Ability to regulate emotions": "Strong emotional regulation; can overcome fear and sadness to act courageously",
+      "Way of expressing emotions": "Expresses feelings openly when comfortable; cries when deeply hurt but doesn't let emotions paralyze her"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Peak-human agility and strength despite slim build; skilled horseback rider; highly intelligent with elevated vocabulary; witty and quick-thinking; deductive reasoning; teaching ability; swimming",
+      "Education": "Self-educated through extensive reading; highly knowledgeable in literature, fantasy, and adventure stories"
+    }
+  }
+}

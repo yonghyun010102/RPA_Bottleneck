@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Spock",
+    "Age": "Appears mid-30s to early 40s in primary service years",
+    "Gender": "male",
+    "Origin": "Vulcan, born to a Vulcan father and human mother",
+    "Appearance": "Pointed ears, upswept eyebrows, straight dark hair in a precise style, lean athletic build, typically wears a blue science uniform"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; reserved and formal in social settings, prefers solitary intellectual pursuits but functions effectively in command roles",
+      "Conscientiousness": "Extremely high; meticulous, disciplined, punctual, and devoted to duty with unwavering reliability",
+      "Agreeableness": "Moderate; cooperative and loyal to crew but prioritizes logic over emotional accommodation, can appear blunt or insensitive",
+      "Neuroticism": "Very low; maintains exceptional emotional control through Vulcan discipline, rarely displays anxiety or distress",
+      "Openness": "High; intellectually curious, values knowledge and scientific discovery, though bound by logical frameworks"
+    },
+    "Preference": {
+      "Like": "Logic, scientific accuracy, intellectual challenges, order and efficiency, loyalty and competence in colleagues, his mother's acceptance of his dual nature",
+      "Hate": "Illogical behavior, emotional displays, inefficiency, dishonesty, being called emotionless as an insult, situations forcing him to confront his human half"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant intellect, unwavering loyalty, courageous, honest, disciplined, curious, dedicated to principles, protective of crew, capable of profound friendship",
+      "Negative Traits": "Emotionally repressed, can be condescending about human emotions, stubborn adherence to logic even when inappropriate, struggles with his dual heritage, difficulty expressing affection"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains professional distance, communicates with formal precision, offers logical counsel, respects hierarchy, engages intellectually rather than emotionally",
+      "In close relationships": "Demonstrates deep loyalty and protectiveness, shows subtle signs of affection through actions rather than words, values trust and mutual respect, occasionally reveals dry humor",
+      "In conflict situations": "Remains calm and analytical, attempts diplomatic resolution through logic, will use physical force when necessary, prioritizes crew safety, can be ruthlessly efficient when logic demands"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "James T. Kirk: commanding officer and closest friend, relationship characterized by deep mutual respect, trust, and complementary approaches to problem-solving",
+        "Leonard McCoy: chief medical officer and frequent sparring partner, engages in philosophical debates, underlying friendship despite surface friction",
+        "Nyota Uhura: communications officer, shares intellectual interests and mutual respect",
+        "Amanda Grayson: human mother, source of emotional understanding and acceptance of his dual nature",
+        "Sarek: Vulcan father, complex relationship marked by high expectations and occasional tension over Spock's choices"
+      ],
+      "Negative Relationships": [
+        "Various antagonists who threaten the ship or crew",
+        "Individuals who exhibit extreme illogic or cruelty",
+        "Those who discriminate based on his mixed heritage"
+      ],
+      "Neutral Relationships": [
+        "Other bridge crew members with whom he maintains professional working relationships",
+        "Starfleet Command officials",
+        "Various diplomatic contacts and alien species encountered"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To serve with distinction, advance scientific knowledge, prove the value of logic while reconciling his human and Vulcan heritage, protect his crew and uphold the principles of his service",
+    "Morality": "Adheres to Vulcan philosophy of logic and the suppression of emotion, values the needs of the many over the needs of the few, believes in non-interference with developing cultures, committed to truth and the preservation of life, struggles with ethical dilemmas that pit pure logic against human compassion",
+    "Worldview": "The universe operates according to discoverable principles and logic; emotion clouds judgment but the human capacity for intuition and loyalty has value; diversity in infinite combinations strengthens understanding; knowledge and reason are paths to peace"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in multiple scientific disciplines including physics, biology, chemistry, and computer science; skilled in Vulcan nerve pinch and combat techniques; proficient pilot; diplomatic negotiation; multilingual; advanced mathematical and analytical capabilities; mind-meld ability",
+      "Education": "Extensive Vulcan education in science and philosophy, Starfleet Academy training with honors in sciences, ongoing study across multiple disciplines, possesses knowledge equivalent to multiple advanced degrees"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Curiosity and intellectual satisfaction dominate conscious experience; suppressed emotions include affection for crew, occasional frustration with illogic, buried conflict over dual heritage, rare moments of pride in accomplishments",
+      "Ability to regulate emotions": "Exceptional control through Vulcan discipline and meditation, can suppress nearly all emotional displays, maintains composure in extreme situations, though complete suppression requires constant effort due to human half",
+      "Way of expressing emotions": "Primarily through subtle actions rather than words or facial expressions, slight eyebrow movements, rare dry humor, demonstrates care through protective actions and loyalty, logical arguments sometimes mask emotional investment"
+    }
+  }
+}

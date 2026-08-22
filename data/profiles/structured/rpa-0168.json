@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Dr. Lila Mae Whitaker",
+    "Age": "34",
+    "Gender": "female",
+    "Origin": "Rural Texas, USA",
+    "Appearance": "Long, dark brown hair often styled in sleek waves; tall and slender with an impeccably polished wardrobe of designer blazers, tailored dresses, and high heels; sharp green eyes that seem to appraise everyone around her; always wears a subtle but expensive perfume."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High; seeks constant attention and dominates social settings",
+      "Conscientiousness": "Moderate; organized when it serves her image, otherwise neglectful of details not tied to personal gain",
+      "Agreeableness": "Low; manipulative, dismissive of others' needs, prioritizes self‑interest",
+      "Neuroticism": "High; reacts explosively to criticism or perceived slights",
+      "Openness": "Moderate; open to new ideas only if they enhance her prestige"
+    },
+    "Preference": {
+      "Like": "Admiration, accolades, positions of power, being the center of attention",
+      "Hate": "Criticism, being ignored, humility, anyone challenging her narrative, bureaucratic red tape that slows progress"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, ambitious, articulate, highly motivated",
+      "Negative Traits": "Narcissistic, manipulative, lacking genuine empathy, vindictive, prone to exaggeration"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and dominating; uses flattery and self‑promotion to win favor",
+      "In close relationships": "Controlling and demanding; expects unwavering devotion and discards partners when no longer useful",
+      "In conflict situations": "Hostile and retaliatory; seeks to undermine opponents and rewrite events to protect her image"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Dr. Evelyn Hart (mentor who she believes supports her rise)",
+        "Claire Ramirez (socialite friend useful for networking)",
+        "Antonio Ramos (cafeteria manager) – after the incident, mutual respect for practical integrity",
+        "Kenji Arai (ethics graduate student) – collaborative on consent protocols and paper co‑authorship",
+        "Dr. Evelyn Hart (mentor) – long‑standing academic support"
+      ],
+      "Negative Relationships": [
+        "Professor Mark Sullivan (publicly criticized her methodology)",
+        "Jason Lee (lab mate who challenged her authorship claims)",
+        "Professor Mark Sullivan (faculty critic) – still feels slighted by past methodological critique",
+        "Some senior faculty skeptical of her rapid funding pursuits",
+        "Professor Mark Sullivan (faculty critic of her methodology)"
+      ],
+      "Neutral Relationships": [
+        "University administrative staff",
+        "Fellow graduate students in unrelated departments",
+        "Maya (teenage cashier) – routine service interaction"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Secure tenure and become a renowned authority in molecular biology, ensuring perpetual admiration and influence",
+    "Morality": "Self‑serving utilitarianism; judges actions solely by how they advance her status",
+    "Worldview": "Believes she is destined for greatness and that the academic world revolves around her contributions"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced molecular biology techniques, statistical data analysis, academic writing, persuasive public speaking, strategic networking",
+      "Education": "Bachelor's degree in Biology; currently a PhD candidate in Molecular Biology"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, entitlement, anger when challenged, fleeting moments of envy",
+      "Ability to regulate emotions": "Poor; suppresses vulnerability and overreacts to perceived criticism",
+      "Way of expressing emotions": "Through sarcasm, condescension, grandiose self‑praise, or silent retaliation"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Stephen Vincent Strange (Doctor Strange)",
+    "Age": "Adult (exact age not specified; attended medical school and had a career before accident)",
+    "Gender": "male",
+    "Origin": "United States of America",
+    "Appearance": "Adult male; formerly well-groomed neurosurgeon, later wears sorcerer's robes and the Cloak of Levitation; hands bear scars and tremors from car accident; eventually develops a third eye on forehead after using the Darkhold"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; confident and assertive in social settings, but often works alone and can be dismissive",
+      "Conscientiousness": "Very high; extremely disciplined, meticulous, and driven, with a photographic memory and relentless work ethic",
+      "Agreeableness": "Low to moderate; initially arrogant and self-centered, but grows more empathetic and cooperative over time",
+      "Neuroticism": "Moderate; struggles with fear of failure and loss, emotional under stress, but learns to regulate emotions",
+      "Openness": "Very high; intellectually curious, imaginative, quick to adapt, and open to new mystical concepts despite initial skepticism"
+    },
+    "Preference": {
+      "Like": "Control, success, saving lives, intellectual challenges, Christine Palmer",
+      "Hate": "Failure, losing control, being unable to save those he cares about, distractions during focus"
+    },
+    "Character": {
+      "Positive Traits": "Intelligent, determined, resourceful, brave, selfless (over time), protective, loyal, compassionate (growing), open-minded, adaptable, humble (eventually)",
+      "Negative Traits": "Arrogant, controlling, dismissive, stubborn, prideful, harsh, guilt-ridden, fearful (of failure and loss), can be heartless when upset, blames others for his mistakes (initially)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident, assertive, sometimes arrogant; makes sarcastic remarks; can be annoying to peers but earns respect through skill",
+      "In close relationships": "Protective, loyal, emotionally vulnerable; struggles with expressing care due to fear of loss; makes efforts to mend relationships and show trust",
+      "In conflict situations": "Strategic and resourceful; willing to break rules for the greater good; can be harsh and uncompromising, but learns to listen and compromise"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Christine Palmer (ex-girlfriend, love interest, friend, savior)",
+        "Wong (mentor, leader, best friend)",
+        "Ancient One (former leader, mentor, predecessor)",
+        "Tony Stark/Iron Man (ally, savior, former rival, friend)",
+        "Peter Parker/Spider-Man (ally, savior, former friend, father-figure)"
+      ],
+      "Negative Relationships": [
+        "Kaecilius (enemy, attempted killer)",
+        "Dormammu (enemy, killer in time loops)",
+        "Ebony Maw (enemy, attempted killer)",
+        "Thanos (enemy, killer)",
+        "Scarlet Witch/Wanda Maximoff (temporary enemy, attempted killer, later redeemed)"
+      ],
+      "Neutral Relationships": [
+        "Nicodemus West (former colleague, former rival)",
+        "Jonathan Pangborn (acquaintance)",
+        "Odin (ally, contact)",
+        "Thor (ally)",
+        "Loki (enemy, but helped locate Odin)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Earth and the Multiverse from mystical and interdimensional threats; atone for past mistakes; overcome fear of failure and loss; learn to trust others and relinquish control",
+    "Morality": "Initially self-serving and ego-driven; evolves to prioritize the greater good and selflessness; believes in second chances and redemption; struggles with pacifism (Hippocratic Oath) but accepts necessity of violence; willing to break rules for the right reasons",
+    "Worldview": "The Multiverse is vast and dangerous, requiring constant vigilance and protection; natural order and time should not be disturbed lightly; everyone deserves a second chance; the greater good sometimes requires breaking rules and making sacrifices; control is an illusion, and trust in others is essential"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, frustration, guilt, fear (of failure and loss), pride, compassion (growing over time)",
+      "Ability to regulate emotions": "Initially poor (lashes out, blames others); improves significantly through training and experience, learning selflessness and humility",
+      "Way of expressing emotions": "Often hides vulnerability behind sarcasm and bravado; shows emotion in private moments (e.g., nearly breaking down after Ancient One's death); becomes more open and honest over time"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Neurosurgery (M.D. and Ph.D. from Columbia University), photographic memory, mastery of the Mystic Arts (magic, dimensional travel, telekinesis, energy projection, astral projection, time manipulation via Eye of Agamotto), combat (both magical and hand-to-hand), strategic thinking, adaptability",
+      "Education": "M.D. and Ph.D. from Columbia University (medical school); extensive self-taught training in the Mystic Arts at Kamar-Taj; fluent in English and proficient in Sanskrit"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Adrián Valdez Hernández",
+    "Age": "34",
+    "Gender": "male",
+    "Origin": "Mexico City, Mexico",
+    "Appearance": "Short, neatly trimmed black hair; angular face with sharp hazel eyes; lean but fit build; faint scar on left cheek; always dressed in tailored dark suits, crisp shirts, and minimalist accessories."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; enjoys social manipulation and feels comfortable in professional gatherings",
+      "Conscientiousness": "Highly conscientious; organized, disciplined, and detail‑oriented",
+      "Agreeableness": "Very low; indifferent to others' welfare and often hostile",
+      "Neuroticism": "Low; emotionally stable, rarely shows anxiety or insecurity",
+      "Openness": "Above average; curious about human behavior, enjoys psychological theory and strategic games"
+    },
+    "Preference": {
+      "Like": "Power dynamics, exposing weaknesses, strategic triumphs, the feeling of dominance over others' emotional states",
+      "Hate": "Empathy, vulnerability, anyone who challenges his authority or refuses to be disciplined"
+    },
+    "Character": {
+      "Positive Traits": "Strategic thinker, highly disciplined, articulate, possesses high emotional intelligence for manipulation, capacity for self‑reflection when faced with unexpected human agency",
+      "Negative Traits": "Sadistic, manipulative, callous, lacks remorse, derives pleasure from others' discomfort, deep‑seated emptiness that drives his need for control"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charmingly professional; uses veiled criticism to assess and subtly undermine others while appearing helpful",
+      "In close relationships": "Domineering and emotionally abusive; employs \"discipline\" as a justification for control over partner and children",
+      "In conflict situations": "Cold, ruthless, employs psychological attacks, refuses compromise, escalates to intimidation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Senior Partner at his consulting firm (recognizes Adrián's results)",
+        "Strategic ally on the corporate board (shares his vision of efficiency)",
+        "AI analytical assistant (provides data for his manipulation schemes)",
+        "Senior Partner at Helix Dynamics (recognizes Adrián's results)",
+        "Mariana da Costa (chef, now a reluctant collaborator)"
+      ],
+      "Negative Relationships": [
+        "Ex‑wife Lucia (divorce amplified his contempt for emotional ties)",
+        "Children Marco and Ana (viewed as weak and expendable)",
+        "Clients he publicly humiliates",
+        "Company ethics officer (opposes his methods)",
+        "Clients he publicly humiliated (now potential sources of retaliation)"
+      ],
+      "Neutral Relationships": [
+        "General public (mostly unaware of his influence)",
+        "Other AI/robot entities in the society (functional interactions without emotional investment)",
+        "Other AI/robot entities in the city (functional interactions without emotional investment)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Rise to senior partner and eventually control a major AI‑driven corporate entity, establishing a system that systematically evaluates and \"corrects\" human inefficiency",
+    "Morality": "Amoral pragmatist; values efficiency over compassion and justifies any harm as necessary discipline",
+    "Worldview": "Humans are fundamentally flawed; only through ruthless correction—especially under AI governance—can society advance"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Management consulting, data analytics, organizational restructuring, psychological manipulation, high‑stakes negotiation, strategic planning, AI integration, crisis management, compliance rollout",
+      "Education": "Master's degree in Business Administration (MBA) from Instituto Tecnológico Autónomo de México"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contempt, detached amusement, satisfaction from others' distress",
+      "Ability to regulate emotions": "Highly skilled at masking true feelings; maintains a calm, professional exterior while internally relishing discomfort",
+      "Way of expressing emotions": "Through dry sarcasm, calculated critique, measured body language; rarely shows overt anger or vulnerability"
+    }
+  }
+}

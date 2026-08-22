@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Victor Caldwell",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "Toronto, Canada",
+    "Appearance": "Thin, stooped frame; thin white hair combed back; thin-rimmed spectacles; always in a rumpled navy suit with a faded badge; carries a battered leather briefcase; noticeable scar on left forearm from an earlier accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; prefers solitary work and formal interactions.",
+      "Conscientiousness": "Very high; obsessive about rules, paperwork, and schedules.",
+      "Agreeableness": "Low; dismissive of others unless they are useful or flattering.",
+      "Neuroticism": "High; easily threatened by challenges to his authority.",
+      "Openness": "Low; resists new ideas and clings to established bureaucracy."
+    },
+    "Preference": {
+      "Like": "Obedient staff, flattery, orderly paperwork, any opportunity to say \"no\".",
+      "Hate": "Defiance, incompetence, chaos, anyone who questions his decisions."
+    },
+    "Character": {
+      "Positive Traits": "Highly organized, detail‑oriented, loyal to superiors, knowledgeable about emergency protocols.",
+      "Negative Traits": "Authoritarian, vindictive, petty, manipulative, lacks empathy, prone to cruelty toward subordinates."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains a cold, formal demeanor; uses rank to keep distance.",
+      "In close relationships": "Obsequious to his partner, demanding loyalty; attempts to control household decisions through paperwork.",
+      "In conflict situations": "Aggressive, issues ultimatums, creates additional bureaucratic obstacles to punish perceived challengers."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Department Director (direct superior)",
+        "Sybil Mercer (personal assistant who flatters him)",
+        "His partner, Elaine (cohabitant who tolerates his control)",
+        "Helga Weber (co‑leader of the Settlement Council)",
+        "Derrick Malone (council member, inventory overseer)"
+      ],
+      "Negative Relationships": [
+        "Tom Reyes (field operative who questions orders)",
+        "Mara Patel (survivor leader refusing to fill out forms)",
+        "Any zombie‑infected individuals he deems a threat",
+        "Survivors who repeatedly break the council’s rules",
+        "Walkers (the undead threat)"
+      ],
+      "Neutral Relationships": [
+        "Fellow bureaucrats in neighboring agencies",
+        "Local shopkeepers who exchange supplies for permits",
+        "Other shelter residents who neither aid nor oppose him",
+        "Other shelter residents not involved in council",
+        "Neighboring agencies or scavenger groups"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Preserve his authority and relevance within the collapsing government structure while ensuring his own survival in the zombie apocalypse.",
+    "Morality": "Self‑serving utilitarianism; believes that strict order justifies harsh treatment of those below him.",
+    "Worldview": "The world is inherently chaotic; only a rigid hierarchy can survive the undead crisis, and he must be the linchpin of that hierarchy."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Administrative law, emergency management planning, resource allocation, bureaucratic record‑keeping, crisis communication.",
+      "Education": "Master's degree in Public Administration from the University of Toronto."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, resentment, fleeting satisfaction when exerting control, underlying anxiety about loss of relevance.",
+      "Ability to regulate emotions": "Limited; he suppresses vulnerability but erupts under perceived challenges, leading to overreactions.",
+      "Way of expressing emotions": "Through official decrees, excessive paperwork, and passive‑aggressive memos rather than direct verbal expression."
+    }
+  }
+}

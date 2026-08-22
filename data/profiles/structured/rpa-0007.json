@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "James Bond",
+    "Age": "52 (at death)",
+    "Gender": "male",
+    "Origin": "West Berlin",
+    "Appearance": "Sandy brown short hair, light blue eyes, 1.78 m (5'10\"), 81.6 kg (180 lbs)"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; capable of charm and seduction but often solitary and emotionally guarded",
+      "Conscientiousness": "High; excels in training, strategic operations, and mission execution despite unconventional methods",
+      "Agreeableness": "Low to moderate; cold, sardonic, and willing to kill, but capable of loyalty and protection toward loved ones",
+      "Neuroticism": "Moderate; emotionally scarred by trauma (parents' death, Vesper's betrayal, Skyfall) but maintains composure under extreme stress",
+      "Openness": "High; creative problem-solver, multilingual, excels in diverse skills from espionage to piloting"
+    },
+    "Preference": {
+      "Like": "Country, loyalty, competence, adrenaline",
+      "Hate": "Betrayal, being manipulated, terrorism, sex trafficking"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, resourceful, intelligent, determined, protective, patriotic",
+      "Negative Traits": "Cold, ruthless, emotionally detached, reckless, distrustful, sardonic, struggles with authority"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charming and seductive when needed; otherwise cold, detached, and professional",
+      "In close relationships": "Loyal and protective but struggles with vulnerability; forms deep bonds (Vesper, M, Madeleine, Felix) but often pushes people away",
+      "In conflict situations": "Ruthless, calculating, and willing to kill without hesitation; uses intimidation and physical dominance"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "M (Judi Dench) - maternal figure and superior; deeply loyal despite conflicts",
+        "Vesper Lynd - lover; her betrayal and death haunt him",
+        "Madeleine Swann - lover and mother of his daughter Mathilde; complex relationship marked by love and mistrust",
+        "Felix Leiter - close friend and CIA ally; dies in Bond's arms",
+        "René Mathis - MI6 ally; dies after being framed"
+      ],
+      "Negative Relationships": [
+        "Ernst Stavro Blofeld - foster brother turned arch-nemesis; leader of SPECTRE; killed by Heracles",
+        "Le Chiffre - terrorist banker; tortured Bond; killed by Mr. White",
+        "Mr. White - Quantum operative; later ally; committed suicide",
+        "Raoul Silva - rogue MI6 agent; killed M; killed by Bond",
+        "Dominic Greene - Quantum operative; killed by Bond"
+      ],
+      "Neutral Relationships": [
+        "M (Ralph Fiennes/Gareth Mallory) - new superior after Judi Dench's M dies",
+        "Nomi - MI6 00 Agent who took Bond's 007 codename",
+        "Camille Montes - ally in Bolivia mission",
+        "Paloma - CIA agent in Cuba",
+        "Sévérine - SPECTRE operative; helped Bond; killed by Silva"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect his country and loved ones; avenge betrayals and losses; dismantle terrorist organizations (SPECTRE, Quantum); ultimately, find peace and escape the life of violence",
+    "Morality": "Utilitarian; willing to kill and break rules for the greater good; values loyalty and duty to country above personal ethics; opposes sex trafficking and exploitation",
+    "Worldview": "The world is dangerous and filled with betrayal; duty to country and loved ones justifies extreme measures; trust is rare and often misplaced; violence is a necessary tool for peace"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, grief, anger, loneliness, determination",
+      "Ability to regulate emotions": "Poor; suppresses trauma and grief, leading to emotional outbursts and reckless behavior when triggered",
+      "Way of expressing emotions": "Through action and violence rather than words; rare moments of vulnerability with trusted individuals (Vesper, M, Madeleine)"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert marksman, hand-to-hand combat, espionage, assassination, multilingual (Oriental languages, French, German), piloting (helicopters, jets, boats), underwater warfare, strategic operations, counter-intelligence",
+      "Education": "Educated in Switzerland and Germany until age 11; Fettes College (Scotland); Britannia Royal Naval College; University of Geneva (exchange program); Cambridge (first in Oriental Languages); Oxford; specialized MI6 training"
+    }
+  }
+}

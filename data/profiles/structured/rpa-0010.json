@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Bruce Wayne / Batman",
+    "Age": "Born February 19, 1974; approximately 49 years old as of 2023",
+    "Gender": "male",
+    "Origin": "Gotham City, New Jersey, United States",
+    "Appearance": "Peak physical condition with a muscular, athletic build; wears a highly durable Kevlar-titanium tri-weave Batsuit with cowl, cape, and utility belt; as Bruce Wayne, presents as a well-groomed, wealthy businessman."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; maintains a public playboy façade but is naturally serious and solitary, preferring to work alone or with a small trusted circle.",
+      "Conscientiousness": "Extremely high; disciplined, methodical, and strategic in both business and vigilantism, with rigorous training and planning.",
+      "Agreeableness": "Moderate to low; caring and selfless toward innocents, but ruthless and unforgiving toward criminals, especially after Robin's death.",
+      "Neuroticism": "Moderate to high; suffers from PTSD, nightmares, and deep-seated trauma from his parents' murder and Robin's death, leading to anger, fear, and cynicism.",
+      "Openness": "High; polymath genius with expertise in science, engineering, criminology, tactics, and multiple languages; constantly innovating and adapting."
+    },
+    "Preference": {
+      "Like": "Justice, protecting innocents, honoring his parents' memory, loyalty (Alfred, the Justice League), strategic challenges.",
+      "Hate": "Criminals (especially Joker and Harley Quinn), corruption, powerlessness, being manipulated, the loss of loved ones, Superman's potential threat (initially)."
+    },
+    "Character": {
+      "Positive Traits": "Brave, selfless, determined, intelligent, loyal, protective, strategic, disciplined, generous, charismatic (when needed), indomitable will.",
+      "Negative Traits": "Cynical, paranoid, ruthless, vengeful, prone to moral compromise under stress, emotionally isolated, vain, distrusting, prone to PTSD episodes."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "As Bruce Wayne, projects a playboy persona to deflect suspicion; as Batman, commands fear and respect, often working alone or with minimal interaction.",
+      "In close relationships": "Deeply loyal and protective (Alfred, Justice League); struggles with vulnerability but shows genuine care and mentorship (Barry Allen, Robin).",
+      "In conflict situations": "Intimidating, relentless, and strategic; uses fear as a weapon; willing to torture or brand enemies for information or punishment; shows defiance even against superior foes."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Alfred Pennyworth (former legal guardian, mentor, and closest confidant)",
+        "Superman / Clark Kent (friend, former rival, second-in-command of Justice League)",
+        "Wonder Woman / Diana Prince (friend, savior, third-in-command of Justice League)",
+        "Flash / Barry Allen (recruited mentee and close friend)",
+        "Aquaman / Arthur Curry (recruited friend)"
+      ],
+      "Negative Relationships": [
+        "Joker (archenemy, murdered Robin)",
+        "Harley Quinn (enemy, involved in Robin's murder)",
+        "Lex Luthor (business rival, manipulator, enemy)",
+        "Joe Chill (murdered his parents)",
+        "Dru-Zod (deceased Kryptonian enemy)"
+      ],
+      "Neutral Relationships": [
+        "Amanda Waller (situational ally, A.R.G.U.S.)",
+        "Oliver Queen / Green Arrow (business rival)",
+        "Ted Kord (former business rival)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To protect Gotham City and the world from crime and existential threats; to honor his parents' memory and Superman's legacy; to lead the Justice League in defending Earth; to prevent future tragedies and atone for past failures.",
+    "Morality": "Originally adhered to a strict no-kill rule; became more ruthless and willing to use lethal force indirectly after Robin's death and the Black Zero Event; ultimately returns to his moral code after realizing his hypocrisy in his conflict with Superman; values justice, protection of innocents, and accountability.",
+    "Worldview": "The world is dangerous and filled with corruption; good men can become cruel under pressure; promises are often broken; vigilance and strength are necessary to protect the innocent; despite humanity's flaws, people are capable of good and redemption; metahumans and aliens pose both potential threats and hope."
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, guilt, fear, determination, cynicism, grief, and a deep sense of responsibility.",
+      "Ability to regulate emotions": "Generally high self-control, but trauma and stress can override his judgment, leading to darker actions; regains composure through reflection and the influence of allies.",
+      "Way of expressing emotions": "Stoic and reserved; expresses emotion through action (protecting others, avenging wrongs) rather than words; rare moments of vulnerability with Alfred or close allies."
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Genius-level intellect; master tactician, detective, and criminologist; expert in martial arts, stealth, espionage, and intimidation; skilled marksman, pilot, and driver; proficient hacker and engineer; multilingual (English, Russian, Icelandic); master of deception and social intuition.",
+      "Education": "Self-taught polymath genius; extensive training in martial arts, criminology, science, engineering, tactics, and espionage; likely formal business education to run Wayne Enterprises."
+    }
+  }
+}

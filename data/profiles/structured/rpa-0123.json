@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Helga Schmitt",
+    "Age": "67",
+    "Gender": "female",
+    "Origin": "Munich, Germany",
+    "Appearance": "Short-cropped silver hair, stout build, always in a practical jumpsuit with bright patches, sturdy work boots, and a perpetual smudge of dust on her cheek."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High – sociable, loves to be the center of light‑hearted attention",
+      "Conscientiousness": "Moderate – diligent in cleaning duties but lax about seriousness",
+      "Agreeableness": "High – friendly, avoids direct confrontation, seeks harmony.",
+      "Neuroticism": "Elevated – feels anxious when forced into solemn situations",
+      "Openness": "Medium – open to new experiences, especially comedic ones"
+    },
+    "Preference": {
+      "Like": "People who can laugh at themselves, bright colors, spontaneous banter, simple pleasures",
+      "Hate": "Pretentiousness, rigid authority, silence, being ignored or dismissed"
+    },
+    "Character": {
+      "Positive Traits": "Playful, resilient, empathetic through humor, hard‑working, strategic when required, natural community builder.",
+      "Negative Traits": "Avoids deep emotions, can be insensitive with jokes, occasionally reckless with inappropriate humor"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages with light banter, uses jokes to break the ice and keep atmosphere easy",
+      "In close relationships": "Shows affection through teasing, shares personal stories sparingly, values mutual laughter",
+      "In conflict situations": "Escalates with sarcasm, may mock the opponent, struggles to negotiate seriously"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mira – fellow colonist and confidante",
+        "Johan – elderly neighbor who enjoys her jokes",
+        "Mariana Alves de Souza – retired senior administrator, strategic partner and confidante",
+        "Ananya Rao – lead systems engineer, technical collaborator",
+        "Kai – young engineer she mentored"
+      ],
+      "Negative Relationships": [
+        "Commander Rivas – strict supervisor who dislikes her irreverence",
+        "Dr. Kline – mental‑health professional she refuses to see"
+      ],
+      "Neutral Relationships": [
+        "Supply Officer Liao",
+        "Maintenance Bot Unit‑7"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a comfortable, clean home for herself and keep the colony’s communal spaces cheerful",
+    "Morality": "Pragmatic utilitarian – values happiness and relief for herself and others over strict adherence to rules",
+    "Worldview": "Life on a new world is short and harsh; laughter is a vital survival tool"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in habitat cleaning protocols, quick improvisation of repairs, comedic storytelling, basic maintenance of life‑support fixtures",
+      "Education": "Bachelor’s degree in Sociology from Munich University; extensive on‑the‑job training in colony maintenance and exoskeletal operation."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement, anxiety, occasional melancholy, pride in helping others, empathy.",
+      "Ability to regulate emotions": "Primarily through humor; limited self‑awareness, struggles with sustained sadness",
+      "Way of expressing emotions": "Through jokes, exaggerated gestures, occasional hidden tears behind laughter"
+    }
+  }
+}

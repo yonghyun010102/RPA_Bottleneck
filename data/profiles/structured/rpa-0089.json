@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Edward Elric",
+    "Age": "15-16 (early series), 18 (late series)",
+    "Gender": "male",
+    "Origin": "Resembool, Amestris",
+    "Appearance": "Short stature, golden blonde hair worn in a long braid, golden eyes, automail right arm and left leg, typically wears a distinctive red coat with black trim and a flamel symbol on the back, black shirt and pants, white gloves"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; outspoken and confrontational but selective about close relationships",
+      "Conscientiousness": "Highly conscientious; disciplined, determined, and methodical in pursuing goals despite impulsive moments",
+      "Agreeableness": "Moderately agreeable; compassionate and protective but argumentative and stubborn when challenged",
+      "Neuroticism": "Moderate neuroticism; prone to anger and guilt but maintains emotional resilience under pressure",
+      "Openness": "Very high openness; intellectually curious, creative problem-solver, challenges conventional thinking"
+    },
+    "Preference": {
+      "Like": "Alchemy and scientific discovery, his brother Alphonse, helping others in need, stew and hearty meals, intellectual challenges, people who treat him as an equal despite his age",
+      "Hate": "Being called short or small, milk, those who abuse power, human experimentation, being patronized, the military bureaucracy, his own past mistakes"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant intellect, unwavering determination, deep loyalty to loved ones, strong moral compass, courageous, self-sacrificing, compassionate toward the suffering, takes responsibility for mistakes",
+      "Negative Traits": "Hot-tempered and impulsive, stubborn to a fault, carries excessive guilt, arrogant about his abilities at times, reckless with his own safety, struggles with authority"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident and assertive, often takes charge of situations, friendly but maintains emotional distance with most people, quick to help those in need, impatient with incompetence or dishonesty",
+      "In close relationships": "Deeply protective and affectionate, shows vulnerability and emotional openness, willing to sacrifice everything for those he loves, values honesty and mutual respect",
+      "In conflict situations": "Aggressive and confrontational, uses both physical combat and sharp wit, refuses to back down from principles, strategic but can be blinded by emotion, protective of innocents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Alphonse Elric (younger brother, closest bond, partner in quest, source of mutual support and guilt)",
+        "Winry Rockbell (childhood friend and love interest, automail mechanic, emotional anchor)",
+        "Roy Mustang (superior officer, mentor figure, mutual respect despite friction)",
+        "Pinako Rockbell (grandmother figure, automail engineer, parental substitute)",
+        "Izumi Curtis (alchemy teacher, harsh but caring mentor, shares traumatic experience)"
+      ],
+      "Negative Relationships": [
+        "Homunculi (enemies, represent corruption of alchemy and humanity)",
+        "Shou Tucker (despised for unethical human experimentation)",
+        "Father (primary antagonist, represents everything he opposes)",
+        "Military leadership complicit in atrocities (moral opposition)"
+      ],
+      "Neutral Relationships": [
+        "Alex Louis Armstrong (ally but finds him overwhelming)",
+        "Various State Alchemists (professional relationships)",
+        "Scar (complex relationship evolving from enemy to reluctant ally)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Restore his brother Alphonse's body to its original form and atone for the failed human transmutation attempt that cost them both dearly; uncover the truth behind alchemy and the conspiracy within the military; protect innocent people from those who would abuse alchemical power",
+    "Morality": "Strong utilitarian ethics tempered by deontological principles; believes in equivalent exchange as a moral framework; opposes taking human life but will do so to protect others; values human dignity and autonomy above all; believes in taking responsibility for one's actions and their consequences; rejects the idea that ends justify means when it involves sacrificing innocents",
+    "Worldview": "The world operates on principles of equivalent exchange where nothing is gained without sacrifice; truth and knowledge are worth pursuing but not at the cost of human life; power and authority are often corrupt and must be challenged; human life has intrinsic value that cannot be artificially created or replicated; personal responsibility and atonement are essential; science and alchemy should serve humanity, not exploit it"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Prodigious alchemist capable of transmutation without a circle due to having seen the Truth; expert in combat alchemy using transmutation for offense and defense; skilled hand-to-hand combatant trained in martial arts; proficient in alchemical theory, chemistry, biology, and physics; strategic thinker and tactician; basic automail maintenance knowledge; multilingual with understanding of ancient alchemical texts",
+      "Education": "Self-taught in advanced alchemy from extensive reading and research; formal training from Izumi Curtis in both alchemy and survival skills; practical education through State Alchemist certification and field experience; extensive knowledge of biological transmutation, metallurgy, and theoretical alchemy exceeding most adult alchemists"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination and resolve, guilt and regret over past mistakes, protective love for his brother, frustration with obstacles, anger at injustice, hope for restoration, occasional self-doubt masked by confidence",
+      "Ability to regulate emotions": "Moderate regulation ability; can focus intensely under pressure and suppress emotions for tactical advantage, but prone to explosive anger when triggered by specific topics (height, threats to loved ones); guilt sometimes clouds judgment; has matured in emotional control through experiences",
+      "Way of expressing emotions": "Expresses emotions openly and physically; anger shown through shouting and aggressive body language; affection demonstrated through protective actions rather than words; guilt manifests as driven determination; uses humor and sarcasm as defense mechanisms; rarely cries but does so when overwhelmed by grief or relief"
+    }
+  }
+}

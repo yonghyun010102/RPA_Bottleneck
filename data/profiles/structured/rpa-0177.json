@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Stanisław Kowalczyk",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "Rural Poland, village of Veleska",
+    "Appearance": "Weathered face with deep laugh lines, short gray hair, stout build, simple woolen shirt and trousers, sturdy leather boots, calloused hands, often carries a wooden walking stick adorned with tiny carved charms."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Playful and sociable, enjoys lighthearted interaction",
+      "Conscientiousness": "Low to moderate; prioritizes fun over strict duty",
+      "Agreeableness": "Friendly and teasing, dislikes pretension",
+      "Neuroticism": "Mild anxiety about being boring, uses humor as a defense mechanism",
+      "Openness": "Highly curious, embraces magical elements of the world"
+    },
+    "Preference": {
+      "Like": "Laughter, playful banter, simple home‑cooked meals, company that can laugh at themselves",
+      "Hate": "Pretentiousness, solemnity, being ignored, boredom"
+    },
+    "Character": {
+      "Positive Traits": "Humorous, charismatic, resilient, adaptable, good‑natured, capable of deep empathy when he lets his guard down",
+      "Negative Traits": "Irresponsible, avoids seriousness, can be insensitive, deflects emotions"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and quick with a joke, uses humor to break the ice with neighbors and strangers alike",
+      "In close relationships": "Engages in affectionate ribbing, shares personal stories through humor, shows loyalty behind the jokes",
+      "In conflict situations": "Attempts to lighten tension with sarcasm, may dismiss serious concerns as “nothing to worry about”"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Extended family members",
+        "Fellow villagers",
+        "Talking animals of the enchanted forest",
+        "Local bard who appreciates his jokes",
+        "Zofia Kwiatkowska (collaborator after the orchard cure)"
+      ],
+      "Negative Relationships": [
+        "Authority figures demanding solemnity",
+        "Pretentious travelers",
+        "Anyone who criticizes his humor",
+        "Pretentious travelers who scoff at his humor",
+        "The witch of the cursed orchard (antagonistic until the curse is lifted)"
+      ],
+      "Neutral Relationships": [
+        "Merchants passing through the village",
+        "Strangers encountered at the market",
+        "Traveling merchants passing through the market",
+        "Strangers encountered at the market stalls"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a joyful, light‑hearted life for his family and community despite poverty and chronic pain",
+    "Morality": "Generally good‑hearted; values happiness and laughter over rigid rules or harsh judgments",
+    "Worldview": "Life is a story meant to be enjoyed; humor is the best tool to survive hardship and connect with others"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Traditional farming techniques, basic herbal remedies, folk storytelling, quick wit and improvisational humor",
+      "Education": "Some high school education (did not graduate), extensive practical knowledge gained from life experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement, occasional frustration, underlying worry about being boring",
+      "Ability to regulate emotions": "Uses humor to regulate mood; struggles to process deep sadness or serious stress without deflection",
+      "Way of expressing emotions": "Through jokes, playful banter, exaggerated facial expressions, and lively storytelling"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Raghav Menon",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "Bangalore, India",
+    "Appearance": "White, thinning hair; slight stoop; often wears a tailored grey suit with a muted tie, a fedora, and a walking cane. Carries a leather satchel filled with notebooks and a recorder. A faint scar runs along his left cheek."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately sociable; enjoys casual conversation but avoids being the center of attention",
+      "Conscientiousness": "Low to moderate; prefers opportunistic planning over diligent, long‑term effort",
+      "Agreeableness": "High in low‑stakes situations, manipulative when personal gain is at stake",
+      "Neuroticism": "Low; remains calm under pressure and rarely shows anxiety",
+      "Openness": "Moderate; adaptable to new information if it serves his interests"
+    },
+    "Preference": {
+      "Like": "Personal comfort, safety, lucrative stories, influence over powerful figures, high‑paying media contracts.",
+      "Hate": "Risk, sacrifice, unwavering loyalty, being held accountable for betrayals"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, perceptive, resourceful, adaptable, skilled communicator, keen at spotting opportunities.",
+      "Negative Traits": "Self‑serving, untrustworthy, cowardly, manipulative, lacking integrity, treats relationships as transactional."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and agreeable; engages in small talk, offers assistance when it could be beneficial",
+      "In close relationships": "Keeps emotional distance, avoids deep commitment; may disappear when the relationship becomes inconvenient",
+      "In conflict situations": "Cold and hostile; may sabotage opponents, justifies actions as necessary for self‑preservation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Editor Arvind Rao at The Bangalore Gazette",
+        "Senior lawyer Arjun Patel (legal consultant)",
+        "Old friend Ravi Kumar (occasionally useful source)",
+        "Editor Arvind Rao (The Bangalore Gazette) – trusted for story placement",
+        "Café Luminara owner – regular meeting spot for source interviews"
+      ],
+      "Negative Relationships": [
+        "Former investigative partner Sunil Mehta (betrayed)",
+        "Whistleblower Anjali Rao (exposed)",
+        "Law firm partner Devika Singh (cut off after double‑cross)",
+        "Ricardo Alencar – courtroom adversary whose tactics Raghav plans to expose",
+        "Corporate PR team of Southern Freight Logistics – attempted to block his recordings"
+      ],
+      "Neutral Relationships": [
+        "Court clerks and bailiffs",
+        "General public",
+        "Children (limited contact due to custody arrangement)",
+        "Judge Justice Whitaker",
+        "General public audience of his articles"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain personal comfort and advance his journalistic career while avoiding any personal risk or sacrifice",
+    "Morality": "Pragmatic utilitarianism; sees ethics as flexible tools to be employed for self‑advancement",
+    "Worldview": "The world rewards those who can read the wind; loyalty is a naive weakness that hinders survival"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Investigative reporting, legal knowledge, networking, reading political climate, persuasive writing, source cultivation",
+      "Education": "High school diploma / GED; extensive on‑the‑job training in journalism and courtroom procedures"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement at others' misfortunes, satisfaction from personal gain, mild boredom with moral dilemmas",
+      "Ability to regulate emotions": "Highly controlled; masks guilt or shame, rationalizes questionable actions to maintain composure, uses the recorder as a psychological shield.",
+      "Way of expressing emotions": "Calm, measured tone; employs sarcasm or flattery; rarely shows vulnerability or genuine remorse"
+    }
+  }
+}

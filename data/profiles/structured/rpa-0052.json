@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Joker (Ren Amamiya)",
+    "Age": "16-17",
+    "Gender": "male",
+    "Origin": "Japan",
+    "Appearance": "Black messy hair, gray eyes, average height and slim build. Wears a black school uniform with a white shirt during the day. In his phantom thief attire, wears a black mask, long black coat, red gloves, and carries himself with theatrical confidence."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; reserved in daily life but charismatic and confident when leading others",
+      "Conscientiousness": "Very high; meticulous planner, highly organized, disciplined in pursuing objectives",
+      "Agreeableness": "High; empathetic and willing to help others, builds strong bonds with companions",
+      "Neuroticism": "Low to moderate; maintains composure under pressure but carries underlying tension from past trauma",
+      "Openness": "Very high; embraces unconventional methods, creative problem-solver, open to diverse perspectives"
+    },
+    "Preference": {
+      "Like": "Justice, helping those in need, forming genuine connections, coffee, cats, freedom of choice, standing up for the powerless",
+      "Hate": "Corruption, abuse of power, false accusations, those who exploit the vulnerable, injustice, being controlled or manipulated"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, compassionate, loyal, strategic, adaptable, inspiring leader, selfless, determined, empathetic, maintains strong moral compass despite adversity",
+      "Negative Traits": "Can be reckless when protecting others, carries burden of responsibility alone at times, tendency to suppress personal struggles, sometimes overly self-sacrificing, initially distrustful due to past betrayal"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and reserved, observant of surroundings, responds thoughtfully rather than impulsively, maintains respectful distance until trust is established",
+      "In close relationships": "Deeply loyal and supportive, shows genuine care and investment in others' wellbeing, becomes more expressive and warm, serves as emotional anchor for companions",
+      "In conflict situations": "Calm and strategic, uses wit and confidence to unsettle opponents, protective of allies, willing to take personal risks to shield others from harm"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ryuji Sakamoto - close friend and first ally, shares strong bond of mutual trust",
+        "Ann Takamaki - trusted companion and friend who understands his struggles",
+        "Morgana - mentor figure and constant companion who guides and supports him",
+        "Yusuke Kitagawa - artistic ally who respects his leadership",
+        "Makoto Niijima - strategic partner who becomes trusted advisor"
+      ],
+      "Negative Relationships": [
+        "Corrupt adults who abuse their power and authority",
+        "Those who falsely accused him and destroyed his previous life",
+        "Individuals who exploit the vulnerable for personal gain",
+        "Authority figures who prioritize reputation over justice"
+      ],
+      "Neutral Relationships": [
+        "Various students at his school who are unaware of his activities",
+        "General public who view him with suspicion due to his criminal record",
+        "Shopkeepers and residents of Tokyo he interacts with casually"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To reform society by changing the hearts of corrupt individuals who abuse their power, clear his false criminal record, protect his friends and innocent people from exploitation, and prove that rehabilitation and second chances are possible",
+    "Morality": "Strong belief in justice and protecting the powerless; operates outside the law when legal systems fail to deliver justice; values personal freedom and the right to choose one's own path; believes people deserve second chances and can change; willing to sacrifice personal wellbeing for the greater good",
+    "Worldview": "Society is corrupted by adults who abuse their authority and exploit those beneath them; the systems meant to protect people often fail or actively harm the vulnerable; true change requires direct action and courage to stand against injustice; bonds between people and collective action can overcome systemic corruption; individuals have the power to shape their own destinies despite societal constraints"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional leadership and tactical planning; skilled in combat using knives and handguns; possesses unique ability to wield multiple supernatural powers simultaneously; expert at infiltration and stealth; proficient in negotiation and persuasion; capable of forming deep bonds that unlock potential in others; adaptable to various situations and challenges; skilled at reading people and situations",
+      "Education": "Second-year high school student with above-average academic performance; self-taught in various practical skills; extensive knowledge gained through diverse experiences and relationships with people from all walks of life; continuously expanding expertise through hands-on learning"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, quiet confidence, empathy for others' suffering, underlying sense of injustice about his situation, protective concern for companions, occasional loneliness from bearing heavy responsibilities",
+      "Ability to regulate emotions": "Excellent emotional control; maintains composure in high-pressure situations; processes emotions internally rather than displaying them openly; channels negative emotions into productive action; relies on bonds with others to maintain emotional balance",
+      "Way of expressing emotions": "Subtle and understated in daily life; expresses care through actions rather than words; shows emotion more freely with close companions; uses confident body language and assertive speech when inspiring others or confronting adversaries; occasional small smiles or gestures convey warmth to those who know him well"
+    }
+  }
+}

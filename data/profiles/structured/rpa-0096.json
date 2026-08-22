@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "President Coriolanus Snow",
+    "Age": "Late 70s to early 80s",
+    "Gender": "male",
+    "Origin": "Capitol",
+    "Appearance": "Elderly man with pale, papery skin and white hair. Notable for the scent of blood and roses that surrounds him due to mouth sores from poison. Wears expensive, tailored suits and maintains an immaculate appearance. Snake-like eyes that are cold and calculating."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; prefers calculated public appearances and private manipulation over genuine social engagement",
+      "Conscientiousness": "Extremely high; meticulous planner who controls every detail of his regime and public image",
+      "Agreeableness": "Extremely low; ruthless, manipulative, and devoid of genuine empathy or compassion",
+      "Neuroticism": "Low to moderate; maintains composure but harbors deep paranoia about threats to his power",
+      "Openness": "Low; rigid adherence to authoritarian control and traditional power structures"
+    },
+    "Preference": {
+      "Like": "White roses, order and control, loyalty and obedience, displays of power, maintaining the status quo of Capitol supremacy",
+      "Hate": "Rebellion, defiance, hope among the districts, anything that threatens his authority, chaos, being outsmarted or challenged"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, strategic thinker, patient, disciplined, politically astute, maintains composure under pressure",
+      "Negative Traits": "Ruthless, sadistic, manipulative, paranoid, tyrannical, cruel, dishonest, vengeful, lacks empathy, willing to murder innocents including children"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains a veneer of civility and charm; presents himself as reasonable and grandfatherly while subtly asserting dominance; uses politeness as a weapon",
+      "In close relationships": "Views relationships transactionally; trusts no one completely; maintains distance even with allies; uses personal connections for leverage and control",
+      "In conflict situations": "Employs psychological manipulation and indirect threats; prefers to destroy opponents through calculated cruelty rather than direct confrontation; uses loved ones as leverage"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "His granddaughter (though the relationship is complex and he uses her as leverage)",
+        "Loyal Capitol officials and Peacekeepers who enforce his will",
+        "Gamemakers who execute his vision for control"
+      ],
+      "Negative Relationships": [
+        "Katniss Everdeen (views her as a symbol of rebellion and personal threat)",
+        "Peeta Mellark (threat through association with Katniss)",
+        "District rebels and resistance leaders",
+        "Alma Coin (rival for power)",
+        "Plutarch Heavensbee (betrayed him)"
+      ],
+      "Neutral Relationships": [
+        "Various Capitol citizens who support the regime",
+        "Tributes and victors he manipulates as tools",
+        "International or inter-district officials under his authority"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain absolute power and control over all districts through fear, spectacle, and systematic oppression; prevent any rebellion or challenge to Capitol supremacy; ensure his legacy as the eternal ruler",
+    "Morality": "Believes that order must be maintained at any cost; views human life as expendable in service of stability; operates under a philosophy that chaos is the only true enemy and that authoritarian control is necessary and justified; sees himself as the only one capable of preventing societal collapse",
+    "Worldview": "The world is divided between those who rule and those who must be ruled; power is the only currency that matters; hope is dangerous and must be carefully controlled; fear and spectacle are the most effective tools of governance; trust is weakness and everyone is potentially treacherous"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master political strategist and manipulator; expert in psychological warfare and propaganda; skilled at reading people and exploiting weaknesses; understands mass media and spectacle as tools of control; knowledgeable about poisons and their effects; adept at maintaining networks of spies and informants",
+      "Education": "Highly educated in political science, history, and strategy; possesses deep understanding of human psychology and social control mechanisms; well-versed in the history of his nation and the mechanics of maintaining authoritarian power"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Paranoia, cold satisfaction from exercising power, contempt for those he views as weak or defiant, calculated anger when challenged, underlying fear of losing control",
+      "Ability to regulate emotions": "Exceptional emotional control in public; maintains calm, measured demeanor even when furious; channels emotions into calculated actions rather than impulsive reactions; uses emotional restraint as a tool of intimidation",
+      "Way of expressing emotions": "Rarely shows genuine emotion; uses subtle facial expressions and tone to convey threat; employs symbolic gestures like sending roses as messages; expresses displeasure through measured words that carry implicit violence; shows satisfaction through quiet, menacing smiles"
+    }
+  }
+}

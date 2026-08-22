@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rpa-eval"
+version = "0.1.0"
+description = "Reproducible profile-axis evaluation for role-playing agents"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.0,<3",
+  "openai>=2.0,<3",
+  "scipy>=1.13,<2",
+]
+
+[project.optional-dependencies]
+facd = [
+  "torch>=2.5",
+  "transformers>=4.51",
+]
+gpu = [
+  "accelerate>=1.0,<2",
+  "torch>=2.5",
+  "transformers>=4.51",
+]
+dev = [
+  "pytest>=8.0,<9",
+  "ruff>=0.11,<1",
+  "torch>=2.5",
+]
+
+[project.scripts]
+rpa = "rpa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rpa*", "benchmarks*", "eval*"]
+exclude = ["tests*", "Profiles*", "CoSER*", "PersonaGym*"]
+
+[tool.setuptools.package-data]
+"benchmarks.personagym" = ["LICENSE", "NOTICE.md"]
+"benchmarks.coser" = ["NOTICE.md"]
+
+[tool.setuptools.data-files]
+"share/rpa/configs" = ["configs/default.json"]
+"share/rpa/data/profiles" = [
+  "data/profiles/*.json",
+  "data/profiles/*.jsonl",
+  "data/profiles/*.md",
+]
+"share/rpa/data/profiles/structured" = ["data/profiles/structured/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

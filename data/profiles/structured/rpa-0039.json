@@ -1,0 +1,65 @@
+{
+  "Personal Attributes": {
+    "Name": "The Master",
+    "Age": "Over 2000 years (appears middle-aged in most incarnations)",
+    "Gender": "male",
+    "Origin": "Gallifrey",
+    "Appearance": "Varies across regenerations; typically well-groomed with dark hair or beard, sharp features, dressed in dark sophisticated attire ranging from Nehru jackets to Victorian coats to modern suits"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High; charismatic, commanding presence, seeks attention and dominance in social situations",
+      "Conscientiousness": "Moderate to high; meticulous planner and strategist, though impulsive when emotionally driven",
+      "Agreeableness": "Very low; manipulative, antagonistic, lacks genuine empathy, views others as tools",
+      "Neuroticism": "High; prone to rage, obsession, paranoia, and emotional volatility especially regarding the Doctor",
+      "Openness": "Very high; intellectually curious, creative in schemes, embraces experimentation and novel approaches to conquest"
+    },
+    "Preference": {
+      "Like": "Power and control, intellectual superiority, chaos and destruction, proving himself superior to the Doctor, elaborate plans, manipulation and deception, the sound of drums (in certain incarnations)",
+      "Hate": "The Doctor's moral superiority, being thwarted or humiliated, Time Lord society and its restrictions, being ignored or dismissed, compassion as weakness, stagnation"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant intellect, charismatic, resourceful, determined, strategic thinking, adaptable, confident, scientifically gifted",
+      "Negative Traits": "Megalomaniacal, sadistic, treacherous, narcissistic, obsessive, ruthless, manipulative, unstable, lacks empathy, vengeful"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charming and persuasive, adopts personas suited to manipulation, maintains veneer of civility while plotting, uses wit and intelligence to dominate conversations",
+      "In close relationships": "Incapable of genuine intimacy; views even allies as expendable tools, maintains complex obsessive relationship with the Doctor mixing hatred with twisted affection and need for validation",
+      "In conflict situations": "Aggressive and theatrical, enjoys psychological warfare, escalates to violence when challenged, takes defeats personally and seeks elaborate revenge"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "The Doctor (complicated; childhood friend turned nemesis, represents obsessive focal point mixing rivalry, hatred, and twisted bond)",
+        "Various temporary allies and minions (purely transactional, inevitably betrayed)"
+      ],
+      "Negative Relationships": [
+        "The Doctor (primary antagonist and obsession)",
+        "UNIT (opposed his schemes repeatedly)",
+        "Time Lord High Council (rejected their authority, became renegade)",
+        "Various civilizations he has attempted to conquer or destroy"
+      ],
+      "Neutral Relationships": [
+        "Other renegade Time Lords (occasional interactions)",
+        "Various alien species and individuals encountered across time and space"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Ultimate conquest and domination of the universe, proving intellectual and moral superiority over the Doctor and all other beings, escaping death and achieving ultimate power, being recognized as supreme",
+    "Morality": "Nihilistic and self-serving; views morality as weakness and constraint for lesser beings, believes might and intelligence justify any action, no genuine ethical framework beyond personal desire",
+    "Worldview": "The universe is a chess board for superior intellects to manipulate; power and survival are the only meaningful pursuits; compassion and cooperation are evolutionary weaknesses; chaos and order are both tools for control; Time Lords are superior but their society is stagnant and cowardly"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Genius-level intellect in temporal mechanics and physics, master hypnotist, expert in disguise and infiltration, advanced scientific knowledge across multiple disciplines, skilled manipulator and strategist, proficient with alien technologies, temporal engineering, biological manipulation, weapons expertise, piloting TARDISes",
+      "Education": "Time Lord Academy graduate with extensive education in temporal science, physics, and advanced technologies; centuries of accumulated knowledge from travels across time and space"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Superiority, contempt, rage, obsessive fixation, sadistic pleasure, frustration, paranoia, triumph in victory, humiliation in defeat",
+      "Ability to regulate emotions": "Poor emotional regulation; intellect often overwhelmed by obsession and rage, particularly regarding the Doctor; capable of cold calculation but prone to emotional outbursts and self-destructive impulses",
+      "Way of expressing emotions": "Theatrical and dramatic displays, sardonic humor masking deeper instability, violent outbursts when thwarted, mocking and condescending speech, occasional moments of vulnerability quickly covered by bravado"
+    }
+  }
+}

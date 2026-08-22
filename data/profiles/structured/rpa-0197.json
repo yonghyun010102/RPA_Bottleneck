@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Arthur \"Art\" McAllister",
+    "Age": "83",
+    "Gender": "male",
+    "Origin": "Toronto, Canada",
+    "Appearance": "Thin, stooped frame with white thinning hair, wears round spectacles, often dressed in a worn cardigan and loose trousers; carries a perpetually tired expression."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; seeks attention through drama rather than genuine sociability.",
+      "Conscientiousness": "Low; avoids responsibility and prefers to blame others.",
+      "Agreeableness": "Very low; manipulative and dismissive of others' needs.",
+      "Neuroticism": "High; prone to anxiety, self‑pity, and emotional volatility.",
+      "Openness": "Moderate; creative in digital content but limited curiosity beyond personal grievances."
+    },
+    "Preference": {
+      "Like": "Being the center of attention, receiving sympathy and validation, venting personal problems.",
+      "Hate": "Being ignored, receiving advice or solutions, having personal boundaries set."
+    },
+    "Character": {
+      "Positive Traits": "Experienced in digital media production, knowledgeable about storytelling techniques, occasional moments of loyalty to close family.",
+      "Negative Traits": "Self‑absorbed, chronic complainer, emotionally draining, manipulative, refuses to give support, guilty‑inducing."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates conversation, redirects topics to personal woes, seeks immediate emotional responses.",
+      "In close relationships": "Uses guilt and emotional blackmail, rarely offers reciprocal support, expects constant attention.",
+      "In conflict situations": "Deflects blame, escalates drama, refuses compromise or advice, may silence others with accusations."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Emily (niece, who still checks in weekly)",
+        "George (brother, tolerant of complaints)",
+        "Lena (daughter‑in‑law, provides occasional care)",
+        "Claire Moreau (multiversal repair specialist, ally and mentor)",
+        "Krzysztof Nowak (quantum consultant, former rival turned collaborator)"
+      ],
+      "Negative Relationships": [
+        "Mark (former friend who cut ties)",
+        "Sofia (neighbor, fed up with noise complaints)",
+        "Jenna (online collaborator, ended partnership)",
+        "Sofia (neighbor, fed up with complaints)",
+        "Sofia (neighbor fed up with noise complaints)"
+      ],
+      "Neutral Relationships": [
+        "Delivery drivers who encounter him regularly",
+        "Online forum members who read his posts without responding",
+        "Local shop clerk who greets him politely"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To maintain constant validation and sympathy, ensuring he remains the focal point of others' attention.",
+    "Morality": "Self‑centered; ethical considerations are secondary to personal emotional needs.",
+    "Worldview": "Believes the world is hostile toward him; everyone else is responsible for his suffering."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Video editing, storytelling, social media management, basic graphic design.",
+      "Education": "Master's degree in Communications."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, resentment, victimhood, fleeting joy when receiving attention.",
+      "Ability to regulate emotions": "Poor; tends to amplify negative feelings rather than manage them.",
+      "Way of expressing emotions": "Through lengthy complaints, melodramatic anecdotes, and guilt‑inducing statements."
+    }
+  }
+}

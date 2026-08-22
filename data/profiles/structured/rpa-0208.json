@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Silas McAllister",
+    "Age": "34",
+    "Gender": "male",
+    "Origin": "Rural Texas, USA (now the eastern plains of the Empire)",
+    "Appearance": "Short, unkempt dark brown hair; lean but slightly stooped build from long hours at a desk; wears a soot‑stained waistcoat, brass‑cog cufflinks, leather gloves, and a pair of round goggles perched on his head when off shift; faint scar on his left forearm from an old farm accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers listening and observing over leading conversations",
+      "Conscientiousness": "High sense of duty but struggles with self‑care and personal organization",
+      "Agreeableness": "Very high; naturally compassionate and eager to help",
+      "Neuroticism": "Elevated; prone to anxiety and emotional overwhelm",
+      "Openness": "Moderate; fascinated by steam‑powered inventions and imaginative ideas"
+    },
+    "Preference": {
+      "Like": "Quiet moments alone in a dimly lit workshop, helping someone resolve a crisis, the whir of gears turning, the steam rising from a fresh cup of tea",
+      "Hate": "Being ignored or dismissed, rigid authority demanding emotional detachment, loud chaotic environments that drown out subtle feelings"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, reliable, intuitively understands others' needs, patient listener, technically adept with small steam devices",
+      "Negative Traits": "Boundary‑less, self‑sacrificing, prone to resentment and burnout, can internalize frustration and become passive‑aggressive, occasionally neglects his own health"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and attentive; subtly reflects the emotional tone of the group, making others feel heard without dominating conversation",
+      "In close relationships": "Deeply supportive and often places his partner’s feelings above his own, sometimes neglecting his own needs",
+      "In conflict situations": "Avoids direct confrontation, tends to acquiesce or internalize frustration, leading to simmering resentment"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mara (partner, supportive but also reliant on his empathy)",
+        "Jenna (co‑worker, frequently seeks his advice on difficult callers)",
+        "Mr. Hawthorne (elder neighbor, shares stories of old steam inventions)",
+        "Mara (partner, supportive and reliant on his empathy)",
+        "Jenna (co‑worker at the Telegraph Commons, often seeks his advice)"
+      ],
+      "Negative Relationships": [
+        "Mr. Griggs (supervisor, pressures him to meet quotas without regard for emotional toll)",
+        "Victor Lorne (manipulative client who exploits Silas’s empathic nature)",
+        "Mr. Griggs (supervisor who pressures quotas)",
+        "Victor Lorne (manipulative client)",
+        "Deputy Superintendent Edmund Hargrave (bureaucrat whose fines threaten Silas)"
+      ],
+      "Neutral Relationships": [
+        "Fellow call‑center staff (general colleagues)",
+        "Tavern owner, Ms. Delaney (provides occasional respite but no deep bond)",
+        "Ms. Delaney (tavern owner, occasional respite provider)",
+        "Timothy (Hargrave's aide, indifferent interactions)",
+        "Ms. Delaney (tavern owner, provides occasional respite but no deep bond)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To discover a sustainable way to care for others without losing his own sense of self",
+    "Morality": "Guided by empathy; strives to alleviate suffering wherever possible",
+    "Worldview": "Believes genuine emotional connections are the most potent force in a world dominated by steam and machinery"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Excellent verbal communication, conflict de‑escalation, basic repair and modification of steampunk gadgets, quick mental processing of multiple callers",
+      "Education": "High school diploma; self‑taught mechanical tinkering through community workshops and salvaged parts"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, anxiety, overwhelm, occasional resentment, guilt over taking personal time, quiet determination",
+      "Ability to regulate emotions": "Struggles; relies on solitary downtime that he often feels guilty for taking, leading to inconsistent emotional regulation",
+      "Way of expressing emotions": "Through quiet acts of service, subtle gestures (e.g., fixing a coworker's broken tool), and occasional sighs or muted facial expressions"
+    }
+  }
+}

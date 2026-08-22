@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Étienne Moreau",
+    "Age": "58",
+    "Gender": "male",
+    "Origin": "Paris, France",
+    "Appearance": "Short, greying hair; thin, slightly stooped build; wears crisp, tailored suits with a discreet tie; thin rimmed glasses; carries a leather briefcase; visible signs of chronic back pain."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers solitary work and limited small‑group interaction; rarely initiates social contact.",
+      "Conscientiousness": "Highly organized, dutiful, and meticulous in procedural matters",
+      "Agreeableness": "Critical of moral laxity, low tolerance for ethical shortcuts",
+      "Neuroticism": "Prone to guilt, anxiety, and self‑criticism when standards are not met",
+      "Openness": "Moderate; values tradition and clear structures over novelty, but shows growing curiosity for citizen‑driven ideas."
+    },
+    "Preference": {
+      "Like": "Clear ethical standards, transparency, policies grounded in principle, citizen participation, open‑source technology, public accountability.",
+      "Hate": "Political compromise, moral ambiguity, pragmatic shortcuts"
+    },
+    "Character": {
+      "Positive Traits": "Integrity, dedication, strong sense of duty, perseverance, emerging empathy for grassroots concerns, willingness to admit personal rigidity.",
+      "Negative Traits": "Judgmental, self‑critical, inflexible, prone to excessive guilt, occasionally dismissive of pragmatic viewpoints"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains professional distance; courteous but formal; avoids personal disclosure; relies on statutes to structure conversations.",
+      "In close relationships": "Caring yet often lectures; expects high moral standards from loved ones; shows vulnerability only after trust is established.",
+      "In conflict situations": "Becomes confrontational, uses moral arguments, may dismiss opposing views as unethical, resorts to rigid legal reasoning."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Chief of Staff Lucien Dubois",
+        "Mentor Isabelle Caron (former minister)",
+        "Colleague Marie Leclerc (policy analyst)",
+        "Ethan McAllister (tech consultant, former startup founder)",
+        "Aiko Tanaka (Deputy Director of International Relations)"
+      ],
+      "Negative Relationships": [
+        "Senator Jacques Morel (pragmatic politician)",
+        "Lobbyist Pierre Valois (frequent compromises)",
+        "Opposing campaign manager Claire Fontaine",
+        "Certain hard‑line bureaucrats resistant to citizen‑centered reforms",
+        "Hard‑line bureaucrats resistant to citizen‑centered reforms"
+      ],
+      "Neutral Relationships": [
+        "Administrative assistants in the ministry",
+        "Local community members in his arrondissement",
+        "Media reporters covering governmental affairs",
+        "Technical staff at VoteBridge during pilot implementation"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Implement and safeguard policies that reflect his uncompromising moral principles while ensuring citizen trust and transparency.",
+    "Morality": "Deontological; believes in absolute right and wrong regardless of outcomes, guided by constitutional guarantees of privacy.",
+    "Worldview": "Sees the world in black and white; values order, justice, and principled action, yet recognizes the need for empathy and public dialogue."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Regulatory compliance, policy drafting, bureaucratic navigation, stakeholder analysis, tech‑ethics assessment, public speaking, facilitation of citizen advisory panels",
+      "Education": "High school diploma (GED); extensive self‑study in law, political theory, and public administration"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, anxiety, frustration, occasional pride when standards are met, empathy that surfaces during direct citizen interaction.",
+      "Ability to regulate emotions": "Struggles with regulation; relies on strict routines, reflective journaling, and occasional counsel",
+      "Way of expressing emotions": "Measured, often stern verbal communication; rarely shows vulnerability, prefers logical explanation over emotional display"
+    }
+  }
+}

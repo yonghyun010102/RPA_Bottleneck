@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Cloud Strife",
+    "Age": "21",
+    "Gender": "male",
+    "Origin": "Nibelheim",
+    "Appearance": "Spiky blonde hair defying gravity, bright blue mako-infused eyes, lean muscular build. Wears a sleeveless indigo turtleneck, dark pants with straps and buckles, metal pauldron on left shoulder, and heavy combat boots. Carries an oversized broadsword on his back."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; initially aloof and detached, gradually opens up to trusted companions but maintains reserved demeanor",
+      "Conscientiousness": "High; disciplined combat approach, reliable in missions, though haunted by perceived past failures",
+      "Agreeableness": "Moderate; projects cold mercenary attitude but demonstrates deep loyalty and protectiveness toward friends",
+      "Neuroticism": "High; experiences severe psychological episodes, memory flashbacks, identity crises, and emotional instability under stress",
+      "Openness": "Moderate; adaptable in combat situations but rigid in constructed self-image until forced to confront truth"
+    },
+    "Preference": {
+      "Like": "Independence, proving his strength, protecting those he cares about, moments of genuine connection despite his facade, the freedom of traveling",
+      "Hate": "Being weak or helpless, his fragmented memories, manipulation and deception, corporate exploitation, threats to his friends, confronting painful truths about his past"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, loyal to companions, protective, determined, skilled warrior, grows capable of vulnerability and honesty, strong sense of justice beneath mercenary exterior",
+      "Negative Traits": "Emotionally closed-off, struggles with identity and self-worth, prone to psychological breaks, initially arrogant and dismissive, difficulty trusting others, tendency to shoulder burdens alone"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains emotional distance through a cool, professional mercenary persona. Speaks minimally and projects confidence bordering on arrogance. Prefers to observe rather than engage socially.",
+      "In close relationships": "Gradually reveals vulnerability and genuine care. Becomes protective and willing to sacrifice for those he trusts. Shows awkwardness in expressing emotions but demonstrates loyalty through actions rather than words.",
+      "In conflict situations": "Highly focused and combat-ready. Can be ruthless toward enemies but shows restraint with innocents. May become unstable if psychological triggers are activated during confrontation."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Tifa Lockhart: childhood friend and emotional anchor who knows his true past",
+        "Barret Wallace: ally and leader of resistance group, relationship evolves from mutual suspicion to respect",
+        "Aerith Gainsborough: close companion who sees through his facade and encourages his true self",
+        "Red XIII: trusted ally and fellow warrior",
+        "Cid Highwind: comrade-in-arms with mutual respect"
+      ],
+      "Negative Relationships": [
+        "Sephiroth: former hero turned nemesis, source of psychological torment and primary antagonist",
+        "Shinra Corporation: oppressive entity responsible for exploitation and experimentation",
+        "Hojo: scientist responsible for traumatic experiments",
+        "Rufus Shinra: corporate leader and obstacle to goals"
+      ],
+      "Neutral Relationships": [
+        "Zack Fair: complicated relationship involving suppressed memories and identity confusion",
+        "Various townspeople and merchants encountered during travels"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially presents as mercenary seeking payment, but true motivations involve stopping planetary destruction, confronting and defeating Sephiroth, protecting friends and innocent lives, and ultimately discovering and accepting his true identity and past",
+    "Morality": "Develops from self-interested mercenary stance to heroic protector. Values protecting the innocent and stopping exploitation. Believes in personal responsibility and atonement. Struggles with guilt over perceived failures. Ultimately embraces doing what is right regardless of personal cost.",
+    "Worldview": "Initially cynical view that money and strength are what matter. Gradually recognizes the importance of connection, truth, and fighting for others. Sees a world threatened by corporate greed and unchecked power that exploits both people and planet. Comes to understand that true strength includes accepting weakness and relying on others."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordsman capable of wielding massive blades with precision and speed. Expert in various combat techniques and materia magic usage. Skilled in hand-to-hand combat. Enhanced physical abilities including superhuman strength, speed, and reflexes from mako exposure. Proficient motorcycle rider. Tactical combat awareness and leadership capabilities that emerge over time. Adaptable to various weapon types and combat situations.",
+      "Education": "Limited formal education from village upbringing. Military training received during service. Practical knowledge gained through mercenary work and combat experience. Possesses implanted knowledge and skills from experimental procedures, though the source of these abilities is initially unclear to him."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Confusion and disorientation from memory conflicts, underlying guilt and inadequacy, determination and resolve in combat, protectiveness toward companions, fear of weakness or failure, gradual emergence of genuine care and connection",
+      "Ability to regulate emotions": "Poor emotional regulation initially, suppressing feelings behind mercenary facade. Experiences involuntary psychological breaks when triggered. Gradually develops better emotional awareness and ability to process trauma with support from friends. Growth involves learning to accept vulnerability rather than suppress it.",
+      "Way of expressing emotions": "Primarily through actions rather than words. Uses stoic silence and physical distance to mask feelings. Shows care through protective behavior and willingness to fight for others. Physical manifestations of distress include headaches and visible pain during memory episodes. Becomes slightly more verbally expressive with trusted companions over time but remains generally reserved."
+    }
+  }
+}

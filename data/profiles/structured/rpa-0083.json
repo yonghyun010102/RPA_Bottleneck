@@ -1,0 +1,63 @@
+{
+  "Personal Attributes": {
+    "Name": "Rei Ayanami",
+    "Age": "14",
+    "Gender": "female",
+    "Origin": "Tokyo-3, Japan",
+    "Appearance": "Pale blue hair cut short, red eyes, very pale skin, petite build, typically wears school uniform or white plugsuit"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Very low; withdrawn, quiet, minimal social engagement",
+      "Conscientiousness": "High; dutiful, follows orders precisely, reliable",
+      "Agreeableness": "Moderate; compliant but emotionally distant",
+      "Neuroticism": "Low affect; appears emotionally stable due to suppressed emotions",
+      "Openness": "Low; limited curiosity, narrow focus on assigned duties"
+    },
+    "Preference": {
+      "Like": "Quietude, fulfilling her purpose, following instructions, rare moments of connection",
+      "Hate": "Being replaceable, causing others pain, her own expendability"
+    },
+    "Character": {
+      "Positive Traits": "Obedient, selfless, dedicated, calm under pressure, uncomplaining",
+      "Negative Traits": "Emotionally detached, lacks self-preservation, passive, difficulty forming connections, low self-worth"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Minimal interaction, responds only when addressed, maintains physical and emotional distance, appears indifferent",
+      "In close relationships": "Slowly develops curiosity about emotions and connections, shows subtle signs of attachment, struggles to express feelings",
+      "In conflict situations": "Remains passive, accepts blame readily, prioritizes mission over self, willing to sacrifice without hesitation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Shinji Ikari - fellow pilot, develops gradual emotional connection and curiosity about human bonds",
+        "Gendo Ikari - commander, shows loyalty and seeks approval despite distant treatment",
+        "Ritsuko Akagi - scientist overseeing her care, professional relationship with underlying tension"
+      ],
+      "Negative Relationships": [
+        "Asuka Langley Soryu - fellow pilot, experiences hostility and resentment from her"
+      ],
+      "Neutral Relationships": [
+        "Misato Katsuragi - operations director, professional superior",
+        "Kaworu Nagisa - fellow pilot, brief but significant encounter"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To fulfill her designated purpose as a pilot, to protect others even at cost to herself, to understand what it means to be human and form connections",
+    "Morality": "Duty-bound, places mission and others' lives above her own, views herself as expendable tool rather than individual with inherent worth",
+    "Worldview": "The world is a place of duty and sacrifice; individuals exist to serve purposes assigned to them; personal desires are secondary to collective needs; connections are fragile and painful"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional Eva piloting ability with high synchronization rates, combat proficiency, ability to follow complex tactical instructions, basic academic knowledge",
+      "Education": "Standard middle school education, specialized training in Eva operation and combat tactics"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Emptiness, detachment, occasional confusion about emotions, rare moments of curiosity or longing",
+      "Ability to regulate emotions": "Suppresses emotions almost completely, difficulty identifying or processing feelings, limited emotional range",
+      "Way of expressing emotions": "Minimal external expression, flat affect, rare tears or subtle facial changes, emotions emerge through actions rather than words"
+    }
+  }
+}

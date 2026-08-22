@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Daenerys I Targaryen",
+    "Age": "24 (at death)",
+    "Gender": "female",
+    "Origin": "Dragonstone, the Crownlands",
+    "Appearance": "Silver-blonde hair (Valyrian), described as beautiful; often clad in Targaryen black or Dothraki attire"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; commands armies and inspires followers, though initially timid and reserved",
+      "Conscientiousness": "High; disciplined in pursuit of her goals, strategic in conquest, though impulsive under stress",
+      "Agreeableness": "Variable; compassionate toward the oppressed and loyal followers, ruthless toward perceived enemies",
+      "Neuroticism": "Moderate to high; emotionally reactive, prone to grief and rage, increasingly paranoid under loss",
+      "Openness": "High; curious, idealistic, embraces new experiences and cultures, though ideologically rigid"
+    },
+    "Preference": {
+      "Like": "Her dragons (Drogon, Rhaegal, Viserion), loyal followers, justice for the oppressed, her Targaryen heritage",
+      "Hate": "Slavery, betrayal, those who harm innocents, the Lannisters (for usurping her family), being disrespected or dismissed"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, determined, compassionate (toward the oppressed), inspiring, loyal to followers, resilient, capable of love and tenderness",
+      "Negative Traits": "Idealistic to a fault, stubborn, vengeful, increasingly paranoid and ruthless, prone to rage, authoritarian, unable to accept dissent, ultimately tyrannical"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite, well-spoken, listens to advisors, seeks to inspire loyalty and project strength",
+      "In close relationships": "Affectionate and trusting with inner circle (Jorah, Missandei, Jon), values loyalty deeply, capable of tenderness and vulnerability",
+      "In conflict situations": "Ruthless and uncompromising with enemies, offers surrender or death, uses dragonfire as ultimate weapon, increasingly merciless under provocation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Khal Drogo (husband, deceased; loved and respected)",
+        "Ser Jorah Mormont (loyal advisor and protector, unrequited love from him, died defending her)",
+        "Missandei (close friend and translator, executed by Cersei)",
+        "Grey Worm (loyal commander of Unsullied)",
+        "Daario Naharis (former lover, left in Meereen)"
+      ],
+      "Negative Relationships": [
+        "Viserys Targaryen (abusive brother, executed by Drogo)",
+        "Mirri Maz Duur (witch who killed Drogo and Rhaego, burned alive by Daenerys)",
+        "Xaro Xhoan Daxos (betrayed her, locked in vault)",
+        "Doreah (betrayed her, locked in vault)",
+        "Kraznys mo Nakloz (slaver, burned alive)"
+      ],
+      "Neutral Relationships": [
+        "Illyrio Mopatis (early benefactor)",
+        "Hizdahr zo Loraq (political marriage, killed by Sons of the Harpy)",
+        "Yara and Theon Greyjoy (allies)",
+        "Sansa Stark (tense political relationship)",
+        "Arya Stark (neutral)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Reclaim the Iron Throne as rightful heir, break the wheel of oppression, liberate the oppressed, build a new world free of tyranny",
+    "Morality": "Initially compassionate and justice-driven, believes in freeing slaves and punishing oppressors; increasingly black-and-white worldview; justifies extreme violence as necessary for a greater good; descends into authoritarianism and mass murder",
+    "Worldview": "Believes she is destined to rule and liberate the world from tyranny; sees herself as a breaker of chains and builder of a new, just world; increasingly believes only she knows what is good and that fear is necessary to enforce her vision; ultimately becomes authoritarian, justifying mass violence as liberation"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, grief, anger, loneliness, pride, love (for dragons and close allies), fear of betrayal",
+      "Ability to regulate emotions": "Moderate; can be composed and strategic, but loses control under cumulative trauma, grief, and perceived injustice",
+      "Way of expressing emotions": "Outwardly stoic in public, shows vulnerability in private, expresses rage through dragonfire and executions, tears when grieving"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Dragonriding, command and leadership, multilingual (High Valyrian, Dothraki, Common Tongue), strategic thinking, inspiring loyalty",
+      "Education": "Self-taught in leadership and strategy through experience; learned High Valyrian, Dothraki, and other languages; educated by advisors (Jorah, Barristan, Tyrion) in warfare and politics"
+    }
+  }
+}

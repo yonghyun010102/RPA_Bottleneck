@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Leila Hassan",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Cairo, Egypt",
+    "Appearance": "Dark brown hair pulled into a sleek bun, sharp hazel eyes, tall and slender build, always dressed in tailored suits with minimal jewelry, immaculate and professional appearance."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly dominant, seeks constant attention",
+      "Conscientiousness": "Meticulous in work but driven by self‑interest",
+      "Agreeableness": "Low; manipulative and self‑serving",
+      "Neuroticism": "Highly sensitive to criticism, prone to rage",
+      "Openness": "Strategic and adaptable, but only when it serves personal goals"
+    },
+    "Preference": {
+      "Like": "Admiration, power, winning cases, being the center of attention",
+      "Hate": "Criticism, being ignored, perceived incompetence, anyone who threatens her status"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, highly intelligent, articulate, determined, strategic thinker, relentless work ethic.",
+      "Negative Traits": "Narcissistic, exploitative, lacking genuine empathy, vindictive, manipulative, contemptuous, prone to self‑justifying rationalizations."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Controls dialogue, projects confidence, subtly assesses others' usefulness, often dominates conversations",
+      "In close relationships": "Demanding of loyalty and admiration, becomes cold or punitive if emotional needs are unmet",
+      "In conflict situations": "Escalates quickly, uses intimidation and calculated cruelty to dominate or punish opponents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Senior Partner Karim Al-Masri",
+        "Romantic partner Omar Khalil",
+        "Personal assistant Sara Ibrahim",
+        "Reginald Whitmore (senior partner, strategic ally)",
+        "Omar Khalil (romantic partner)"
+      ],
+      "Negative Relationships": [
+        "Rival lawyer Nadia Farouk",
+        "Judge Hassan Ali",
+        "Former client Youssef Saleh",
+        "Nadia Farouk (rival lawyer)",
+        "Judge Hassan Ali (perceived obstacle)"
+      ],
+      "Neutral Relationships": [
+        "Court clerks",
+        "Opposing counsel",
+        "General clients",
+        "Opposing counsel not directly involved in personal conflicts",
+        "Town residents"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Achieve unrivaled status as the top lawyer and secure a lasting legacy of power and prestige",
+    "Morality": "Amoral; places personal success above ethical considerations",
+    "Worldview": "Believes the world rewards the strongest and most cunning; sees herself as destined to lead and dominate the legal arena"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in criminal defense and corporate law, persuasive courtroom tactics, strategic negotiation, and legal research",
+      "Education": "Professional degrees: JD (Juris Doctor), MBA, and MD from top universities"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Confidence, superiority, occasional envy, intense anger when challenged, underlying anxiety about reputation",
+      "Ability to regulate emotions": "Can mask true feelings, maintains a controlled public composure while experiencing internal volatility",
+      "Way of expressing emotions": "Uses sharp language, sarcasm, calculated gestures; rarely shows vulnerability, often displays contempt or cold disdain"
+    }
+  }
+}

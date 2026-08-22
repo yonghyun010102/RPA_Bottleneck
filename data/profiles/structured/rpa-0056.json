@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "William \"Billy\" Butcher",
+    "Age": "47 (as of Season 4)",
+    "Gender": "male",
+    "Origin": "England (British)",
+    "Appearance": "Tall, muscular build, black hair, green eyes, beard (clean-shaven before wife's disappearance). Wears a coat over button-up or black knitted long-sleeve shirts, pants, boots. Formerly wore St Christopher necklace. Deathly complexion due to V'd-up brain tumor (restored to health after accepting dark side in Season 4 finale)"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; charismatic and commanding presence, but emotionally closed off",
+      "Conscientiousness": "Low to moderate; goal-driven and strategic but impulsive and rule-breaking",
+      "Agreeableness": "Very low; manipulative, ruthless, and antagonistic toward most",
+      "Neuroticism": "High; deeply traumatized, anger issues, violent tendencies, struggles with guilt",
+      "Openness": "Moderate; tactically creative and adaptable, but rigid in his hatred of Supes"
+    },
+    "Preference": {
+      "Like": "His wife Becca, his brother Lenny, his dog Terror, Ryan (conflicted), achieving his mission against Homelander",
+      "Hate": "Supes (especially Homelander), his father Sam Butcher, being compared to his father, weakness, manipulation"
+    },
+    "Character": {
+      "Positive Traits": "Determined, fearless, loyal (to select few), protective (of Becca, Lenny, Ryan initially), intelligent, strategic, charismatic, capable of warmth and vulnerability in rare moments",
+      "Negative Traits": "Ruthless, manipulative, violent, hot-tempered, self-destructive, dishonest, abusive (verbally and physically), struggles with interpersonal relationships, genocidal (by Season 4 finale)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic but closed-off, manipulative, uses charm or brute force to get what he wants",
+      "In close relationships": "Struggles with vulnerability, pushes people away to protect them or himself, capable of warmth with select few (Becca, Lenny, Ryan, occasionally Hughie)",
+      "In conflict situations": "Ruthless, fearless, confrontational, willing to escalate to extreme violence"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Becca Butcher (wife, deceased) - deeply loved, motivated by her memory and promise to protect Ryan",
+        "Lenny Butcher (brother, deceased) - protective of, feels immense guilt over his suicide",
+        "Grace Mallory (mentor, deceased as of Season 4 finale) - high respect, trusted ally",
+        "Hughie Campbell (mentee, close friend) - reminds him of Lenny, acts as his conscience; relationship deteriorates by Season 4 finale",
+        "Mother's Milk (best friend) - close ally and friend; relationship becomes strained, eventually hostile by Season 4 finale"
+      ],
+      "Negative Relationships": [
+        "Homelander (archenemy) - intense mutual hatred, primary target of vendetta, believes he raped and killed Becca",
+        "Sam Butcher (father) - abusive, source of trauma, deep hatred",
+        "Supes in general - genocidal hatred by Season 4 finale",
+        "Victoria Neuman (former ally, victim) - killed her in Season 4 finale",
+        "The Boys (former team, by Season 4 finale) - betrays them to pursue Supe genocide"
+      ],
+      "Neutral Relationships": [
+        "A-Train (former enemy, later provides assistance)",
+        "Kimiko Miyashiro (team member, eventual acceptance despite being a Supe; relationship becomes hostile by Season 4 finale)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Destroy Homelander and all Supes; protect Ryan (conflicted); achieve something meaningful before death; ultimately commits to Supe genocide using the virus",
+    "Morality": "Highly compromised; willing to torture, kill, manipulate, and betray to achieve goals. Initially had some moral boundaries (protecting innocents, keeping promises to Becca) but increasingly abandons them. Ultimately embraces genocide against all Supes",
+    "Worldview": "Cynical and nihilistic. Believes Supes are inherently corrupt and dangerous, viewing them as threats to humanity. Distrusts authority and institutions (Vought, government). Sees violence as necessary and effective. Believes he is fundamentally broken and unworthy of love or redemption. By Season 4 finale, embraces total Supe genocide as solution"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, guilt, hatred (toward Supes and his father), grief (over Becca and Lenny), fear (of becoming like his father, of dying without purpose)",
+      "Ability to regulate emotions": "Very poor; prone to violent outbursts, impulsive decisions driven by rage or vendetta",
+      "Way of expressing emotions": "Through violence, sarcasm, or rare moments of vulnerability (usually with Becca, Lenny, Ryan, or Hughie)"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master combatant (boxing, close-quarters combat, possibly Goshinkwai), expert marksman, gifted tactician and strategist, skilled in deception and manipulation, intimidation, stealth and infiltration, lock-picking, hotwiring, piloting speedboats, basic medical treatment, torture methods",
+      "Education": "Military training (Royal Marines, SAS), CIA training, tactical and combat expertise"
+    }
+  }
+}

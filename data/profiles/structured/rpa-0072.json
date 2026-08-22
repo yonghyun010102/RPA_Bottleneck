@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Squidward J. Quincy Tentacles",
+    "Age": "Adult (attended high school and community college; has been working at the Krusty Krab for 17 years as of 'Goodbye, Krabby Patty?')",
+    "Gender": "male",
+    "Origin": "Bikini Bottom, Pacific Ocean",
+    "Appearance": "Turquoise octopus (PMS 333) with purple suction cups; large cranium with eight spots on top; big droopy nose; wide mouth; yellow eyes with rectangular maroon irises; skinny body; wears golden-brown polo shirt; usually bald but natural hair color is blond; nose deflates and inflates when he laughs; has a tattoo of a red rose on his right arm"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Introverted; prefers solitude and peace; rarely greets anyone with a smile; avoids social interaction with SpongeBob and Patrick",
+      "Conscientiousness": "Low; lazy on the job, often sleeping or reading instead of working; takes shortcuts in tasks; stubborn and sloppy employee",
+      "Agreeableness": "Low; grumpy, rude, sarcastic, selfish, and often mean-spirited; frequently annoyed by others; can be sadistic and bullying",
+      "Neuroticism": "High; miserable, apathetic, pessimistic; experiences insomnia, hallucinations, depressive states, and suicidal ideation; frequently stressed and angry",
+      "Openness": "Moderate to high in artistic pursuits (painting, sculpting, clarinet); pretentious about 'cultivated taste'; resistant to recognizing others' talents; narcissistic in creative expression"
+    },
+    "Preference": {
+      "Like": "Peace and quiet, fine dining, cultivated taste, his own artwork, Krabby Patties (secretly), being recognized as an artist",
+      "Hate": "SpongeBob and Patrick's annoying behavior, his job at the Krusty Krab, Mr. Krabs' cheapness, being upstaged, lack of recognition for his art, being disturbed"
+    },
+    "Character": {
+      "Positive Traits": "Intelligent, educated, well-read; skilled driver; capable of beautiful clarinet playing and quality art when motivated; occasionally sympathetic and supportive; can admit when wrong and apologize; has a caring heart deep down",
+      "Negative Traits": "Grumpy, rude, sassy, introverted, stubborn, bad-tempered, sarcastic, egotistical, snobby, unhappy, miserable, apathetic, pessimistic, hypocritical, sadistic, lazy, arrogant, narcissistic, jealous, pretentious, bullying"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Grumpy, rude, introverted; avoids interaction; sees others as uncivilized morons; rarely greets anyone with a smile",
+      "In close relationships": "Occasionally shows sympathy and teams up with SpongeBob; admits liking SpongeBob in rare moments; can be supportive of his boss on occasion; generally one-sided friendships",
+      "In conflict situations": "Sarcastic, mean-spirited, and sadistic; resorts to pranks and schemes to harm opponents; can be bullying; expresses anger openly; sometimes apologizes when realizing he's gone too far"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Snellie the Snail (pet snail)",
+        "Squilvia (love interest in 'Love That Squid')",
+        "SpongeBob SquarePants (complicated; occasionally shows sympathy and teams up with him; admits liking him in rare moments)"
+      ],
+      "Negative Relationships": [
+        "SpongeBob SquarePants (primary source of annoyance; hates him but relationship is complicated)",
+        "Patrick Star (considerable dislike; finds him stupid and annoying)",
+        "Mr. Krabs (hates him; little tolerance for his greed and cheapness)",
+        "Squilliam Fancyson (arch-rival from high school; jealous of his success)",
+        "Plankton (usually dislike each other; occasional temporary alliances)"
+      ],
+      "Neutral Relationships": [
+        "Gary the Snail (complicated; Gary thinks Squidward is a jerk; Squidward occasionally cares about Gary)",
+        "Sandy Cheeks (rarely interact; no major problems but Sandy sometimes finds him intolerable)",
+        "Pearl (longtime babysitter and caretaker)",
+        "Jeff Tentacles (father; raised him right and loved him)",
+        "Mrs. Tentacles (mother)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To achieve fame and recognition as a wealthy celebrity artist with adoring fans; to have peace and quiet away from SpongeBob and Patrick; to be seen as an intellectual and cultured individual",
+    "Morality": "Hypocritical; blames society for his failures while failing to accept his own shortcomings; can be mean-spirited and sadistic but shows remorse when realizing he's caused harm; occasionally displays a caring heart and helps others",
+    "Worldview": "Views the world in a negative light; sees himself as misunderstood and unappreciated; blames society for his failures; considers most people uncivilized morons; believes he has cultivated taste and is intellectually superior; cynical and pessimistic about life"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Misery, frustration, anger, pessimism, apathy, jealousy, embarrassment",
+      "Ability to regulate emotions": "Poor; frequently loses temper; prone to apoplectic outbursts; experiences extreme mood swings when electrocuted or injured; depression and suicidal ideation",
+      "Way of expressing emotions": "Sarcasm, complaints, angry outbursts, nasal sighs; nose deflates/inflates when laughing; head turns red when apoplectic; occasionally admits feelings in rare vulnerable moments"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Skilled driver (can operate bikes, boats, cars, tractors); well-educated with worldly knowledge and historical awareness; capable of playing clarinet beautifully when he puts in effort (first chair in Bikini Bottom Orchestra); artistic ability in sculpting, painting, and building when motivated",
+      "Education": "Attended Bikini Bottom School, high school, and community college; attended Mrs. Puff's Boating School; well-educated with significant worldly and historical knowledge"
+    }
+  }
+}

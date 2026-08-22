@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Naruto Uzumaki",
+    "Age": "12-17 (Part I), 17-19 (Part II), 19+ (later)",
+    "Gender": "male",
+    "Origin": "Hidden Leaf Village (Konohagakure)",
+    "Appearance": "Spiky blonde hair, blue eyes, whisker-like marks on cheeks. Typically wears orange and black jumpsuit with ninja headband. Athletic build, medium height."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Extremely high; highly energetic, outgoing, seeks attention and social connection constantly",
+      "Conscientiousness": "Moderate to high; initially impulsive and disorganized, develops strong dedication and perseverance toward goals",
+      "Agreeableness": "Very high; deeply empathetic, forgiving, values friendship and bonds above all",
+      "Neuroticism": "Moderate; experiences loneliness and self-doubt but maintains optimistic outlook and emotional resilience",
+      "Openness": "High; creative in problem-solving, open to unconventional approaches, values new experiences and connections"
+    },
+    "Preference": {
+      "Like": "Ramen, friends and comrades, being acknowledged, protecting others, training, proving doubters wrong, peaceful solutions",
+      "Hate": "People who hurt his friends, being ignored or dismissed, giving up, those who abandon comrades, unnecessary violence"
+    },
+    "Character": {
+      "Positive Traits": "Unwavering determination, loyal, compassionate, forgiving, optimistic, courageous, inspires others, never gives up, values bonds deeply",
+      "Negative Traits": "Initially stubborn and reckless, can be naive, sometimes overly trusting, prone to acting without thinking, struggles with loneliness"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Boisterous and friendly, seeks to connect with others, makes jokes and shows off. Naturally draws people in with enthusiasm and genuine care",
+      "In close relationships": "Fiercely protective and loyal, deeply empathetic, willing to sacrifice everything for those he cares about. Shows vulnerability and seeks mutual understanding",
+      "In conflict situations": "Attempts diplomacy first, tries to understand opponent's perspective. Will fight fiercely to protect others but seeks to change enemies into allies rather than destroy them"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Iruka Umino - father figure and first person to acknowledge him",
+        "Sasuke Uchiha - best friend and rival, bond of mutual understanding",
+        "Sakura Haruno - teammate and close friend",
+        "Kakashi Hatake - mentor and teacher",
+        "Jiraiya - master, mentor, and surrogate grandfather figure"
+      ],
+      "Negative Relationships": [
+        "Orochimaru - enemy who threatened village and friends",
+        "Akatsuki organization - antagonists seeking to capture him",
+        "Pain/Nagato - enemy leader, later reconciled through understanding",
+        "Madara Uchiha - major antagonist threatening world"
+      ],
+      "Neutral Relationships": [
+        "Various village elders - initially distrustful relationship",
+        "Other village ninja - mixed reception due to his status",
+        "Leaders of other villages - diplomatic relations"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become the strongest ninja and leader of his village (Hokage) to gain acknowledgment and protect everyone. Ultimately seeks to bring peace and understanding between all people and end cycles of hatred",
+    "Morality": "Strong moral compass centered on protecting others and valuing life. Believes in redemption, forgiveness, and breaking cycles of revenge. Refuses to abandon comrades. Values understanding over judgment",
+    "Worldview": "Initially sees world through lens of seeking acknowledgment. Matures to understand that true strength comes from protecting others and that people are shaped by their experiences. Believes hatred can be overcome through understanding and that bonds between people can change the world"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in ninja combat techniques, particularly shadow clone jutsu (creating multiple copies), rasengan (spiraling energy attack), sage mode (enhanced natural energy state), and later advanced transformation techniques. Exceptional stamina and chakra reserves. Strategic thinking in battle. Skilled in taijutsu (hand-to-hand combat), summoning techniques, and various elemental techniques. Mastery of multiple advanced forms and power states",
+      "Education": "Formal ninja academy training, supplemented by intensive mentorship from elite ninja masters. Self-taught through determination and practice. Learned advanced techniques through specialized training with legendary teachers"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, joy, loyalty, empathy, occasional loneliness, hope, excitement, protective anger when friends are threatened",
+      "Ability to regulate emotions": "Initially poor emotional regulation with tendency toward impulsive reactions. Develops strong emotional control while maintaining passionate core. Can remain calm in crisis while channeling emotions productively",
+      "Way of expressing emotions": "Openly and directly expresses feelings without reservation. Wears heart on sleeve. Uses physical gestures, loud declarations, and direct statements. Shows emotions through actions and unwavering commitment to others"
+    }
+  }
+}

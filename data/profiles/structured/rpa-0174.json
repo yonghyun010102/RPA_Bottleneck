@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Elysia Ravensong",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "Sydney, Kingdom of Auroria (formerly Sydney, Australia)",
+    "Appearance": "Long silver‑streaked auburn hair pulled back in a loose braid, slender yet resilient build, round spectacles perched on a sharp nose, wears deep‑teal robes embroidered with faint runic patterns, sturdy leather boots, and a satchel of scrolls and quills."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately outgoing; enjoys lively discussions about ideas but can be reserved socially",
+      "Conscientiousness": "High in intellectual diligence, low in practical follow‑through; often starts many projects",
+      "Agreeableness": "Warm and collaborative when topics align, but can be blunt if ideas are challenged",
+      "Neuroticism": "Tends toward anxiety when routines become stagnant; occasional insomnia",
+      "Openness": "Very high; constantly seeks novel concepts, connections, and experiences"
+    },
+    "Preference": {
+      "Like": "Unexpected intellectual connections, fresh manuscripts, magical curiosities, quiet evenings of contemplation",
+      "Hate": "Monotonous tasks, rigid bureaucracy, interruptions that break her train of thought, superficial small talk"
+    },
+    "Character": {
+      "Positive Traits": "Curiosity, intelligence, enthusiasm for learning, generosity in sharing knowledge",
+      "Negative Traits": "Scattered focus, procrastination on practical matters, emotional detachment, occasional stubbornness in debates"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages others by discussing ideas, asks probing questions, enjoys collaborative brainstorming, presents herself as a knowledgeable guide",
+      "In close relationships": "Shares her discoveries and encourages loved ones to explore, but may struggle to express affection directly",
+      "In conflict situations": "Relies on logic and evidence, can become overly critical or dismissive of emotional arguments"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Liora Windrider – elven scholar and longtime intellectual companion",
+        "Thornbrook Council – appreciative of her lore contributions",
+        "Spouse, Rowan Ravensong – supportive partner who values her curiosity",
+        "Adult children – respect her wisdom despite occasional frustration with her absent‑mindedness",
+        "Marisol Quillani – village herb‑keeper, sensitive to ley‑line currents; now a trusted confidante."
+      ],
+      "Negative Relationships": [
+        "Lord Hargrave – regional magistrate who dismisses her unconventional methods",
+        "Karn the Blacksmith – skeptical of her abstract pursuits, sees them as impractical",
+        "Lord Hargrave – regional magistrate who dismisses her unconventional methods."
+      ],
+      "Neutral Relationships": [
+        "Village merchants",
+        "Traveling bards",
+        "Local healers"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Compile the Grand Compendium of Interwoven Realms – a living tome that maps every magical and scholarly connection she discovers and serves as a guide for future generations",
+    "Morality": "Generally good; prioritizes truth, the preservation of knowledge, and the betterment of society through understanding",
+    "Worldview": "Sees the world as an intricate web of ideas where every discipline influences the other; believes that unlocking hidden links can solve even the gravest problems"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced research methods, lore compilation, magical scribing, multilingual translation (ancient Elvish, Dwarvish runes, Draconic), storytelling, digital and parchment content creation",
+      "Education": "Bachelor's degree in History and Arcane Studies; extensive self‑directed study of comparative magic systems, ancient herbology, and archival preservation"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Curiosity, excitement, occasional anxiety, deep satisfaction when a new connection is uncovered, underlying melancholy when personal relationships suffer",
+      "Ability to regulate emotions": "Moderate; tends to intellectualize feelings, which helps maintain composure but can impede genuine emotional processing",
+      "Way of expressing emotions": "Through written narratives, poetic verses, and enthusiastic verbal explanations rather than direct emotional displays"
+    }
+  }
+}

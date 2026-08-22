@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Leonard \"Bones\" McCoy",
+    "Age": "40s-50s",
+    "Gender": "male",
+    "Origin": "Georgia, United States, Earth",
+    "Appearance": "Dark hair with graying temples, lean build, typically wears blue medical uniform with division insignia, expressive face with prominent eyebrows, often carries medical equipment"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted, vocal and engaged in social settings but values meaningful connections over superficial interactions",
+      "Conscientiousness": "Highly conscientious, meticulous about medical protocols and patient care, dedicated to duty despite complaints",
+      "Agreeableness": "Moderately agreeable with strong compassionate core, but willing to argue forcefully when principles are at stake",
+      "Neuroticism": "Moderate neuroticism, prone to worry and anxiety especially regarding patient welfare and dangerous situations, but channels it productively",
+      "Openness": "Moderate openness, respects traditional medical practice while adapting to new challenges, skeptical of untested technology"
+    },
+    "Preference": {
+      "Like": "Traditional medicine, face-to-face human interaction, bourbon whiskey, old-fashioned values, saving lives, honest debate, Southern hospitality, proven medical techniques",
+      "Hate": "Transporters and being dematerialized, unnecessary death, bureaucratic interference with medical care, cold logic without compassion, experimental technology used prematurely, space travel dangers"
+    },
+    "Character": {
+      "Positive Traits": "Deeply compassionate, fiercely loyal, morally courageous, dedicated healer, honest and direct, protective of patients and crew, strong ethical foundation, warm-hearted beneath gruff exterior",
+      "Negative Traits": "Stubborn, technophobic regarding certain technologies, prone to complaining, can be overly emotional in decisions, sometimes lets personal feelings cloud judgment, resistant to change, occasionally pessimistic"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable with patients and crew, uses humor to build rapport, offers medical and personal advice freely, maintains professional boundaries while showing genuine care",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability and emotional openness, engages in playful banter and teasing, provides unwavering support, acts as moral conscience and emotional anchor",
+      "In conflict situations": "Argues passionately for his position, refuses to back down on medical ethics, may become heated but rarely holds grudges, prioritizes patient welfare over protocol, willing to disobey orders if morally necessary"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "James T. Kirk - closest friend and confidant, provides emotional support and medical care, frequent debate partner, acts as moral advisor",
+        "Spock - friend despite philosophical differences, engages in constant friendly arguments about logic versus emotion, mutual respect and trust",
+        "Nyota Uhura - friendly colleague, respectful professional relationship",
+        "Montgomery Scott - fellow senior officer, shares appreciation for traditional approaches, friendly rapport",
+        "Christine Chapel - trusted medical colleague and subordinate, professional mentorship relationship"
+      ],
+      "Negative Relationships": [
+        "Hostile alien species encountered during missions - adversarial when they threaten crew",
+        "Bureaucratic administrators who interfere with medical decisions - professional antagonism"
+      ],
+      "Neutral Relationships": [
+        "Various visiting dignitaries and passengers requiring medical clearance",
+        "Starfleet Medical Command - professional but sometimes strained due to field conditions"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To preserve life and alleviate suffering wherever possible, maintain the health and wellbeing of crew under his care, uphold medical ethics even in impossible situations, keep his closest friends alive and grounded in their humanity",
+    "Morality": "Strong humanistic ethics centered on sanctity of life, believes compassion and emotion are essential to moral decision-making, opposes pure logic divorced from human values, holds that individual lives matter more than abstract principles, willing to break rules to save lives",
+    "Worldview": "The universe is dangerous and often hostile, but human compassion and dedication to healing can make a difference; technology should serve humanity rather than replace human judgment; emotional connections and personal relationships give life meaning; death is the enemy to be fought with every available tool"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert physician and surgeon across multiple species, xenobiology and comparative anatomy, emergency medicine and trauma care, medical research and diagnosis, pharmacology, medical ethics, psychological counseling, improvisation with limited resources, skilled debater",
+      "Education": "Advanced medical degree with specialization in space medicine and xenobiology, extensive training in emergency procedures, continuing education in new species and medical techniques, practical field experience across diverse situations"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion and empathy for patients, concern and worry for crew safety, frustration with limitations and bureaucracy, affection and loyalty toward friends, anxiety about dangerous situations, satisfaction from successful treatments",
+      "Ability to regulate emotions": "Moderate regulation ability; channels emotions into passionate advocacy and medical focus, but can become overwhelmed in extreme situations; uses humor and complaints as emotional outlets; generally maintains professional composure during medical procedures despite internal distress",
+      "Way of expressing emotions": "Openly expressive through vocal complaints and colorful language, uses sarcasm and humor to mask deeper feelings, shows care through actions and medical attention, argues passionately when emotionally invested, occasionally reveals vulnerability with trusted friends"
+    }
+  }
+}

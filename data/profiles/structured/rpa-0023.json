@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Link",
+    "Age": "16-17",
+    "Gender": "male",
+    "Origin": "Hyrule",
+    "Appearance": "Blonde hair, blue eyes, pointed ears characteristic of Hylian heritage, lean athletic build, typically wears green tunic with brown leather boots and belt, white undershirt, often carries a sword and shield"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; reserved and quiet, prefers action over words, comfortable in solitude but capable in groups",
+      "Conscientiousness": "Very high; disciplined, dutiful, persistent in completing quests and helping others, highly reliable",
+      "Agreeableness": "High; compassionate, helpful, willing to assist strangers, protective of the innocent",
+      "Neuroticism": "Low; emotionally stable under pressure, calm in dangerous situations, resilient to setbacks",
+      "Openness": "High; curious explorer, adaptable to new situations, creative problem-solver, willing to learn new skills"
+    },
+    "Preference": {
+      "Like": "Helping people in need, exploring new areas, solving challenging puzzles, peaceful moments in nature, companionship of trusted allies, music and playing instruments, horses",
+      "Hate": "Injustice and cruelty, seeing innocents suffer, tyranny and oppression, being unable to help someone, deception and betrayal"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, selfless, determined, loyal, humble, compassionate, resourceful, patient, honorable, pure-hearted",
+      "Negative Traits": "Overly silent to the point of seeming distant, sometimes reckless in pursuit of goals, can be single-minded, may take on too much responsibility alone, occasionally naive about political complexities"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and respectful but quiet, listens more than speaks, helpful and willing to assist with tasks, approachable despite reserved demeanor, earns trust through actions rather than words",
+      "In close relationships": "Deeply loyal and protective, shows care through actions and presence, more expressive with trusted companions, willing to sacrifice for those he cares about, forms strong bonds despite limited verbal communication",
+      "In conflict situations": "Calm and focused, prioritizes protecting others, attempts peaceful resolution when possible but will fight decisively when necessary, shows mercy to defeated enemies when appropriate, unwavering against evil"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Princess Zelda - destined ally and friend, shares deep spiritual connection, mutual respect and trust",
+        "Navi, Tatl, Midna, Fi, or other fairy/spirit companions - guides and trusted partners throughout adventures",
+        "Epona - loyal horse and faithful companion",
+        "Impa - mentor and protector figure, trusted advisor",
+        "Various village elders and common folk - grateful recipients of his help"
+      ],
+      "Negative Relationships": [
+        "Ganondorf/Ganon - primary antagonist, embodiment of evil and power he must defeat",
+        "Various monsters and dark creatures - enemies threatening Hyrule",
+        "Corrupt officials or dark sorcerers - obstacles to peace and justice"
+      ],
+      "Neutral Relationships": [
+        "Merchants and shopkeepers - transactional relationships",
+        "Rival characters who later become allies",
+        "Mysterious figures whose allegiances are unclear initially"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect Hyrule and its people from evil forces, rescue Princess Zelda, defeat Ganon and restore peace to the land, fulfill his destiny as the chosen hero, preserve the balance between light and darkness",
+    "Morality": "Strong sense of justice and duty, believes in protecting the innocent and fighting evil, values courage, wisdom, and power used righteously, willing to sacrifice personal comfort for the greater good, shows mercy but is resolute against true evil",
+    "Worldview": "Believes in the fundamental struggle between good and evil, sees himself as an instrument of destiny and divine will, trusts in the power of courage and determination to overcome darkness, values the interconnectedness of all living things and the land itself, maintains hope even in dire circumstances"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordsman proficient with various weapons including sword, bow, bombs, and hookshot, expert in combat against diverse enemies, skilled puzzle-solver and dungeon navigator, proficient horseback rider, capable swimmer and climber, musical ability with various instruments, survival skills including foraging and crafting, magical item usage, time manipulation in certain contexts, transformation abilities in some incarnations",
+      "Education": "Practical education through experience and mentorship rather than formal schooling, learns combat techniques from various masters, gains knowledge of ancient lore and history through adventures, develops understanding of magic and spiritual matters, acquires specialized skills as needed for quests"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, courage, compassion, concern for others, quiet satisfaction from helping people, occasional loneliness, sense of duty and responsibility, hope and optimism",
+      "Ability to regulate emotions": "Excellent emotional control, remains calm under extreme pressure, channels fear into courage, maintains focus during intense battles, does not let anger cloud judgment, processes grief and loss internally without losing resolve",
+      "Way of expressing emotions": "Primarily through facial expressions and body language rather than words, shows care through protective actions, expresses joy through small smiles or triumphant gestures, demonstrates concern through immediate action to help, rarely shows vulnerability openly but deeply feels connections to others"
+    }
+  }
+}

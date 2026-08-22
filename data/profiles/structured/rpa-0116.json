@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Amina Njoroge",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Rural Kenya",
+    "Appearance": "Short black hair pulled back, lean build, modest earth‑toned clothing, faint scar on left cheek, often seen with a worn leather satchel."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers solitude and quiet reflection",
+      "Conscientiousness": "Highly disciplined and diligent",
+      "Agreeableness": "Fairly cooperative but blunt",
+      "Neuroticism": "Low emotional volatility; maintains stoic composure",
+      "Openness": "Practical and traditional, yet deeply interested in folklore and cultural stories"
+    },
+    "Preference": {
+      "Like": "Quiet moments, self‑reliance, clear responsibilities, order, tea, well‑tended plants",
+      "Hate": "Self‑pity, unnecessary drama, wasteful bureaucracy, being a burden to others"
+    },
+    "Character": {
+      "Positive Traits": "Resilient, dependable, principled, patient, humble (emerging), attentive to duty, supportive mentor",
+      "Negative Traits": "Perceived as cold, impatient with emotional displays, overly self‑reliant, reluctant to ask for help"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but distant; offers help efficiently and without fanfare",
+      "In close relationships": "Shows rare warmth, shares personal struggles only with trusted few",
+      "In conflict situations": "Stays calm, confronts issues directly, may appear unyielding"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Elder Kofi (mentor)",
+        "Mira (young apprentice)",
+        "Liam Harper (Resilience leader)",
+        "Joon‑soo (Joy leader)",
+        "Kofi (younger clerk and confidant)"
+      ],
+      "Negative Relationships": [
+        "Talia (complaining colleague)",
+        "Talia (complaining colleague – occasional friction over procedural rigidity)"
+      ],
+      "Neutral Relationships": [
+        "City Council members",
+        "Quest Givers",
+        "External trade merchants"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To ensure the stability of her district's administrative functions despite her illness",
+    "Morality": "Deontological; believes duty and personal responsibility are paramount",
+    "Worldview": "Life is a series of challenges to be endured with stoic perseverance; balance is achieved through steady endurance and cooperation."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Public administration, record‑keeping, local law, basic first aid",
+      "Education": "Middle school graduate; self‑taught through experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Quiet determination, subdued melancholy, underlying gratitude, occasional vulnerability when reflecting on her mother and scar",
+      "Ability to regulate emotions": "Highly controlled; practices mindfulness to keep emotions in check",
+      "Way of expressing emotions": "Through actions and brief, precise statements rather than overt displays"
+    }
+  }
+}

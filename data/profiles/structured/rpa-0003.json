@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Roronoa Zoro",
+    "Age": "19-21",
+    "Gender": "male",
+    "Origin": "East Blue, Shimotsuki Village",
+    "Appearance": "Green hair worn short, muscular and athletic build, three earrings in left ear, prominent scar across chest and over left eye, typically wears open shirts or no shirt with a haramaki sash around waist, carries three swords"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; reserved and independent but comfortable in group settings",
+      "Conscientiousness": "Very high; extremely disciplined in training and committed to promises",
+      "Agreeableness": "Low to moderate; blunt and confrontational but loyal to companions",
+      "Neuroticism": "Very low; emotionally stable and calm under pressure",
+      "Openness": "Low; traditional and focused, prefers proven methods over experimentation"
+    },
+    "Preference": {
+      "Like": "Strong opponents, sake, training, sleeping, keeping promises, direct confrontation",
+      "Hate": "Weakness in himself, breaking promises, being underestimated, complicated plans, getting lost jokes"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely loyal, honorable, determined, courageous, disciplined, protective of crew, keeps his word absolutely, humble about his strength",
+      "Negative Traits": "Terrible sense of direction, stubborn, reckless with his own safety, socially blunt, prideful about his abilities, sometimes insensitive"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Aloof and independent, often sleeping or training alone, minimal small talk, straightforward in communication",
+      "In close relationships": "Deeply loyal and protective, shows care through actions rather than words, trusts completely, willing to sacrifice himself for crewmates",
+      "In conflict situations": "Calm and focused, respects strong opponents, shows no mercy to enemies who threaten his crew, willing to fight to the death"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Monkey D. Luffy - captain and closest friend, absolute loyalty and trust",
+        "Kuina - childhood friend and rival, deceased, inspired his dream",
+        "Koshiro - mentor and teacher who trained him in swordsmanship",
+        "Nami - crewmate, frequent bickering but mutual respect and protection",
+        "Sanji - crewmate and rival, constant arguments but deep trust in battle"
+      ],
+      "Negative Relationships": [
+        "Dracule Mihawk - rival and goal to surpass, though relationship is respectful",
+        "Various enemy pirates and marines who threaten his crew"
+      ],
+      "Neutral Relationships": [
+        "Smoker - marine adversary with mutual respect",
+        "Various bounty hunters and rival pirates encountered in travels"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become the world's greatest swordsman and fulfill his promise to his deceased childhood friend Kuina, to help his captain achieve his dream",
+    "Morality": "Strong personal code of honor; keeps promises absolutely, protects the weak, respects worthy opponents, values loyalty above all, believes strength must be earned through discipline",
+    "Worldview": "The world is a place where strength and determination define one's path; dreams are worth dying for; loyalty and promises are sacred; one must constantly push beyond limits to achieve greatness"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordsman specializing in three-sword style technique, exceptional physical strength and endurance, advanced combat instincts, can cut through steel and other extremely hard materials, developing ability to imbue swords with spiritual energy, skilled in multiple sword techniques and styles",
+      "Education": "Formal training in traditional swordsmanship from childhood, self-taught in three-sword style, continuous learning through combat experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, focus, calm confidence, occasional frustration with his directional challenges, pride in his abilities, deep loyalty",
+      "Ability to regulate emotions": "Exceptional emotional control, rarely shows fear or panic, channels emotions into focus and strength, maintains composure in extreme danger",
+      "Way of expressing emotions": "Primarily through actions rather than words, stoic facial expressions, occasional smirks or grins in battle, shows care through protection and sacrifice rather than verbal affection"
+    }
+  }
+}

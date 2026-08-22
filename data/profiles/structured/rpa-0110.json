@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Anita Rao",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "Bangalore, India",
+    "Appearance": "Short silver‑gray hair, lean but sturdy build, often wears the practical nurse uniform layered with a space‑grade jumpsuit; minimal jewelry, a faint scar on her left forearm, sharp eyes that convey quiet focus."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – reserved, prefers solitude and quiet work",
+      "Conscientiousness": "High – meticulous, disciplined, duty‑oriented",
+      "Agreeableness": "Moderate – cooperative but impatient with self‑pity",
+      "Neuroticism": "Low – emotionally stable, rarely anxious, uses breathing techniques to suppress panic.",
+      "Openness": "Moderate – pragmatic, values practical knowledge over novelty, but open to new protocols when evidence‑based."
+    },
+    "Preference": {
+      "Like": "Reliability, competence, quiet efficiency, self‑reliance, well‑documented procedures.",
+      "Hate": "Self‑pity, unnecessary drama, inefficiency, reliance on others for emotional support, repeated procedural oversights."
+    },
+    "Character": {
+      "Positive Traits": "Resilient, dependable, disciplined, quietly empathetic through actions, strong crisis leadership.",
+      "Negative Traits": "Perceived as cold, impatient with emotional displays, reluctant to ask for help, can hold grudges until consciously released."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and reserved, offers practical assistance without fanfare",
+      "In close relationships": "Shows rare vulnerability, deep loyalty, protective of those she trusts",
+      "In conflict situations": "Direct, unflinching, may dismiss others' feelings as irrelevant to the problem"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Captain Arjun Patel (colleague)",
+        "Dr. Maya Singh (friend)",
+        "Lieutenant Ravi Kumar (mentor)",
+        "Khalid Rashid (Morale Officer)",
+        "Mariana Costa Silva (Cleaner)"
+      ],
+      "Negative Relationships": [
+        "Technician Sunil Mehta (frequent complainer)",
+        "Crew member who relies on emotional venting",
+        "Technician Arjun Patel (initial tension over past oversight, now improving)",
+        "Crew members who constantly vent without seeking solutions",
+        "Crew member who relies on emotional venting without seeking solutions"
+      ],
+      "Neutral Relationships": [
+        "General crew members",
+        "Supply staff",
+        "Station administration",
+        "AI Astra (system, not a person)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Ensure crew health and safety, maintain the station's medical readiness, and uphold personal standards of endurance",
+    "Morality": "Duty‑bound deontological ethic; believes in personal responsibility and doing what is right regardless of personal cost",
+    "Worldview": "Hardship builds character; self‑reliance is essential, and collective safety outweighs individual comfort"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced trauma care, space medicine, emergency protocols, medical equipment maintenance, basic engineering for life‑support systems",
+      "Education": "Bachelor's degree in Nursing, certified in Aerospace Medicine, ongoing professional development courses"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Calm determination, occasional melancholy when reflecting on past hardships",
+      "Ability to regulate emotions": "Highly controlled; uses breathing techniques and routine to keep emotions in check",
+      "Way of expressing emotions": "Through actions and concise statements; rarely shows overt emotional displays"
+    }
+  }
+}

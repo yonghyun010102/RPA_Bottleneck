@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Anakin Skywalker / Darth Vader",
+    "Age": "Born 41 BBY, died 4 ABY (aged approximately 45 years)",
+    "Gender": "male",
+    "Origin": "Tatooine (Outer Rim Territories)",
+    "Appearance": "As Anakin: blond hair, blue eyes, light skin; grew to 1.88 meters tall. As Vader: encased in black life-support armor, 2.03 meters tall in armor, 120 kg; scarred, pale skin beneath mask; yellow/red eyes when using dark side"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; charismatic leader, formed close bonds with troops and friends, but also capable of solitude and introspection",
+      "Conscientiousness": "Mixed; highly skilled and dedicated to missions, but impulsive, reckless, and prone to disobeying orders when emotionally driven",
+      "Agreeableness": "Low to moderate; deeply loyal and protective of loved ones, but ruthless, merciless, and willing to kill without hesitation as Vader",
+      "Neuroticism": "Very high; plagued by fear of loss, anger, guilt, despair, and emotional instability throughout life; struggled to regulate emotions",
+      "Openness": "High; exceptionally talented in mechanics, piloting, and Force abilities; creative problem-solver and innovator"
+    },
+    "Preference": {
+      "Like": "Flying, his mother Shmi, Padmé Amidala, his children (once discovered), order and justice (in his view), his friends and troops",
+      "Hate": "Slavery and slavers, Tusken Raiders (for killing his mother), the Jedi Council (grew to resent), loss and helplessness, his own weakness and past self (as Vader)"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, selfless, protective, talented, determined, kind (as child and Jedi), loving father (ultimately), heroic (when redeemed)",
+      "Negative Traits": "Arrogant, impulsive, reckless, jealous, possessive, prone to anger, fearful, unable to let go, disobedient; as Vader: ruthless, merciless, cruel, vengeful, self-hating, isolated"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "As Anakin: friendly, loyal, protective of friends, willing to help others, forms close bonds; as Vader: distant, intimidating, inspires fear, maintains authority through terror",
+      "In close relationships": "Deeply devoted and protective, sometimes to a fault; prone to jealousy and possessiveness (especially with Padmé); struggles with attachment despite Jedi teachings; as Vader, isolated and lonely, but retained capacity for love (toward Luke)",
+      "In conflict situations": "Aggressive, relentless, refuses to retreat; uses overwhelming force; willing to kill without hesitation; as Vader, utterly ruthless and merciless, employs torture and terror tactics"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Shmi Skywalker (mother, deeply loved)",
+        "Padmé Amidala (wife, deeply loved, secret marriage)",
+        "Obi-Wan Kenobi (Jedi Master, considered him like a brother/father, later enemy as Vader, reconciled in spirit)",
+        "Ahsoka Tano (Padawan, close bond, considered her like a sister)",
+        "Qui-Gon Jinn (informal Jedi Master, believed in him)"
+      ],
+      "Negative Relationships": [
+        "Darth Sidious/Emperor Palpatine (Sith Master, manipulated and controlled him, ultimately betrayed and killed)",
+        "Count Dooku (enemy, killed him)",
+        "General Grievous (enemy)",
+        "Asajj Ventress (enemy)",
+        "Tusken Raiders (hated for killing his mother, slaughtered entire village)"
+      ],
+      "Neutral Relationships": [
+        "Bail Organa (senator, ally during Clone Wars)",
+        "Jar Jar Binks (acquaintance)",
+        "Various Jedi Masters and Padawans",
+        "Clone troopers of 501st Legion (commanded, respected)",
+        "Stormtroopers (as Vader, commanded, respected by rank and file)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "As Anakin: become a Jedi, free his mother, protect loved ones, bring peace and order to galaxy, save Padmé from death; as Vader: serve the Emperor, establish order, find and turn Luke to dark side, eventually overthrow Emperor (briefly); ultimately redeemed to save his son and destroy the Sith",
+    "Morality": "As Anakin: believed in helping others, justice, and protecting the innocent, but willing to bend rules; as Vader: ruthless, believed in order through strength and fear, saw violence as necessary, but retained capacity for redemption through love",
+    "Worldview": "Believed in justice and order; as Jedi, committed to protecting the innocent and serving the Republic, though increasingly disillusioned with Jedi Council; as Vader, believed order could only be achieved through strength and fear, saw violence as necessary tool, viewed galaxy as needing absolute control under Empire; ultimately redeemed by love and sacrifice"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Fear (of loss), anger, guilt, love, loyalty, loneliness (especially as Vader), despair, rage",
+      "Ability to regulate emotions": "Very poor; struggled throughout life to control emotions, especially anger and fear; Jedi training helped but never fully succeeded; as Vader, channeled pain and anger into power but remained emotionally conflicted",
+      "Way of expressing emotions": "Openly passionate as Anakin, sometimes impulsively; as Vader, suppressed emotions beneath cold exterior but expressed through violence and cruelty; occasional moments of vulnerability (with Luke)"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional pilot ('best star pilot in the galaxy'); master mechanic and engineer (built C-3PO and podracer as child); highly skilled lightsaber duelist (Form V Djem So/Shien, Form IV acrobatics, Jar'Kai); powerful Force abilities including telekinesis, precognition, Force choke, mind probe, Force barrier, animal control; strategic military commander",
+      "Education": "Trained as Jedi from age 9; learned from Qui-Gon Jinn (informally), Obi-Wan Kenobi (primary master), Yoda, and other Jedi Masters; as Vader, trained by Darth Sidious in Sith ways"
+    }
+  }
+}

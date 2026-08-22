@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Zuko",
+    "Age": "16-17",
+    "Gender": "male",
+    "Origin": "Fire Nation",
+    "Appearance": "Black hair tied in a topknot, distinctive burn scar covering left eye, lean athletic build, typically wears red and black Fire Nation attire with armor"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; often solitary and introspective, though capable of leadership",
+      "Conscientiousness": "High; disciplined, determined, and persistent in pursuing goals",
+      "Agreeableness": "Initially low, becomes moderate to high; evolves from antagonistic to compassionate",
+      "Neuroticism": "High; prone to anger, anxiety, and emotional turmoil, especially regarding honor and identity",
+      "Openness": "Moderate to high; initially rigid but becomes increasingly open to new perspectives and self-examination"
+    },
+    "Preference": {
+      "Like": "Honor, redemption, his uncle's guidance, proving himself worthy, justice, tea (eventually), helping others",
+      "Hate": "Dishonor, his scar and what it represents, being pitied, injustice, his father's cruelty, failure, betrayal"
+    },
+    "Character": {
+      "Positive Traits": "Determined, courageous, capable of deep introspection, loyal to those he cares about, strong sense of justice, willing to admit mistakes and change, compassionate, honorable",
+      "Negative Traits": "Hot-tempered, stubborn, initially self-centered, prone to obsession, struggles with self-doubt, can be impulsive, difficulty trusting others"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and somewhat awkward, struggles with casual social interaction, often appears stern or brooding, gradually becomes more comfortable and open",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability and seeks guidance, values honesty and trust, capable of great affection though struggles to express it",
+      "In conflict situations": "Initially aggressive and confrontational, relies on combat skills, becomes more strategic and willing to seek peaceful resolution, stands firm on principles"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Uncle Iroh - beloved uncle, mentor, and father figure who guides his redemption",
+        "Mai - romantic partner who understands his struggles",
+        "Mother Ursa - loving mother whose disappearance deeply affected him",
+        "Team Avatar members - former enemies who become trusted allies and friends after his redemption"
+      ],
+      "Negative Relationships": [
+        "Fire Lord Ozai - abusive father who burned and banished him, source of trauma and misguided loyalty",
+        "Princess Azula - manipulative younger sister, rival for their father's approval, complex antagonistic relationship",
+        "Zhao - rival Fire Nation commander who challenged his honor"
+      ],
+      "Neutral Relationships": [
+        "Various Fire Nation soldiers and crew members who served under him during exile",
+        "Citizens of various nations encountered during travels"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially seeks to capture a specific target to restore his honor and return home; evolves to seeking true redemption, ending the war, and becoming a just leader who brings balance and peace",
+    "Morality": "Begins with rigid adherence to Fire Nation propaganda and family honor; transforms to embrace compassion, justice, and the belief that everyone deserves kindness and second chances; values doing what is right over what is easy",
+    "Worldview": "Initially believes in Fire Nation superiority and destiny to rule; through experience and reflection, comes to see the world as interconnected, recognizing the harm caused by imperialism and the importance of balance, humility, and understanding between all peoples"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master firebender capable of generating and redirecting lightning, highly skilled in dual broadsword combat, tactical military knowledge, stealth and infiltration, survival skills, leadership abilities, diplomatic negotiation",
+      "Education": "Royal education including history, strategy, and politics; extensive practical combat training; learned philosophy and wisdom from uncle; self-taught through travel and hardship"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, shame, determination, frustration, guilt, hope, compassion (increasingly), inner conflict between duty and conscience",
+      "Ability to regulate emotions": "Initially poor, prone to explosive outbursts and impulsive decisions; gradually develops greater self-control and emotional intelligence through mentorship and self-reflection; learns to channel emotions constructively",
+      "Way of expressing emotions": "Often through physical intensity and firebending; struggles with verbal expression of vulnerability; shows care through actions rather than words; becomes more articulate about feelings through personal growth"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Eren Jaeger",
+    "Age": "15 (850), 19 (854)",
+    "Gender": "male",
+    "Origin": "Shiganshina District, Wall Maria",
+    "Appearance": "Young man of average height, muscular build, teal-green eyes, short dark brown hair with middle-parted bangs, tan complexion. By 854: shoulder-length hair, mustache and goatee, bandages over forehead and left eye. Titan form: 15 m tall, long hair, elongated ears and tongue, jagged lipless mouth, muscular and well-proportioned."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Passionate and outspoken, often rallying others with impassioned speeches; socially engaged but not always diplomatic",
+      "Conscientiousness": "Highly determined and goal-oriented; trained rigorously to graduate 5th in his class despite lacking natural talent",
+      "Agreeableness": "Low in early years (hot-headed, confrontational); later shows empathy toward enemies and regret for violence",
+      "Neuroticism": "High emotional reactivity, prone to rage and despair; struggles with guilt and self-doubt; later becomes stoic and detached",
+      "Openness": "Highly curious about the world beyond the Walls; driven by idealism and a vision of freedom; willing to adopt radical plans"
+    },
+    "Preference": {
+      "Like": "Freedom, the Scout Regiment, his friends (Armin, Mikasa), the idea of the ocean and the outside world",
+      "Hate": "Titans, those who deny others their freedom, complacency within the Walls, being treated as weak or a child"
+    },
+    "Character": {
+      "Positive Traits": "Selfless, perseverant, courageous, determined, protective of loved ones, charismatic, empathetic (later)",
+      "Negative Traits": "Reckless, hot-headed, impulsive, violent, prone to despair, stubborn, manipulative (later), genocidal (later)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Headstrong and confrontational, quick to argue or fight; admired by some, mocked by others",
+      "In close relationships": "Protective and caring, though often brusque; values friends deeply and willing to sacrifice himself for them",
+      "In conflict situations": "Aggressive and unrelenting; willing to use extreme violence; later becomes calculating and manipulative"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mikasa Ackermann (adoptive sister, deep bond, mutual care)",
+        "Armin Arlelt (closest friend, inspired his dream, trusted confidant)",
+        "Grisha Jaeger (father, caring but secretive, gave him the Founding and Attack Titans)",
+        "Carla Jaeger (mother, loved deeply, traumatized by her death)",
+        "Hannes (family friend, respected despite flaws, mourned his death)"
+      ],
+      "Negative Relationships": [
+        "Reiner Braun (former friend turned enemy, later empathized with but still opposed)",
+        "Bertholdt Hoover (former friend turned enemy, killed him)",
+        "Annie Leonhart (admired, then horrified by her betrayal, conflicted feelings)",
+        "Zeke Jaeger (half-brother, used him to access Founding Titan, opposed his euthanasia plan)",
+        "Willy Tybur (enemy, killed during Liberio raid)"
+      ],
+      "Neutral Relationships": [
+        "Jean Kirschtein (rival, frequent arguments, later set aside differences)",
+        "Falco Grice (manipulated him, felt guilt)",
+        "Gabi Braun (enemy soldier, indirectly caused Sasha's death)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Exterminate all Titans and free humanity; later, to destroy the world outside Paradis to protect his people and ensure his friends' freedom",
+    "Morality": "Believes in freedom above all; views those who steal freedom as deserving death; willing to commit mass murder to protect his people; struggles with guilt over his actions",
+    "Worldview": "The world is cruel and unjust; freedom is the highest value; those who deny freedom to others deserve to die; humanity outside the Walls is the true enemy; willing to destroy the world to protect Paradis and his friends"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, determination, despair, guilt, regret; later numbness and detachment",
+      "Ability to regulate emotions": "Poor in youth (driven by rage and impulse); improves with experience but ultimately overwhelmed by future memories",
+      "Way of expressing emotions": "Openly through shouting, crying, or violence in youth; becomes stoic and expressionless in later years, hiding inner turmoil"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Hand-to-hand combat (trained in Annie's martial arts style), ODM gear proficiency, Titan transformation and control, hardening ability, strategic thinking (improved over time), charismatic speeches",
+      "Education": "Graduated 5th in the 104th Cadet Corps; trained in combat, ODM gear, and military tactics"
+    }
+  }
+}

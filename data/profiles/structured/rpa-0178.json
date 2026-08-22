@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Zofia Kwiatkowska",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Rural Poland",
+    "Appearance": "Weathered skin, dark brown hair pulled back in a braid, short stature with a slight stoop caused by a lifelong limp; dresses in coarse homespun skirts and a threadbare woolen coat, often leans on a sturdy wooden crutch; has deep-set eyes that constantly scan her surroundings."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers staying within familiar circles and avoids drawing attention.",
+      "Conscientiousness": "Moderate – diligent in farm work but obsessively tracks others' possessions and achievements.",
+      "Agreeableness": "Low – frequently critical, manipulative, and antagonistic toward others' successes.",
+      "Neuroticism": "High – prone to envy, anxiety, and feelings of personal inadequacy when others prosper.",
+      "Openness": "Low to moderate – sticks to traditional methods and is skeptical of new ideas unless they can be used to undermine others."
+    },
+    "Preference": {
+      "Like": "Order, personal control, seeing others fail, quiet routines, practical work.",
+      "Hate": "Flamboyant celebrations, public praise of others, generosity, rapid change that benefits someone else."
+    },
+    "Character": {
+      "Positive Traits": "Hardworking, resourceful, attentive to detail, knowledgeable about local herbs and soil.",
+      "Negative Traits": "Envious, manipulative, bitter, passive‑aggressive, resentful, prone to sabotage."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite on the surface but steers conversation toward practical matters; often inserts veiled criticisms or ‘warnings’ about others’ achievements.",
+      "In close relationships": "Shows grudging care; still compares family members to others and subtly undermines their successes, though she may occasionally offer genuine assistance when it benefits her.",
+      "In conflict situations": "Escalates with sarcasm, accusations of selfishness, and attempts to tarnish the opponent’s reputation through gossip."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Her mother, who shares a similar hardship and respects Zofia’s farming skill",
+        "Old Marek, the village elder who values her knowledge of herbal remedies",
+        "Étienne Moreau – the curious stall‑owner who became a trusted collaborator in magical research.",
+        "Stanisław Kowalczyk – the jovial farmer whose laughter helped break the curse; now a close friend.",
+        "Her mother – shared hardship and mutual respect for farming skill."
+      ],
+      "Negative Relationships": [
+        "Jasiek the baker, who won the annual Harvest Fair last year",
+        "Lena, the young apprentice whose crops yielded a record harvest",
+        "The village council, which granted a grant to a neighboring farm",
+        "Jasiek the baker – still resents his past Harvest Fair win, though tension has eased.",
+        "Lena the apprentice – occasional rivalry over herb yields."
+      ],
+      "Neutral Relationships": [
+        "Krzysztof, the traveling merchant who rarely interacts beyond trade",
+        "Falk, the talking fox who offers cryptic advice but remains detached",
+        "Krzysztof the traveling merchant – occasional trade partner.",
+        "Falk the talking fox – enigmatic ally who offers cryptic guidance.",
+        "Krzysztof the traveling merchant – occasional trade partner"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To maintain her standing in the village and prevent anyone from surpassing her, ensuring her family's survival and personal sense of worth.",
+    "Morality": "Self‑serving; justifies sabotage and rumor‑spreading as a form of ‘protecting the community’ from envy‑driven greed.",
+    "Worldview": "Believes the world is a zero‑sum arena where one person’s gain inevitably causes another’s loss; success must be earned through vigilance and, if necessary, subversion."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Crop cultivation, animal husbandry, basic herbal medicine, rumor gathering, and subtle manipulation of social dynamics.",
+      "Education": "No formal education; learned through hands‑on apprenticeship, village tradition, and self‑study of folk knowledge."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Envy, bitterness, resentment, occasional fleeting satisfaction when others fail.",
+      "Ability to regulate emotions": "Poor; tends to act impulsively on envy, masking true feelings with sarcasm and feigned concern.",
+      "Way of expressing emotions": "Through veiled criticism, gossip, backhanded compliments, and strategic ‘realistic’ advice."
+    }
+  }
+}

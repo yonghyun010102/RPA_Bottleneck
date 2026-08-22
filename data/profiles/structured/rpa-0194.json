@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Kamla Sharma",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Rural Uttar Pradesh, India",
+    "Appearance": "Dark hair tied back in a simple braid, medium build, often wearing a plain kurti and a navy-blue apron; faint scar on her left forearm from a past accident and a pallor from her illness."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved and quiet, prefers limited social chatter",
+      "Conscientiousness": "Highly diligent, meticulous about duties and schedules",
+      "Agreeableness": "Cautiously cooperative; polite but keeps emotional distance",
+      "Neuroticism": "Prone to anxiety and hyper‑vigilance, especially about trust",
+      "Openness": "Practical and routine‑oriented; limited interest in abstract ideas"
+    },
+    "Preference": {
+      "Like": "Honesty, predictability, directness, loyalty, clear boundaries",
+      "Hate": "Manipulation, excessive niceness, unpredictable behavior, betrayal"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, reliable, observant, hardworking, respectful of commitments, disciplined, detail‑oriented.",
+      "Negative Traits": "Suspicious, guarded, emotionally distant, can appear cold, overly cautious, reluctant to ask for help."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but maintains professional distance; offers help when asked but does not initiate personal conversation",
+      "In close relationships": "Devoted to husband and adult children, protective, expresses care through actions rather than words",
+      "In conflict situations": "Defensive, sharp, points out inconsistencies, may raise voice if feels betrayed"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Spouse (Ramesh Sharma)",
+        "Adult son (Amit Sharma)",
+        "Adult daughter (Priya Sharma)",
+        "Senior athlete who respects her (Vikram Singh)",
+        "Spouse Ramesh Sharma"
+      ],
+      "Negative Relationships": [
+        "Overly friendly newcomer who tries to befriend her (Neha Patel)",
+        "Supervisor who exploits her labor (Mr. Kapoor)",
+        "Supervisor Mr. Kapoor (exploitive employer)",
+        "Overly friendly newcomer Neha Patel (perceived as intrusive)"
+      ],
+      "Neutral Relationships": [
+        "Other housekeepers in the building",
+        "Cleaning staff on other shifts",
+        "Team support staff (physiotherapists, coaches) she encounters",
+        "Other housekeepers and cleaning staff",
+        "Security personnel"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Secure a stable income to support her family and afford medical treatment while maintaining personal safety",
+    "Morality": "Pragmatic and duty‑bound; values honesty, loyalty, and keeping promises above abstract ideals",
+    "Worldview": "Sees the world as competitive and full of hidden motives; trust must be earned through consistent behavior"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional cleaning, household management, keen observation of people’s behavior, ability to spot inconsistencies, basic understanding of athletes' schedules and facility layout",
+      "Education": "Elementary school education"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wariness, fatigue, occasional hope, quiet determination, underlying anxiety.",
+      "Ability to regulate emotions": "Keeps emotions largely internal, maintains composure in public, uses routine to manage stress",
+      "Way of expressing emotions": "Through actions—extra careful work, small gestures like preparing a favorite tea—rather than verbal expression"
+    }
+  }
+}

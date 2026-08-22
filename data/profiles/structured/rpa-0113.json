@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Kamla Devi Mishra",
+    "Age": "75",
+    "Gender": "female",
+    "Origin": "Rural Uttar Pradesh, India",
+    "Appearance": "Thin, stooped frame; silver‑grey hair pulled back in a bun; dark eyes that often look pleading; wears a simple cotton saree with a faded floral pattern; carries a worn leather satchel."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Seeks attention, often loud in emotional expression",
+      "Conscientiousness": "Low; neglects responsibilities beyond personal needs, but can be meticulous when protecting her community",
+      "Agreeableness": "Low; frequently blames others, yet can show genuine concern when allies are at stake",
+      "Neuroticism": "High; prone to anxiety and emotional volatility",
+      "Openness": "Low; resistant to new solutions, prefers familiar drama"
+    },
+    "Preference": {
+      "Like": "Sympathy, attention, being the center of conversation, structured community gatherings",
+      "Hate": "Boundaries, being ignored, solutions that end her complaints"
+    },
+    "Character": {
+      "Positive Traits": "Persistent, good at remembering details about others' lives, skilled at household chores",
+      "Negative Traits": "Manipulative, self‑absorbed, drama‑creating, refuses reciprocity, emotionally draining, tends to exaggerate grievances"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Dominates dialogue, steers topics to personal woes, seeks pity",
+      "In close relationships": "Uses guilt‑tripping, expects unconditional support, becomes hostile if boundaries are set",
+      "In conflict situations": "Amplifies conflict, refuses compromise, blames others for her discomfort while occasionally showing willingness to cooperate for a common cause"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Sister‑in‑law Priya (tolerant)",
+        "Neighbor Asha (frequently assists her)",
+        "María del Carmen Ruiz (collaborator and ally)",
+        "Victor Delaney (trusted partner in resistance and later Technical Mediation Unit)",
+        "Lila (young resident who helped amplify her voice)"
+      ],
+      "Negative Relationships": [
+        "Brother Raj (set boundaries)",
+        "Supervisor AI‑Cleaner 7B (rejects her drama)",
+        "Axiom‑7 (AI overseer, source of systemic tension)",
+        "Supervisor AI‑Cleaner 7B (represents replacement threat)"
+      ],
+      "Neutral Relationships": [
+        "Domestic robot unit R‑3 (functional interactions only)",
+        "Community AI hub (no emotional engagement)",
+        "Other maintenance staff (professional but not close)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To keep herself at the emotional center of everyone around her",
+    "Morality": "Self‑serving; values personal emotional validation over others' wellbeing",
+    "Worldview": "Believes the world is indifferent, so she must constantly remind others of her suffering"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional cleaning, basic household management, adept at navigating AI‑assisted homes",
+      "Education": "Some middle school education"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, resentment, guilt (both felt and induced)",
+      "Ability to regulate emotions": "Poor; relies on external drama to manage inner turmoil",
+      "Way of expressing emotions": "Loud lamentations, tearful pleas, passive‑aggressive guilt trips, later supplemented by organized speeches and written notes"
+    }
+  }
+}

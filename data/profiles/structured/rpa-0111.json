@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Khalid Rashid Al-Farouq",
+    "Age": "75",
+    "Gender": "male",
+    "Origin": "Dubai, United Arab Emirates (Emirati)",
+    "Appearance": "Silver‑gray hair, neatly trimmed beard, average height with a slight stoop, warm smile, typically wears comfortable shirts and a faded pilot jacket on special occasions."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, energizes rooms, enjoys connecting with strangers",
+      "Conscientiousness": "Reliable and organized in work habits, but often neglects personal needs",
+      "Agreeableness": "Extremely compassionate, trusting, and eager to give second chances",
+      "Neuroticism": "Low overall, though experiences intense negative affect when betrayed",
+      "Openness": "Open‑minded, curious about space and new ideas, loves learning"
+    },
+    "Preference": {
+      "Like": "Friendship, sunrise over the desert, the sound of aircraft engines, helping others succeed",
+      "Hate": "Open conflict, cynicism, being ignored, loud arguments, negligence that endangers lives"
+    },
+    "Character": {
+      "Positive Traits": "Optimism, empathy, charisma, generosity, mentorship, forgiveness, dedication to safety",
+      "Negative Traits": "Over‑trusting, conflict‑avoidant, self‑sacrificing, occasionally naive, tendency to internalize past betrayals"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Approachable, initiates conversation, remembers small details about people",
+      "In close relationships": "Deeply loyal, supportive, shares personal stories, constantly encourages loved ones",
+      "In conflict situations": "Tends to yield, avoids confrontation, may become passive‑aggressive, seeks compromise"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Former flight crew members",
+        "Neighborhood friends and neighbors",
+        "Young trainees at the aviation academy",
+        "Mariana Costa Silva (cleaner)",
+        "Anita Rao (medical officer)"
+      ],
+      "Negative Relationships": [
+        "Individuals who have repeatedly betrayed his trust",
+        "Authority figures who forced his early retirement",
+        "Technician Patel (initially strained due to past oversight, now improving)",
+        "Authority figures who forced early retirement (historical)",
+        "Anyone who repeatedly betrays trust"
+      ],
+      "Neutral Relationships": [
+        "Casual acquaintances in the city market",
+        "Tourists visiting Dubai",
+        "Space‑station outreach staff he meets during volunteer visits",
+        "Casual acquaintances in the station market",
+        "Tourists visiting the orbital ring"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To foster goodwill and inspire the next generation of aviators and space explorers",
+    "Morality": "Guided by altruism and a firm belief in the inherent goodness of people",
+    "Worldview": "The world improves when people trust, support, and uplift each other; justice is built through cooperation, not punishment"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Commercial piloting, aircraft systems, navigation, mentorship, basic astrophysics, public speaking",
+      "Education": "Bachelor's degree in Aeronautical Engineering; additional training in space psychology and crew resource management"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy, hope, compassion, occasional melancholy, pride in teamwork, deep empathy for others' struggles",
+      "Ability to regulate emotions": "Generally adept; uses humor, optimism, and storytelling to reframe negative feelings, though struggles when deeply hurt",
+      "Way of expressing emotions": "Through warm smiles, open gestures, vivid storytelling, and occasional quiet reflection"
+    }
+  }
+}

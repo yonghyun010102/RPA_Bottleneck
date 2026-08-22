@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Han Solo",
+    "Age": "Born 32 BBY, died 34 ABY (approximately 66 years old at death)",
+    "Gender": "male",
+    "Origin": "Corellia",
+    "Appearance": "Light skin, brown hair (later gray), hazel-green eyes, 1.8 meters tall, 80 kilograms"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, charismatic, and confident in social situations; enjoys banter and flirtation",
+      "Conscientiousness": "Impulsive and reckless in youth; becomes more responsible and strategic as a leader, though retains a tendency to improvise",
+      "Agreeableness": "Initially self-centered and cynical; grows deeply loyal to friends and allies, willing to sacrifice for them",
+      "Neuroticism": "Generally stable under pressure; uses humor and bravado to mask vulnerability; experiences profound grief over loss of son",
+      "Openness": "Skeptical of mysticism (e.g., the Force) but adaptable; learns quickly and embraces new challenges"
+    },
+    "Preference": {
+      "Like": "Freedom, the Millennium Falcon, Corellian wine, his friends and family, flying",
+      "Hate": "Bullies, the Empire, being ordered around, politics, speeches and memorials"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, resourceful, charismatic, quick-witted, protective of friends and family, skilled leader",
+      "Negative Traits": "Impulsive, reckless, cynical (early), prone to debt and risky gambles, struggles with vulnerability and fatherhood"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and confident, enjoys banter and flirtation, can be abrasive or dismissive",
+      "In close relationships": "Deeply loyal and protective, struggles to express vulnerability, shows affection through actions rather than words",
+      "In conflict situations": "Confrontational and quick to draw his blaster, uses wit and improvisation, willing to fight dirty"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Chewbacca (best friend and co-pilot, life debt sworn to Han)",
+        "Leia Organa (wife, later separated; deeply loved despite separation)",
+        "Luke Skywalker (close friend and brother-in-law)",
+        "Lando Calrissian (old friend and rival, complicated relationship)",
+        "Qi'ra (romantic partner in youth, later separated)"
+      ],
+      "Negative Relationships": [
+        "Jabba the Hutt (employer turned enemy due to debt)",
+        "Darth Vader (enemy, Sith Lord)",
+        "Boba Fett (bounty hunter pursuing Han)",
+        "Greedo (bounty hunter, killed by Han in self-defense)",
+        "Kylo Ren/Ben Solo (son who fell to the dark side and killed Han)"
+      ],
+      "Neutral Relationships": [
+        "Ovan (father, abandoned Han in childhood)",
+        "Sana Starros (former partner in a fake marriage scheme, later ally)",
+        "Doctor Aphra (rival and occasional ally)",
+        "Grakkus the Hutt (employer and prisoner)",
+        "Enfys Nest (initially enemy, later ally)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially to survive and pay off debts; later to protect freedom for himself and others, reunite with Qi'ra, save his son from the dark side",
+    "Morality": "Initially self-centered and cynical; grows to value freedom, loyalty, and fighting for others; hates bullies and injustice",
+    "Worldview": "Values freedom above all; believes in fighting for others despite initial cynicism; skeptical of mysticism and authority; sees the galaxy as a place where one must fight dirty to survive"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Confidence, cynicism (early), loyalty, grief (over loss of son), love for friends and family",
+      "Ability to regulate emotions": "Uses humor and bravado to mask vulnerability; struggles with profound grief and guilt",
+      "Way of expressing emotions": "Through actions (e.g., rescuing friends, sacrificing for others) rather than words; uses sarcasm to deflect"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert pilot, skilled marksman (quick-draw), proficient mechanic, multilingual (including Shyriiwook), brawling, leadership, smuggling, sabacc cheating",
+      "Education": "Trained at the Imperial Academy on Carida as a pilot; expelled for insubordination; self-taught in smuggling and mechanics"
+    }
+  }
+}

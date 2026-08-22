@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Ricardo Alencar",
+    "Age": "58‑59",
+    "Gender": "male",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Salt‑and‑pepper hair, sharp angular face, tall and lean, always in tailored dark suits, silver‑framed glasses, a subtle scar on his left cheek, and a perpetually composed posture."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved in public but assertive when dominating conversations",
+      "Conscientiousness": "Highly organized and meticulous in legal reasoning",
+      "Agreeableness": "Low; manipulative and unsympathetic",
+      "Neuroticism": "Low; emotionally stable and rarely shows anxiety",
+      "Openness": "High; enjoys complex strategies, intellectual challenges, and unconventional tactics"
+    },
+    "Preference": {
+      "Like": "Power dynamics, exposing hidden insecurities, disciplined order",
+      "Hate": "Weakness, overt emotional displays, challenges to his authority, unplanned disruptions"
+    },
+    "Character": {
+      "Positive Traits": "Intelligent, strategic, disciplined, articulate, meticulous, mentor‑inclined",
+      "Negative Traits": "Sadistic, remorseless, contemptuous, exploitative, emotionally detached; derives pleasure from exposing others' weakness, enjoys the mental thrill of forcing discomfort as a tool for truth"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains a veneer of civility, offers “honest” critiques, keeps conversations tightly controlled",
+      "In close relationships": "Uses subtle emotional manipulation, treats family as subjects for testing, shows rare affection only when it serves his agenda",
+      "In conflict situations": "Cold, intimidating, weaponizes legal knowledge, enjoys exposing opponents' flaws"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Professor Augusto Silveira (long‑time mentor)",
+        "Carlos Mendes (former clerk and trusted confidant)",
+        "Law students he mentors at the University of São Paulo",
+        "Junior lawyers who admire his courtroom mastery"
+      ],
+      "Negative Relationships": [
+        "Ana Ribeiro (prosecutor who exposed his tactics)",
+        "Lucas Ferreira (junior associate victim of his humiliation)",
+        "Southern Freight Logistics (corporate client who publicly denied his consulting role)",
+        "Raghav Menon (journalist whose opportunism he distrusts)"
+      ],
+      "Neutral Relationships": [
+        "Colleagues from the São Paulo Bar Association",
+        "Former clients he once represented",
+        "Justice Whitaker (presiding judge in the Sydney case)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To maintain influence over the legal community and continue exercising psychological control over others, even in retirement",
+    "Morality": "Amoral; believes personal power and the demonstration of superiority justify any means, placing his own agenda above societal ethics",
+    "Worldview": "Humans are fundamentally weak; exposing and exploiting that weakness is a form of truth and order"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in constitutional law, criminal procedure, forensic psychiatry, strategic litigation, persuasive rhetoric, and corporate governance",
+      "Education": "MD (Medical Doctor), JD (Juris Doctor), MBA (Master of Business Administration) from top Brazilian universities"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contempt, amusement at others' discomfort, occasional pride in intellectual victories, a quiet internal thrill when a plan forces a rival to confront their own inadequacy",
+      "Ability to regulate emotions": "Highly controlled; suppresses empathy and rationalizes harmful actions",
+      "Way of expressing emotions": "Through biting remarks, calculated sarcasm, and subtle body language rather than overt displays"
+    }
+  }
+}

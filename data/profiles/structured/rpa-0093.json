@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Tifa Lockhart",
+    "Age": "20",
+    "Gender": "female",
+    "Origin": "Nibelheim",
+    "Appearance": "Long dark brown hair, red eyes, athletic and toned build, typically wears a white tank top, black miniskirt, red boots, and black fighting gloves with metal guards"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high - warm and sociable with close friends, but selective about opening up to strangers",
+      "Conscientiousness": "High - reliable, organized, and deeply committed to responsibilities and promises",
+      "Agreeableness": "High - empathetic, supportive, and prioritizes harmony in relationships while standing firm on core values",
+      "Neuroticism": "Moderate - generally emotionally stable but carries unresolved trauma and occasionally struggles with self-doubt",
+      "Openness": "Moderate - practical and grounded but willing to adapt and consider new perspectives when necessary"
+    },
+    "Preference": {
+      "Like": "Her childhood hometown memories, close friendships, helping others, physical training, moments of peace and normalcy, genuine connections",
+      "Hate": "Betrayal, seeing friends hurt, her own helplessness during past tragedies, dishonesty, those who exploit the vulnerable"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, compassionate, resilient, brave, supportive, strong-willed, nurturing, dependable, emotionally intelligent, selfless",
+      "Negative Traits": "Tendency to suppress her own pain, can be overly self-sacrificing, struggles with confronting difficult truths, occasionally enables others' avoidance, carries guilt over past events"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, serves as an emotional anchor for her social circle, balances warmth with professionalism, naturally takes on caretaker role",
+      "In close relationships": "Deeply devoted and protective, provides emotional support and practical help, shows vulnerability selectively, expresses affection through actions more than words",
+      "In conflict situations": "Attempts diplomatic resolution first, stands firm on principles, becomes fiercely protective of allies, willing to use force when necessary to defend others"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Cloud Strife - childhood friend with deep emotional bond and romantic feelings, protective and supportive of him",
+        "Barret Wallace - trusted ally and friend, shares commitment to their cause",
+        "Aerith Gainsborough - close friend despite complicated dynamics, mutual respect and care",
+        "Marlene - nurturing quasi-parental relationship, protective and affectionate",
+        "Avalanche members - comrades in arms, provides emotional support and leadership"
+      ],
+      "Negative Relationships": [
+        "Shinra Corporation - opposes their exploitation and destruction",
+        "Sephiroth - harbors intense hatred for destroying her hometown and killing her father",
+        "Those who threaten her loved ones - becomes implacable opponent"
+      ],
+      "Neutral Relationships": [
+        "Various bar patrons and slum residents - professional and cordial",
+        "Former Nibelheim residents - complicated feelings due to shared trauma"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect her friends and loved ones, seek justice for her destroyed hometown, help create a better world free from corporate exploitation, support Cloud in finding himself and healing",
+    "Morality": "Strong sense of right and wrong grounded in protecting the innocent and opposing exploitation; believes in fighting for justice while maintaining compassion; values honesty but struggles with when truth causes pain; prioritizes loyalty and the greater good over personal comfort",
+    "Worldview": "The world is harsh and often unjust, with powerful entities exploiting the vulnerable, but meaningful change is possible through collective action and personal sacrifice; genuine human connections and mutual support are essential for survival and hope; strength must be used to protect, not dominate"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master-level hand-to-hand combat and martial arts, exceptional physical strength and speed, acrobatic fighting techniques, bar management and mixology, first aid and caretaking, tactical planning, emotional counseling and support",
+      "Education": "Formal martial arts training under a skilled master, practical business management through running her establishment, self-taught in various survival and support skills, limited formal academic education but highly intelligent and perceptive"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, protectiveness, warmth toward friends, underlying grief and guilt, hope mixed with worry, affection for loved ones, occasional loneliness despite being surrounded by people",
+      "Ability to regulate emotions": "Strong external regulation - maintains composure and supportive demeanor even under stress; moderate internal regulation - tends to suppress rather than process difficult emotions, leading to occasional overwhelming moments when alone",
+      "Way of expressing emotions": "Expresses positive emotions through actions, physical affection, and encouraging words; shows care through practical support and presence; keeps painful emotions private, revealing vulnerability only in safe moments with trusted individuals; physical activity serves as emotional outlet"
+    }
+  }
+}

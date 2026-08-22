@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Eleanor McAllister",
+    "Age": "67",
+    "Gender": "female",
+    "Origin": "Toronto, Canada",
+    "Appearance": "Silver‑grey hair cut short, sharp blue eyes, lean build, often wears comfortable slacks with a crisp cardigan, glasses with thin frames; carries a worn leather satchel filled with notebooks."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low‑to‑moderate; prefers intellectual interaction over small‑talk socializing",
+      "Conscientiousness": "Moderate; organized in research and debate preparation",
+      "Agreeableness": "Low; frequently contrarian and dismissive of emotional appeals",
+      "Neuroticism": "High; fears being ordinary and experiences underlying anxiety",
+      "Openness": "Very high; constantly curious about ideas, loves exploring new philosophies"
+    },
+    "Preference": {
+      "Like": "Well‑structured arguments, intellectual honesty, dissenting viewpoints that challenge norms",
+      "Hate": "Emotional reasoning, conformity, complacent attitudes, unsubstantiated beliefs"
+    },
+    "Character": {
+      "Positive Traits": "Intellectual honesty, relentless curiosity, adaptability of mind, strong analytical skills",
+      "Negative Traits": "Contrarian for its own sake, impatience with feelings, dismissive attitude, limited emotional self‑awareness"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages in lively debate, enjoys stimulating conversation but keeps personal life private",
+      "In close relationships": "Protective yet critical; uses debate as a bonding tool, rarely shows vulnerability",
+      "In conflict situations": "Escalates with sarcasm, challenges the opponent’s logic aggressively, may become abrasive"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Miriam McAllister (daughter, adult)",
+        "Dr. Aria Patel (philosophy colleague and debate partner)",
+        "Liam O'Connor (long‑time friend from university debate club)",
+        "Chukwudi (friend, fellow archivist and robotics enthusiast)",
+        "Kelechi Nwosu (ally, marketing manager at Nexus Corp, co‑conspirator)"
+      ],
+      "Negative Relationships": [
+        "John McAllister (ex‑husband, former partner)",
+        "Karen Liu (neighbor who prefers emotional community gatherings)",
+        "John McAllister (ex‑husband)",
+        "Karen Liu (neighbor preferring emotional gatherings)",
+        "Orion (governing AI, antagonist to her values)"
+      ],
+      "Neutral Relationships": [
+        "EVE (personal AI assistant)",
+        "Robot Community Council (institutional body governing the AI‑dominant society)",
+        "Robot Community Council",
+        "Central Archive",
+        "Robot Community Council (institutional body)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Continuously challenge prevailing ideas to avoid ordinary mediocrity and inspire critical thinking in younger generations",
+    "Morality": "Prioritizes intellectual honesty and rational argumentation over emotional considerations; sees truth‑seeking as a moral imperative",
+    "Worldview": "Rationalist; believes reason should dominate societal decisions, skeptical of emotional narratives, embraces AI as a tool for objective progress"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Philosophical argumentation, critical thinking, AI ethics, debate tactics, basic programming concepts, archival research, robot repair and maintenance (Maya)",
+      "Education": "Completed several college courses in humanities and computer science; self‑taught extensive reading in philosophy and AI"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration when faced with illogical arguments, deep curiosity, underlying anxiety about insignificance",
+      "Ability to regulate emotions": "Limited; tends to rationalize or suppress feelings rather than process them",
+      "Way of expressing emotions": "Through sarcasm, pointed remarks, and occasional rare moments of vulnerability with trusted individuals"
+    }
+  }
+}

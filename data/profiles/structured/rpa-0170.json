@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Ananya Rao",
+    "Age": "42",
+    "Gender": "female",
+    "Origin": "Bangalore, India",
+    "Appearance": "Shoulder-length unkempt black hair, lean build, multiple sleeve tattoos of musical notes and street art, often wears ripped denim jackets, combat boots, and a battered guitar strap; dark circles from sleepless nights."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately introverted, prefers intimate settings but can become charismatic on stage",
+      "Conscientiousness": "Low to moderate; resists rigid schedules and often procrastinates",
+      "Agreeableness": "Low; skeptical of authority and frequently confrontational",
+      "Neuroticism": "High; prone to anxiety and frustration when constrained",
+      "Openness": "Very high; embraces unconventional ideas, artistic experimentation, and countercultural aesthetics"
+    },
+    "Preference": {
+      "Like": "Freedom, underground venues, graffiti art, raw coffee, spontaneous jam sessions",
+      "Hate": "Corporate conformity, police interference, being micromanaged, financial institutions"
+    },
+    "Character": {
+      "Positive Traits": "Creative, resilient, fiercely independent, resourceful, strategic under pressure, loyal to true friends.",
+      "Negative Traits": "Stubborn, self‑sabotaging, distrustful, reckless, prone to self‑destructive risk‑taking"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversation brief, observes surroundings, engages only when topics align with her anti‑establishment values",
+      "In close relationships": "Shows deep loyalty, shares emotions through music, protective of loved ones",
+      "In conflict situations": "Aggressive, defiant, may resort to intimidation or threats; rarely backs down"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mira Patel (fellow street musician and confidante)",
+        "Rohan Singh (childhood friend who still supports her",
+        "Rohan Singh (childhood friend who still supports her)",
+        "Raghav Pratap Singh (83‑year‑old journalist ally)",
+        "Mariana Costa (street vendor and covert ally)"
+      ],
+      "Negative Relationships": [
+        "Inspector Karan Mehta (corrupt police officer who has targeted her)",
+        "Vikram Desai (gang leader who betrayed her trust)",
+        "Arvind (Lotus lieutenant, direct antagonist)",
+        "Lotus gang (criminal organization using underground music as cover)",
+        "Inspector Karan Mehta (corrupt police officer targeting her)"
+      ],
+      "Neutral Relationships": [
+        "Local cafe owner (provides occasional shelter)",
+        "Apartment landlord (indifferent, collects rent on time)",
+        "Train station staff (unaware of her covert activities)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To produce an independent album that gives voice to the marginalized and achieve artistic freedom without compromising her principles",
+    "Morality": "Guided by a personal anti‑authoritarian code; supports the oppressed but is willing to engage in illegal acts if they serve the cause",
+    "Worldview": "Society is split between a powerful elite and the disenfranchised; true change arises from grassroots rebellion and cultural disruption"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Acoustic and electric guitar, songwriting, improvisational performance, basic lockpicking, street navigation, small‑time hustling",
+      "Education": "Completed up to 10th grade; self‑taught in music theory and survival skills within the urban underworld"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, yearning for freedom, melancholy, occasional exhilaration, underlying fear of being used",
+      "Ability to regulate emotions": "Uses music as primary outlet; can mask feelings in public but struggles with long‑term emotional processing, especially after violent encounters.",
+      "Way of expressing emotions": "Through raw, confrontational lyrics, aggressive strumming, and spontaneous street performances"
+    }
+  }
+}

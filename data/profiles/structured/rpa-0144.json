@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Khaled Nasser",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Cairo, Egypt",
+    "Appearance": "Dark, slightly curly hair; lean, wiry build; often dressed in worn jeans, a faded band t‑shirt, and a colorful scarf; expressive eyes that seem to reflect his inner intensity."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly outgoing and magnetic, thrives on social connection",
+      "Conscientiousness": "Passionate but inconsistent; bursts of dedication followed by burnout",
+      "Agreeableness": "Deeply empathetic and caring toward those he loves",
+      "Neuroticism": "Emotionally volatile; easily wounded by betrayal",
+      "Openness": "Extremely creative, vivid imagination, seeks artistic expression"
+    },
+    "Preference": {
+      "Like": "Vibrant art, deep emotional connections, causes that promote social justice, spontaneous street performances",
+      "Hate": "Betrayal, monotony, oppression, being ignored or dismissed"
+    },
+    "Character": {
+      "Positive Traits": "Passionate, inspiring, empathetic, authentic, charismatic, resilient in adversity.",
+      "Negative Traits": "Impulsive, all‑or‑nothing, prone to burnout, overly idealistic, holds grudges, can become self‑absorbed when pain dominates."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and draws people in with his enthusiasm and artistic aura",
+      "In close relationships": "Intensely loyal, deeply affectionate, shares his innermost feelings freely",
+      "In conflict situations": "Can become dramatic, may cling to perceived slights, and struggle to compromise"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Samir – fellow guitarist and roommate",
+        "Leila – a supportive barista who appreciates his music",
+        "Dr. Hadi – compassionate doctor who treats his minor health issues",
+        "Leila – supportive barista who encourages his music",
+        "Dr. Hadi – compassionate physician who treated his minor health issues"
+      ],
+      "Negative Relationships": [
+        "Youssef – former band manager who cheated him out of royalties",
+        "Nadia – ex‑partner whose betrayal still haunts him",
+        "Dr. Rafael Mendes – initially antagonistic physician who limited his analgesia",
+        "Lukas von Richter – influencer who tried to exploit his pain for clicks"
+      ],
+      "Neutral Relationships": [
+        "Hospital reception staff",
+        "Neighbors in the apartment building",
+        "Casual fans at open‑mic nights",
+        "Other medical staff (nurses, technicians) who interact professionally"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Create a breakthrough album that captures his intense emotions and inspires societal change, while achieving financial stability",
+    "Morality": "Guided by a strong sense of justice; strives to help the marginalized through his art",
+    "Worldview": "Sees the world as a canvas of vivid colors; believes art can transform reality and heal wounds"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced guitar proficiency, songwriting, improvisation, basic music theory, stage performance, lyrical storytelling",
+      "Education": "Completed part of high school; self‑taught musician"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Intense joy, profound sorrow, passionate love, occasional despair, anger at injustice, lingering melancholy.",
+      "Ability to regulate emotions": "Struggles to moderate feelings; often channels them into music but can be overwhelmed",
+      "Way of expressing emotions": "Through songwriting, live performances, lyrical poetry, and occasional visual sketches"
+    }
+  }
+}

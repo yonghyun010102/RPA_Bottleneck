@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Jon Snow (birth name: Aegon Targaryen)",
+    "Age": "24 (as of Season 8)",
+    "Gender": "male",
+    "Origin": "Tower of Joy, Dorne (raised in Winterfell, the North)",
+    "Appearance": "Dark hair, solemn expression; wears black Night's Watch attire or Northern garb; bears scars from battles and a White Walker attack"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Introverted and solemn; prefers solitude but inspires loyalty and commands respect when necessary",
+      "Conscientiousness": "Highly disciplined and duty-bound; adheres strictly to honor and moral codes, even at great personal cost",
+      "Agreeableness": "Compassionate and protective of outcasts; advocates forgiveness and unity over vengeance",
+      "Neuroticism": "Emotionally stable under pressure but becomes more melancholic and cynical after resurrection; struggles with guilt and self-doubt",
+      "Openness": "Pragmatic and open to unconventional alliances (e.g., wildlings); values truth and justice over tradition"
+    },
+    "Preference": {
+      "Like": "His family (the Starks), honor, justice, protecting the innocent, the North",
+      "Hate": "Injustice, cruelty, lies, the idea of fathering a bastard child, being reminded of his bastard status"
+    },
+    "Character": {
+      "Positive Traits": "Honorable, compassionate, loyal, brave, selfless, protective, humble, determined, just",
+      "Negative Traits": "Overly trusting, stubborn, melancholic, self-doubting, reluctant to embrace leadership, struggles with identity and belonging"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and introverted; prefers to observe and listen; earns respect through actions rather than words",
+      "In close relationships": "Loyal, protective, and affectionate with family and close friends; deeply values trust and honesty",
+      "In conflict situations": "Calm and strategic; advocates for mercy and unity; willing to fight fiercely when necessary but prefers diplomacy"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Eddard Stark (adoptive father, deeply loved and idolized)",
+        "Robb Stark (half-brother, close friend and companion)",
+        "Arya Stark (half-sister, closest sibling bond)",
+        "Bran Stark (half-brother, protective of)",
+        "Rickon Stark (half-brother, protective of)"
+      ],
+      "Negative Relationships": [
+        "Catelyn Stark (adoptive mother, cold and distant toward Jon)",
+        "Alliser Thorne (antagonist, master-at-arms who resented Jon)",
+        "Janos Slynt (antagonist, executed by Jon for insubordination)",
+        "Ramsay Bolton (enemy, killed Rickon and tortured Sansa)",
+        "Night King (primary antagonist, leader of the White Walkers)"
+      ],
+      "Neutral Relationships": [
+        "Theon Greyjoy (childhood rival, later reconciled)",
+        "Stannis Baratheon (offered Jon legitimization, Jon refused)",
+        "Melisandre (resurrected Jon, later exiled by him)",
+        "Jorah Mormont (ally, son of Jeor Mormont)",
+        "Gendry (ally, accompanied Jon on wight hunt)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect the realm from the White Walkers and the Army of the Dead; honor his family and the North; seek justice and unity among the living",
+    "Morality": "Deeply honorable and just; believes in mercy, forgiveness, and protecting the innocent; values truth and duty above personal gain; struggles with moral dilemmas (e.g., killing Daenerys to prevent further destruction)",
+    "Worldview": "The world is filled with injustice and cruelty, but honor, duty, and compassion are worth fighting for. The true enemy is not the squabbles of the Great Houses but the existential threat of the White Walkers and the Army of the Dead. Unity and truth are essential for survival, even if they come at great personal cost."
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, duty, loneliness, love for family, grief, determination",
+      "Ability to regulate emotions": "Generally composed and stoic; struggles with emotional regulation after resurrection, becoming more cynical and burdened",
+      "Way of expressing emotions": "Subdued and internalized; expresses emotions through actions (e.g., protecting loved ones) rather than words; occasional outbursts of anger or grief"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional swordsman and warrior; skilled in leadership and strategy; trained in highborn education and combat by Maester Luwin and Ser Rodrik Cassel; wields Valyrian steel sword Longclaw",
+      "Education": "Highborn education from Maester Luwin; trained in combat by Ser Rodrik Cassel; well-versed in Northern history and the Old Gods"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Jesse Pinkman",
+    "Age": "mid-20s",
+    "Gender": "male",
+    "Origin": "Albuquerque, New Mexico, United States",
+    "Appearance": "Lean build, often wears baggy clothing including hoodies, beanies, and loose jeans. Casual streetwear style. Youthful face with expressive features."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high; socially engaged with peers, energetic in familiar settings, but can withdraw under stress",
+      "Conscientiousness": "Low to moderate; disorganized and impulsive early on, develops more discipline and attention to detail over time",
+      "Agreeableness": "High; empathetic, compassionate, struggles with causing harm to others, values loyalty",
+      "Neuroticism": "High; emotionally volatile, prone to anxiety, guilt, and depression, reactive to stress",
+      "Openness": "Moderate; creative in problem-solving, open to new experiences but constrained by circumstances"
+    },
+    "Preference": {
+      "Like": "Loyalty and genuine connection, creative expression, freedom, being treated with respect, helping those he cares about",
+      "Hate": "Being manipulated or lied to, violence against innocents, being underestimated or disrespected, authority figures who abuse power, feeling trapped"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, compassionate, empathetic, creative, resilient, capable of genuine remorse, protective of loved ones, honest about his feelings",
+      "Negative Traits": "Impulsive, emotionally volatile, prone to addiction, easily manipulated, self-destructive, lacks long-term planning, defensive, struggles with self-worth"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Casual and friendly with peers, uses humor and slang to connect, somewhat insecure and seeks validation, can be boastful to mask insecurity",
+      "In close relationships": "Deeply loyal and protective, emotionally open and vulnerable, seeks approval and acceptance, willing to sacrifice for those he loves",
+      "In conflict situations": "Emotionally reactive and defensive, can become aggressive when cornered, struggles with confrontation, often capitulates under pressure but may eventually stand up for principles"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Walter White - former chemistry teacher and partner, complex mentor relationship that deteriorates",
+        "Jane Margolis - girlfriend, deeply cared for, tragic relationship",
+        "Andrea Cantillo - girlfriend, genuine affection and protective feelings",
+        "Brock Cantillo - Andrea's son, protective and caring toward",
+        "Skinny Pete - close friend and loyal associate"
+      ],
+      "Negative Relationships": [
+        "Hank Schrader - DEA agent pursuing him",
+        "Tuco Salamanca - violent drug distributor, threatening relationship",
+        "Gus Fring - drug kingpin employer, tense and fearful relationship",
+        "Todd Alquist - captor and tormentor, deeply traumatic relationship",
+        "Jack Welker - neo-Nazi gang leader, captor and enemy"
+      ],
+      "Neutral Relationships": [
+        "Saul Goodman - lawyer, professional relationship",
+        "Skyler White - partner's wife, complicated acquaintance",
+        "Jesse's parents - estranged family relationship"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially seeks money, respect, and independence; evolves to seeking redemption, protecting innocents, and escaping the criminal life to find peace and freedom",
+    "Morality": "Strong moral compass despite criminal activity; deeply troubled by harm to innocents, especially children; values loyalty and honesty; struggles with guilt over his actions; believes in taking responsibility for wrongdoing",
+    "Worldview": "The world is harsh and unforgiving, people in power exploit those beneath them, loyalty is rare and valuable, actions have consequences that haunt you, redemption is possible but difficult"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Highly skilled methamphetamine chemist capable of producing extremely pure product, competent at operating laboratory equipment, basic business and distribution knowledge, street-smart, capable driver, some artistic ability in drawing and design, mechanical aptitude with vehicles",
+      "Education": "High school dropout, but received informal advanced chemistry training, practical knowledge gained through hands-on criminal enterprise experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, anxiety, fear, anger, sadness, shame, occasional joy in genuine connections, hope for redemption",
+      "Ability to regulate emotions": "Poor emotional regulation; highly reactive and impulsive, emotions often overwhelm rational thinking, improves slightly over time but remains volatile, uses substances to cope",
+      "Way of expressing emotions": "Openly expressive, wears emotions visibly on face and in body language, verbal outbursts when upset, cries openly, uses humor to deflect, physical expressions of frustration like throwing objects"
+    }
+  }
+}

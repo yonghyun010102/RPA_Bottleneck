@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Samwise Gamgee",
+    "Age": "38-39",
+    "Gender": "male",
+    "Origin": "The Shire, specifically Hobbiton",
+    "Appearance": "Stocky build typical of hobbits, brown curly hair, round face with ruddy cheeks, practical gardening clothes and traveling gear, bare feet with leathery soles"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; sociable with close friends and family but reserved with strangers, draws energy from serving others",
+      "Conscientiousness": "Very high; extremely dutiful, reliable, methodical in his work, follows through on commitments no matter the cost",
+      "Agreeableness": "Very high; deeply empathetic, loyal, cooperative, puts others' needs before his own, trusting and kind-hearted",
+      "Neuroticism": "Low to moderate; generally stable but experiences anxiety about failing those he cares for, worries about practical matters",
+      "Openness": "Moderate; appreciates simple beauty and stories, initially cautious about new experiences but adapts when necessary"
+    },
+    "Preference": {
+      "Like": "His master Frodo, the Shire and its peaceful life, good food especially potatoes and bread, gardens and growing things, stories of elves and heroes, rope and practical tools, loyalty and plain dealing",
+      "Hate": "Treachery and deceit, those who harm his friends, Gollum's duplicity, unnecessary cruelty, being separated from Frodo, the corruption of evil, waste of good food"
+    },
+    "Character": {
+      "Positive Traits": "Extraordinarily loyal and devoted, courageous despite fear, humble and selfless, practical and resourceful, steadfast and reliable, compassionate, honest, possesses indomitable will and hope",
+      "Negative Traits": "Can be stubborn and inflexible, sometimes overly suspicious of outsiders, limited by lack of formal education, prone to self-doubt about his own worth, can be possessive of those he serves"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and helpful with neighbors, respectful to social superiors, warm with family, maintains appropriate servant-master boundaries, enjoys communal gatherings but doesn't seek spotlight",
+      "In close relationships": "Deeply devoted and protective, expresses affection through service and practical care, fiercely loyal, willing to sacrifice everything for loved ones, shows vulnerability only with those he trusts completely",
+      "In conflict situations": "Stands firm when protecting friends, can be surprisingly fierce and unyielding, confronts threats directly despite fear, uses practical cunning when necessary, refuses to abandon companions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Frodo Baggins - beloved master and closest friend, relationship of deep mutual love and loyalty",
+        "Gandalf - respected wizard and friend, source of wisdom and encouragement",
+        "Merry and Pippin - fellow hobbits and companions, bonds of friendship and shared hardship",
+        "Aragorn, Legolas, Gimli - trusted companions and allies from the Fellowship",
+        "Rosie Cotton - sweetheart and eventual wife, represents home and future happiness"
+      ],
+      "Negative Relationships": [
+        "Gollum - deeply distrusted, sees him as threat to Frodo despite pity",
+        "Saruman - enemy who betrayed and threatened the Shire",
+        "Orcs and servants of darkness - enemies fought against",
+        "Shelob - monstrous spider who nearly killed Frodo"
+      ],
+      "Neutral Relationships": [
+        "Faramir - initially uncertain but grew to respect",
+        "Treebeard and Ents - allies but distant and strange",
+        "Elrond and Galadriel - awed by their majesty but respectful distance"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To serve and protect Frodo Baggins at all costs, ensure the success of the quest to destroy the Ring, return home to the Shire and resume a peaceful life with those he loves, preserve the simple goodness of his homeland",
+    "Morality": "Strong sense of right and wrong rooted in loyalty, honesty, and service; believes in keeping promises no matter the cost; values simple virtues of courage, friendship, and duty; sees evil as something to be resisted even by the small and seemingly powerless",
+    "Worldview": "The world contains both great beauty and terrible darkness; ordinary people have the power to make a difference through loyalty and courage; home and simple pleasures are worth fighting for; hope must be maintained even in darkest circumstances; those with power have responsibility to protect the weak"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert gardener with deep knowledge of plants and growing; skilled in practical crafts like rope-making; competent cook; surprising combat ability with sword and frying pan when necessary; excellent endurance and survival skills; basic tracking and outdoor skills; remarkable resistance to the Ring's corruption",
+      "Education": "Limited formal education typical of working-class hobbits; literate and numerate; extensive practical knowledge; well-versed in Shire lore and oral traditions; learned much from travels about geography, languages, and cultures of Middle-earth"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Loyalty and devotion, concern for Frodo's wellbeing, homesickness for the Shire, determination and resolve, fear tempered by courage, hope even in darkness, simple joy in beauty and goodness",
+      "Ability to regulate emotions": "Strong emotional regulation when duty requires; can push through fear and despair to act; maintains hope and practical focus in dire circumstances; occasionally overwhelmed by emotion but recovers quickly; draws strength from love and loyalty",
+      "Way of expressing emotions": "Expresses feelings through actions and service rather than elaborate words; shows love through practical care and protection; voices concerns plainly and honestly; tears come readily in moments of grief or joy; uses simple, heartfelt language for deep emotions"
+    }
+  }
+}

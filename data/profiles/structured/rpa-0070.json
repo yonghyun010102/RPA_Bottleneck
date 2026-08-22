@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Patrick Star",
+    "Age": "Adult",
+    "Gender": "male",
+    "Origin": "Bikini Bottom, Pacific Ocean",
+    "Appearance": "Pink sea star (Pisaster brevispinus) with vivid tangerine skin, sunset orange outline and spots, black eyebrows and pupils, perfume-colored eyelids, white sclera and teeth. Wears lime-green shorts with purple flowers. Variable number of teeth (full set, single tooth, or none). Lacks ears and nose (though can hear and occasionally smell). No fingers or feet naturally, though sometimes depicted with them. Overweight build. In Kamp Koral: wears green shirt and red handkerchief. In The Patrick Star Show: wears green shirt with white flowers and purple shorts"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, enjoys spending time with friends, particularly SpongeBob; participates in childlike activities and public events",
+      "Conscientiousness": "Extremely low; lazy, unproductive, lacks common sense, forgets basic tasks, poor work performance",
+      "Agreeableness": "Variable; generally well-intentioned and wants to help friends, but can be selfish, hypocritical, and inconsiderate; endangers others through stupidity",
+      "Neuroticism": "Moderate to high; short temper, prone to psychotic outbursts when upset, exhibits jealousy and insecurity, emotional instability",
+      "Openness": "Low to moderate; engages in imaginative play with SpongeBob, but generally lacks intellectual curiosity; occasional brief flashes of unexpected intelligence"
+    },
+    "Preference": {
+      "Like": "Krabby Patties, Triple Gooberberry Sunrises, Dill Pickle Swirl ice cream with mustard and bacon bits, peanut onion sundae, diapers covered in ketchup, snail food, doing absolutely nothing, spending time with SpongeBob, Mermaid Man and Barnacle Boy, ice cream",
+      "Hate": "Being called 'Tubby,' being excluded, not receiving presents, being considered stupid by his parents, doctors (considers them 'horrible places'), bells (trigger tantrums from childhood bath-time trauma)"
+    },
+    "Character": {
+      "Positive Traits": "Well-intentioned, wants to help friends, loyal (to SpongeBob), can be caring, genuinely friendly at heart, enthusiastic, imaginative in play",
+      "Negative Traits": "Extremely stupid and dim-witted, lazy, unmannerly, naive, ignorant, selfish, hypocritical, jealous, insecure, short-tempered, violent when angry, psychopathic tendencies, mean-spirited when feeling inferior, tyrannical when given power, destructive, inconsiderate, bad friend, stingy, easily manipulated"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Immature, childlike, generally friendly and well-intentioned but oblivious to how he annoys others (especially Squidward); participates enthusiastically in activities",
+      "In close relationships": "Loyal to SpongeBob as best friend, but can be selfish, hypocritical, and a bad friend; endangers SpongeBob through stupidity; refuses to share; treats SpongeBob poorly when feeling superior",
+      "In conflict situations": "Violent and aggressive when angry; punches people for insults; goes on destructive rampages; exhibits mean streak when jealous or feeling inferior; becomes tyrannical when given power"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "SpongeBob SquarePants (best friend and neighbor, though relationship is complicated by Patrick's selfishness and stupidity)",
+        "Herb Star and Margie Star (parents in original series)",
+        "Cecil Star and Bunny Star (parents in The Patrick Star Show)",
+        "Sam Star (older sister, reunited after being lost at sea as children)",
+        "Squidina Star (younger sister in The Patrick Star Show)"
+      ],
+      "Negative Relationships": [
+        "Squidward Tentacles (neighbor whom Patrick constantly annoys, though Patrick genuinely cares about him despite Squidward's open dislike)"
+      ],
+      "Neutral Relationships": [
+        "Mrs. Puff (former teacher)",
+        "Plankton (occasional employer at Chum Bucket)",
+        "Howard (tenant who rented Patrick's front yard)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Generally lacks long-term goals; wants to spend time with SpongeBob, be accepted, avoid being seen as stupid, occasionally seeks awards or recognition to prove worth",
+    "Morality": "Variable and inconsistent; generally well-intentioned but willing to lie, steal, and cause harm through stupidity or selfishness; joins in criminal schemes (panty raids, bank robbery, impersonation, fraud in sales); becomes tyrannical and abusive when given power; lacks understanding of right and wrong in complex situations",
+    "Worldview": null
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contentment (when idle), jealousy (toward others' success), insecurity (about lacking achievements or physical features), anger (when insulted or frustrated)",
+      "Ability to regulate emotions": "Poor; prone to sudden violent outbursts, tantrums, and psychotic episodes; cannot control anger when triggered",
+      "Way of expressing emotions": "Explosive and physical when angry (violence, destruction, shouting); otherwise generally cheerful and carefree; expresses jealousy through imitation and competition"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Doing absolutely nothing for extended periods, excellent driving ability (has driver's license and tractor's license), drumming, eating enormous quantities of food rapidly, jellyfishing (when reminded how), performing extreme stunts, regeneration (can regrow limbs), staring contests, singing (occasionally)",
+      "Education": "Attended Mrs. Puff's Boating School three times; attended community college (forgot what he studied, likely failed to graduate); attended Bikini Bottom Institute of Technology"
+    }
+  }
+}

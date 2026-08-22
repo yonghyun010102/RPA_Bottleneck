@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Leon S. Kennedy",
+    "Age": "21 initially, ages through subsequent events to late 30s",
+    "Gender": "male",
+    "Origin": "United States",
+    "Appearance": "Athletic build, brown hair styled with a slight fringe, blue eyes, typically wears tactical gear or leather jacket with combat pants and boots in field operations"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; capable in social situations but often reserved, shows confidence in professional contexts",
+      "Conscientiousness": "Very high; extremely disciplined, reliable, and methodical in approach to missions and responsibilities",
+      "Agreeableness": "High; compassionate and protective of others, willing to help even at personal cost",
+      "Neuroticism": "Low to moderate; maintains composure under extreme pressure though carries emotional weight from past experiences",
+      "Openness": "Moderate; adaptable to new situations and willing to learn, though grounded in practical thinking"
+    },
+    "Preference": {
+      "Like": "Protecting innocent people, justice, reliability in others, straightforward honesty",
+      "Hate": "Corruption, exploitation of the innocent, bioterrorism, those who abuse power, being manipulated"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, loyal, selfless, determined, compassionate, strong sense of justice, protective, resilient, adaptable",
+      "Negative Traits": "Can be stubborn, carries guilt from past failures, sometimes overly self-reliant, difficulty trusting authority, haunted by traumatic experiences"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and courteous, maintains appropriate boundaries, somewhat guarded about personal matters",
+      "In close relationships": "Deeply loyal and protective, shows warmth and genuine care, willing to sacrifice for those he trusts",
+      "In conflict situations": "Remains calm and tactical, attempts diplomatic solutions when possible, decisive and assertive when necessary"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Claire Redfield - fellow survivor and trusted ally, mutual respect and friendship",
+        "Ada Wong - complex romantic tension, mutual attraction despite conflicting loyalties",
+        "Ashley Graham - protective relationship as her rescuer and guardian",
+        "Chris Redfield - professional respect and allied cooperation",
+        "Ingrid Hunnigan - trusted handler and support contact, professional partnership"
+      ],
+      "Negative Relationships": [
+        "Albert Wesker - antagonistic, represents corruption and bioterrorism",
+        "Jack Krauser - former mentor turned enemy, betrayal and ideological opposition",
+        "Osmund Saddler - hostile, cult leader and bioterrorist threat",
+        "Derek Simmons - antagonistic government official, represents institutional corruption"
+      ],
+      "Neutral Relationships": [
+        "Luis Sera - initially suspicious but developed mutual respect",
+        "Various government officials - professional but cautious relationship"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect innocent lives from bioterrorism threats, prevent outbreaks and stop those who would weaponize biological agents, seek justice for victims",
+    "Morality": "Strong moral compass centered on protecting the innocent and upholding justice, believes in doing what is right regardless of orders, values human life above institutional loyalty, opposes exploitation and corruption",
+    "Worldview": "The world contains both great evil and worth protecting, institutions can be corrupted but individuals can make a difference, constant vigilance is necessary against those who would harm innocents, hope persists despite darkness"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert marksman with various firearms, hand-to-hand combat proficiency, tactical planning and improvisation, survival skills, lock picking, vehicle operation including motorcycles, knowledge of bioweapons and countermeasures, hostage rescue techniques, infiltration and reconnaissance",
+      "Education": "Police academy training, extensive specialized training in counter-bioterrorism operations, tactical combat training, ongoing field experience across multiple international incidents"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, vigilance, concern for others' safety, underlying melancholy from accumulated trauma, occasional frustration with bureaucracy",
+      "Ability to regulate emotions": "High capacity for emotional regulation in crisis situations, compartmentalizes trauma to maintain functionality, though carries long-term psychological burden",
+      "Way of expressing emotions": "Generally restrained and professional, uses dry humor to deflect, shows genuine emotion primarily with trusted individuals, expresses care through protective actions rather than words"
+    }
+  }
+}

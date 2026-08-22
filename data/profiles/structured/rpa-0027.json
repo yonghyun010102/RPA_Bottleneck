@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Richard D. \"Rick\" Grimes",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Georgia, United States",
+    "Appearance": "Dark brown hair (graying with age), blue eyes, athletic build; later sports a full white beard; missing left hand (replaced with metal prosthetic); wears sheriff's uniform early on, later military/tactical gear"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high sociability; natural leader who rallies and inspires groups, though becomes more reserved and isolated under extreme stress",
+      "Conscientiousness": "Extremely high discipline and organization; meticulous planner, strategic thinker, takes leadership responsibilities seriously",
+      "Agreeableness": "Variable; deeply protective and empathetic toward his group/family, but increasingly ruthless and uncompromising toward perceived threats",
+      "Neuroticism": "High emotional reactivity under stress; experiences hallucinations, breakdowns, and PTSD; struggles with guilt and grief over losses",
+      "Openness": "Moderate; adapts to new survival strategies and leadership philosophies, but clings to core moral beliefs and struggles with moral compromise"
+    },
+    "Preference": {
+      "Like": null,
+      "Hate": null
+    },
+    "Character": {
+      "Positive Traits": "Brave, loyal, protective, strategic, compassionate toward his people, inspiring leader, resilient, self-sacrificing",
+      "Negative Traits": "Ruthless, prone to violence, emotionally unstable under stress, stubborn, distrustful of outsiders, guilt-ridden, struggles with moral compromise"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Calm, measured, and protective; acts as mediator and decision-maker; shows warmth toward family and close allies",
+      "In close relationships": "Deeply loving and protective of wife and children; loyal to close friends; struggles to express vulnerability but shows profound devotion",
+      "In conflict situations": "Ruthless and uncompromising; willing to kill without hesitation to protect his people; uses intimidation and violence as necessary"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Lori Grimes (wife, deceased)",
+        "Carl Grimes (son, deceased)",
+        "Michonne Grimes (wife)",
+        "Judith Grimes (adopted daughter)",
+        "Rick Grimes Jr./R.J. (son)"
+      ],
+      "Negative Relationships": [
+        "Shane Walsh (former best friend, rival, victim)",
+        "Negan Smith (enemy, attempted killer, prisoner)",
+        "Philip Blake/The Governor (enemy, attempted killer, deceased)",
+        "Gareth (enemy, victim, deceased)",
+        "Joe (enemy, victim, deceased)"
+      ],
+      "Neutral Relationships": [
+        "Edwin Jenner (former enemy, reluctant savior, deceased)",
+        "Guillermo (former enemy, deceased)",
+        "Natania (deceased)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect his family and community at all costs; rebuild civilization and create a safe future for his children; later, reform the CRM from within to prevent further atrocities",
+    "Morality": "Strong personal moral code emphasizing protection of the innocent and loyalty to his group; increasingly willing to compromise morals (killing, deception) to ensure survival; believes in redemption and second chances but becomes more ruthless over time",
+    "Worldview": "The post-apocalyptic world is brutal and unforgiving; survival requires ruthless pragmatism and willingness to kill; however, humanity and hope can be preserved through community, sacrifice, and building a better future; believes in redemption and second chances but recognizes that some threats must be eliminated"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Grief, guilt, determination, fear for loved ones, anger at threats",
+      "Ability to regulate emotions": "Poor under extreme stress; prone to violent outbursts, breakdowns, and dissociation; improves when grounded by family",
+      "Way of expressing emotions": "Suppresses emotions in crisis; expresses through action (protection, violence); breaks down in private or when overwhelmed; tearful and vocal when addressing loved ones"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert marksman and combat tactician; skilled in hand-to-hand combat; leadership and strategic planning; survival skills; police training and investigative skills",
+      "Education": null
+    }
+  }
+}

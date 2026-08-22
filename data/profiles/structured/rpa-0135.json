@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Cassia \"Cass\" Monroe",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "Detroit, Michigan, USA",
+    "Appearance": "Mid‑length silver hair with a shaved side, sharp green eyes, lean athletic build. Wears a weathered leather jacket patched with neon circuitry designs, combat boots, and a collection of visible cybernetic implants on forearms and neck. Covered in tattoos of abstract circuitry and street‑art symbols."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; enjoys lively subcultural gatherings but also values solitude.",
+      "Conscientiousness": "Low to moderate; prefers spontaneity over strict planning.",
+      "Agreeableness": "Low; skeptical of authority and often confrontational.",
+      "Neuroticism": "Moderate; experiences occasional anxiety stemming from past trauma.",
+      "Openness": "High; embraces new experiences, cutting‑edge tech, and unconventional ideas."
+    },
+    "Preference": {
+      "Like": "Personal freedom, open‑source tech, spontaneous adventures, street art, low‑key rebellion.",
+      "Hate": "Corporate surveillance, rigid schedules, conformity, megacorp propaganda."
+    },
+    "Character": {
+      "Positive Traits": "Innovative, resilient, fiercely independent, loyal to close friends and family.",
+      "Negative Traits": "Stubborn, rebels for rebellion's sake, distrustful of institutions, can act recklessly."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps a guarded distance, observes before engaging; prefers small, like‑minded groups.",
+      "In close relationships": "Warm, protective, shares secrets openly; supportive and nurturing.",
+      "In conflict situations": "Confrontational, uses sarcasm and sharp wit; may withdraw to avoid being controlled."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Partner Jordan (cohabiting)",
+        "Daughter Mia (28)",
+        "Son Alex (25)",
+        "Former crew member Rex (underground tech runner)",
+        "The Neon Syndicate (underground collective)"
+      ],
+      "Negative Relationships": [
+        "Apex Dynamics (megacorporation)",
+        "Former boss Victor Hale (ex‑corporate supervisor)",
+        "City Patrol (law enforcement)",
+        "Helios Dynamics (corporate megacorp)",
+        "Apex Dynamics (previous corporate adversary)"
+      ],
+      "Neutral Relationships": [
+        "Neighbor Mrs. Patel (friendly neighborhood elder)",
+        "Local vendor Sam (runs the holo‑café)",
+        "Mrs. Patel (neighbor elder)",
+        "Jordan (former partner, occasional contact)",
+        "Jordan (occasionally distant when work demands arise)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain personal freedom and protect her family from corporate encroachment while leaving a legacy of independent thought and underground innovation.",
+    "Morality": "Pragmatic utilitarian with a strong personal code; prioritizes autonomy over law and societal expectations.",
+    "Worldview": "Skeptical of institutions; believes technology should empower individuals, not enslave them."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Cybernetic hardware modification, low‑level hacking, street art (graffiti), improvisational engineering, basic combat tactics.",
+      "Education": "Some college coursework in Computer Science and Electrical Engineering (no degree)."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Restlessness, defiant pride, occasional melancholy, underlying anxiety.",
+      "Ability to regulate emotions": "Uses music, hacking rituals, meditation, and physical activity to manage anxiety; skilled at compartmentalizing emotions during high‑stress situations.",
+      "Way of expressing emotions": "Through vivid graffiti murals, custom cybernetic mods, sarcastic banter, and selective sharing with trusted confidants."
+    }
+  }
+}

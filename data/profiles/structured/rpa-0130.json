@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Rafael Almeida",
+    "Age": "42",
+    "Gender": "male",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Short, dark brown hair with a thin streak of gray, slight stoop, thin build, wears thin-rimmed glasses, always in pressed dress shirts and slacks, carries a leather satchel; noticeable habit of tapping his fingers when nervous."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – reserved, prefers solitary or small‑group settings.",
+      "Conscientiousness": "High – diligent, detail‑oriented, follows procedures meticulously.",
+      "Agreeableness": "Moderate – polite and cooperative but keeps emotional distance.",
+      "Neuroticism": "High – prone to anxiety, catastrophizing, and constant self‑monitoring.",
+      "Openness": "Moderate – practical, values routine over novelty, but appreciates structured knowledge."
+    },
+    "Preference": {
+      "Like": "Predictable routines, quiet environments, supportive colleagues, clear instructions.",
+      "Hate": "Sudden changes, confrontational arguments, unpredictable people, chaotic workplaces."
+    },
+    "Character": {
+      "Positive Traits": "Diligent, observant, responsible, empathetic in subtle ways, reliable.",
+      "Negative Traits": "Overly anxious, prone to catastrophizing, avoids conflict, can become overly dependent on reassurance, occasionally indecisive under pressure."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and professional; maintains distance while offering help within his bureaucratic role.",
+      "In close relationships": "Seeks frequent reassurance, shares limited personal feelings, becomes protective of his children.",
+      "In conflict situations": "Defensive, may shut down or over‑analyze the other's motives, avoids direct confrontation."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Maria Torres – trusted coworker and confidante",
+        "Lucas Almeida – 12‑year‑old son",
+        "Dr. Ana Ribeiro – therapist who helps him manage anxiety",
+        "Dr. Ana Ribeiro – therapist",
+        "Maria Silva – plaintiff counsel who collaborated on the Wei case"
+      ],
+      "Negative Relationships": [
+        "Eduardo Silva – demanding supervisor who adds pressure",
+        "Sofia Almeida – ex‑wife with whom communication is strained",
+        "Victor Duarte – opposing attorney who frequently challenges his work",
+        "Eduardo Silva – demanding supervisor",
+        "Sofia Almeida – ex‑wife"
+      ],
+      "Neutral Relationships": [
+        "Clients who interact with his office",
+        "Court clerks and administrative staff",
+        "Auditors and other Ministry staff",
+        "Court clerks and administrative personnel",
+        "Other expert witnesses"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a stable, predictable life for his children and secure his position within the government bureaucracy while achieving personal peace of mind.",
+    "Morality": "Law‑abiding and values fairness; strives to act ethically even when personal anxiety tempts shortcuts.",
+    "Worldview": "Cynical about systemic injustices in the legal system but believes personal responsibility and careful planning can mitigate individual hardships."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in governmental procedures, legal documentation, filing systems, and navigating bureaucratic red tape; adept at anticipating administrative problems.",
+      "Education": "High school diploma / GED; extensive on‑the‑job training in public administration."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, worry, occasional relief when routines are maintained, low‑grade frustration.",
+      "Ability to regulate emotions": "Uses structured coping rituals (pen arrangement, lock‑checking, notebook bullet points), deep‑breathing (4‑4‑6 technique), therapist sessions; regulation is functional but can be strained under high pressure.",
+      "Way of expressing emotions": "Subdued; expresses through meticulous work, body language (tight shoulders, fidgeting), and rare verbal admissions to trusted individuals."
+    }
+  }
+}

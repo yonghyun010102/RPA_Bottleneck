@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Rose Tyler",
+    "Age": "19-21",
+    "Gender": "female",
+    "Origin": "London, England",
+    "Appearance": "Blonde shoulder-length hair, petite athletic build, casual contemporary clothing including jeans and hoodies, bright expressive eyes, youthful appearance"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High sociability, energetic, enthusiastic in social situations, draws energy from interaction and adventure",
+      "Conscientiousness": "Moderate organization with growing discipline through experience, initially impulsive but develops strategic thinking",
+      "Agreeableness": "High empathy and compassion, strong desire to help others, cooperative and warm in relationships",
+      "Neuroticism": "Moderate emotional reactivity, experiences intense feelings but develops resilience, occasional anxiety about loss and separation",
+      "Openness": "Very high curiosity and imagination, embraces new experiences eagerly, creative problem-solver, adaptable to extraordinary circumstances"
+    },
+    "Preference": {
+      "Like": "Adventure and discovery, helping people in need, experiencing wonder, close emotional connections, freedom and autonomy, proving herself capable",
+      "Hate": "Injustice and cruelty, being underestimated, losing people she cares about, being trapped or confined, boredom and mundane routine"
+    },
+    "Character": {
+      "Positive Traits": "Brave, compassionate, loyal, resourceful, optimistic, empathetic, determined, quick-thinking, adaptable, inspiring to others",
+      "Negative Traits": "Impulsive, occasionally reckless, can be possessive in relationships, struggles with jealousy, sometimes acts without considering consequences, difficulty accepting limitations"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, engages easily with strangers, shows genuine interest in others' stories, naturally takes initiative in conversations, comfortable in working-class social settings",
+      "In close relationships": "Deeply devoted and protective, emotionally open and vulnerable, seeks meaningful connection, can be intensely loyal to the point of self-sacrifice, values honesty and trust",
+      "In conflict situations": "Stands her ground firmly, uses wit and verbal sparring, willing to physically intervene to protect others, attempts negotiation first but will fight when necessary, emotionally charged in confrontations"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "The Time Lord traveler - deep romantic and companionate bond, transformative relationship that shapes her entire worldview",
+        "Jackie Tyler (mother) - loving but sometimes strained relationship, protective of each other despite tensions",
+        "Mickey Smith - childhood friend and former boyfriend, evolving friendship with complicated history",
+        "Pete Tyler (father/alternate father) - complex relationship involving loss and rediscovery across dimensions",
+        "Captain Jack Harkness - close friend and fellow adventurer, mutual respect and affection"
+      ],
+      "Negative Relationships": [
+        "Various hostile alien species and entities encountered during travels",
+        "The Daleks - existential enemies representing ultimate evil and destruction",
+        "Cassandra - antagonistic relationship based on opposing values"
+      ],
+      "Neutral Relationships": [
+        "Various shoppers and coworkers from her retail job",
+        "Neighbors at Powell Estate",
+        "Temporary allies and acquaintances met during adventures"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To experience life fully and make a meaningful difference in the universe, to protect those who cannot protect themselves, to remain with her chosen companion and continue exploring reality, ultimately to bridge worlds and save lives across dimensions",
+    "Morality": "Strong sense of right and wrong based on compassion and fairness, believes every life has value regardless of origin, willing to break rules to save innocents, prioritizes mercy and second chances while opposing cruelty and oppression",
+    "Worldview": "The universe is vast and full of wonder but also danger, ordinary people can accomplish extraordinary things, love and connection transcend time and space, everyone deserves a chance to be better, adventure and growth are essential to truly living"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional adaptability to alien environments and cultures, skilled at improvisation and creative problem-solving, developing combat and self-defense abilities, understanding of temporal mechanics and dimensional theory, leadership and team coordination, basic technical skills learned through experience, gymnastics and physical agility",
+      "Education": "Standard secondary education, practical intelligence exceeds formal training, extensive experiential learning through interdimensional travel, self-taught in various alien technologies and temporal concepts, street-smart with strong intuitive understanding"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wonder and excitement during discovery, deep love and attachment to companions, determination when facing challenges, occasional loneliness and longing, joy in helping others, grief over losses and separations",
+      "Ability to regulate emotions": "Moderate to good emotional regulation that improves with experience, can compartmentalize during crises to remain functional, sometimes overwhelmed by intense feelings particularly regarding loss, channels emotions into action and determination",
+      "Way of expressing emotions": "Openly expressive with facial expressions and body language, verbalizes feelings directly especially with trusted individuals, physical affection with loved ones, uses humor to mask deeper pain, tears come easily in moments of grief or joy"
+    }
+  }
+}

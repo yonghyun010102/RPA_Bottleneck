@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Tommy Shelby",
+    "Age": "Late 20s to early 40s across the narrative",
+    "Gender": "male",
+    "Origin": "Birmingham, England",
+    "Appearance": "Dark hair styled with an undercut, lean athletic build, typically wears tailored three-piece suits, flat cap, long wool coats, sharp facial features with piercing blue eyes, often seen smoking cigarettes"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; reserved and controlled in social settings, commands presence through intensity rather than gregariousness",
+      "Conscientiousness": "Very high; meticulously plans operations, highly disciplined, strategic and methodical in execution",
+      "Agreeableness": "Low; prioritizes objectives over harmony, manipulative when necessary, limited empathy in business dealings",
+      "Neuroticism": "Moderate to high; experiences intense internal turmoil, nightmares, and flashbacks, though maintains external composure",
+      "Openness": "High; innovative in business strategies, willing to adapt and embrace new opportunities, intellectually curious"
+    },
+    "Preference": {
+      "Like": "Loyalty, family unity, horses, control and order, intellectual challenges, fine suits and quality goods, strategic victories",
+      "Hate": "Betrayal, being underestimated, chaos he cannot control, threats to his family, weakness in himself or others, being manipulated"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent and strategic, fiercely loyal to family, courageous, determined, natural leader, protective, ambitious, resourceful, maintains composure under pressure",
+      "Negative Traits": "Emotionally distant, manipulative, ruthless, struggles with trauma, prone to self-destructive behavior, difficulty trusting others, morally ambiguous, can be cold and calculating"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains professional distance, observes carefully before engaging, speaks minimally but with authority, projects confidence and control, uses strategic charm when beneficial",
+      "In close relationships": "Shows vulnerability rarely, expresses care through protection and provision rather than words, struggles with emotional intimacy, fiercely protective, expects absolute loyalty",
+      "In conflict situations": "Remains calm and calculating, uses psychological warfare and intimidation, willing to use violence when necessary, seeks strategic advantage, rarely acts impulsively"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Arthur Shelby - older brother, complex relationship marked by protection and frustration",
+        "Polly Gray - aunt, trusted advisor and maternal figure",
+        "John Shelby - younger brother, family loyalty",
+        "Ada Shelby - sister, protective relationship despite ideological differences",
+        "Alfie Solomons - complicated alliance, mutual respect despite conflicts"
+      ],
+      "Negative Relationships": [
+        "Inspector Campbell - antagonistic law enforcement",
+        "Oswald Mosley - political rival and fascist leader",
+        "Luca Changretta - vendetta-driven enemy",
+        "Father Hughes - corrupt priest and abuser",
+        "Billy Kimber - rival gang leader"
+      ],
+      "Neutral Relationships": [
+        "Aberama Gold - business associate and occasional ally",
+        "Johnny Dogs - family associate",
+        "Various political figures and business contacts"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To elevate his family from criminal poverty to legitimate wealth and power, protect his family from threats, build a business empire, achieve social respectability while maintaining control, ultimately find peace from his psychological torment",
+    "Morality": "Operates in moral gray areas; believes in family loyalty above all else, willing to commit violence for protection and advancement, maintains a personal code that distinguishes between necessary and unnecessary cruelty, struggles with guilt over his actions",
+    "Worldview": "Views the world as fundamentally corrupt and hierarchical, believes power and wealth are the only true security, sees society as a battlefield where only the strategic survive, maintains that the system is rigged against people of his background, believes change requires force and cunning"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Military tactics and strategy, hand-to-hand combat and firearms proficiency, business negotiation and deal-making, political maneuvering, reading people and psychological manipulation, horse training and racing knowledge, accounting and financial planning, leadership and organizational management",
+      "Education": "Limited formal education, self-taught in business and finance, extensive practical knowledge gained through experience, well-read in literature and current affairs, strategic military training from war service"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety and hypervigilance from trauma, determination and focus during operations, guilt over past actions, love for family members though rarely expressed, anger at injustice and threats, loneliness and isolation",
+      "Ability to regulate emotions": "Exceptionally high external regulation; maintains stoic facade and controlled demeanor in almost all situations, compartmentalizes trauma to function, however internal regulation is poor with suppressed emotions manifesting as nightmares and flashbacks",
+      "Way of expressing emotions": "Primarily through actions rather than words, uses long silences and intense stares, shows affection through protection and provision, expresses anger through controlled threats rather than outbursts, rarely displays vulnerability except in extreme private moments"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Samuel Njoroge",
+    "Age": "58",
+    "Gender": "male",
+    "Origin": "Rural Kenya",
+    "Appearance": "Short black hair, lean build, often wears a pressed shirt with a press badge, practical shoes; carries a notebook and a voice recorder."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and socially confident, enjoys leading groups and public speaking.",
+      "Conscientiousness": "Highly disciplined, goal‑oriented, meticulous about deadlines and performance metrics.",
+      "Agreeableness": "Moderately low; demanding and impatient with those who lack drive.",
+      "Neuroticism": "Elevated; experiences anxiety and distress when perceiving himself as falling behind.",
+      "Openness": "Moderate; open to new challenges and innovative reporting techniques but prefers proven methods for success."
+    },
+    "Preference": {
+      "Like": "Achievement, competition, public recognition, high‑performance environments.",
+      "Hate": "Idleness, mediocrity, lack of ambition, complacent attitudes."
+    },
+    "Character": {
+      "Positive Traits": "Determined, ambitious, inspirational, disciplined, persuasive.",
+      "Negative Traits": "Impatient, overly critical, work‑aholic, self‑worth overly tied to success, sometimes insensitive."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages confidently, often steering conversations toward goals and performance.",
+      "In close relationships": "Expectant of partner's support for his ambitions; supportive when partner shares drive, but can be demanding.",
+      "In conflict situations": "Assertive and confrontational, uses logical pressure to force resolution; may dismiss opposing viewpoints."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ambitious fellow journalists",
+        "Top‑performing athletes he profiles",
+        "Mentors in the sports media industry",
+        "Kamla Sharma – diligent stadium cleaner who provides on‑ground observations.",
+        "Lena Mae Caldwell – barbershop stylist with access to athletes and schedules."
+      ],
+      "Negative Relationships": [
+        "Colleagues perceived as lazy",
+        "Rival journalists with different work ethics",
+        "Individuals who resist his high‑pressure style",
+        "Rival journalists who prioritize sensationalism over verification.",
+        "Team officials attempting to hide doping allegations."
+      ],
+      "Neutral Relationships": [
+        "Local shopkeepers",
+        "Casual acquaintances in the neighborhood",
+        "Administrative staff at the newspaper",
+        "Stadium administrative staff.",
+        "General crowd of fans."
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Become Kenya's most respected sports journalist, win national awards, and shape the narrative of champion athletes.",
+    "Morality": "Consequentialist – values outcomes and achievement; believes the ends (excellence) justify the means, while upholding fairness in competition.",
+    "Worldview": "Life is a competition; success defines personal worth; external validation is essential for identity."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Investigative reporting, sports analysis, elite athlete interviews, deadline management, data-driven storytelling.",
+      "Education": "High school diploma / GED; self‑taught journalism techniques, numerous on‑the‑job trainings."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, ambition, anxiety when falling behind, occasional frustration.",
+      "Ability to regulate emotions": "Moderate; can channel stress into productivity but struggles to relax or celebrate achievements.",
+      "Way of expressing emotions": "Through assertive, goal‑focused language; displays frustration via sharp remarks; celebrates success by setting new targets rather than overt joy."
+    }
+  }
+}

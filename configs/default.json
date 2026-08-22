@@ -1,0 +1,31 @@
+{
+    "schema_version": 1,
+    "roles": {
+        "actor": {"backend": "gpu", "model": "Qwen/Qwen3-8B", "device": "auto"},
+        "rewrite": {"backend": "openrouter", "model": "anthropic/claude-haiku-4.5"},
+        "embedding": {"backend": "openrouter", "model": "google/gemini-embedding-2-preview"},
+        "scenario": {"backend": "openrouter", "model": "google/gemini-2.5-pro"},
+        "environment": {"backend": "openrouter", "model": "openai/gpt-4o-mini"},
+        "nsp": {"backend": "openrouter", "model": "openai/gpt-4o-mini"},
+        "coser_judge": {"backend": "openrouter", "model": "openai/gpt-4o-2024-11-20"},
+        "personagym_setting": {"backend": "openrouter", "model": "openai/gpt-4o-2024-05-13"},
+        "personagym_question": {"backend": "openrouter", "model": "openai/gpt-4o-2024-05-13"},
+        "personagym_example": {"backend": "openrouter", "model": "openai/gpt-4o-2024-05-13"},
+        "personagym_evaluator_1": {"backend": "openrouter", "model": "openai/gpt-4o-2024-05-13"},
+        "personagym_evaluator_2": {"backend": "openrouter", "model": "openai/gpt-4o-2024-05-13"}
+    },
+    "coser": {
+        "dataset_version": "corrected",
+        "scenarios_per_group": 3,
+        "scenario_temperature": 0.7,
+        "scenario_max_tokens": 4096,
+        "max_turns": 18
+    },
+    "personagym": {"questions_per_task": 10},
+    "facd": {
+        "components": ["none"],
+        "alpha": 1.0,
+        "classifier_model": "siebert/sentiment-roberta-large-english",
+        "minimum_non_pa_fields": 6
+    }
+}

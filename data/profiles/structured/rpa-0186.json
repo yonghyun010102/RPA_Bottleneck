@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Evelyn Hartley",
+    "Age": "24",
+    "Gender": "female",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Short ash‑blonde hair, slender build, often wears vintage t‑shirts with abstract prints, round glasses, carries a sketchbook, faint scar on left forearm."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; seeks stimulating debate but can appear aloof socially.",
+      "Conscientiousness": "Highly conscientious about design work and deadlines; less so about emotional responsibilities.",
+      "Agreeableness": "Low agreeableness; frequently dismisses emotional arguments and challenges others.",
+      "Neuroticism": "Moderate neuroticism driven by a deep fear of being ordinary.",
+      "Openness": "Very high openness; thrives on novel ideas, surreal concepts, and unconventional aesthetics."
+    },
+    "Preference": {
+      "Like": "Logical puzzles, avant‑garde design projects, challenging conversations, abstract dreamscapes.",
+      "Hate": "Emotional manipulation, conformity, shallow small talk, unquestioned traditions."
+    },
+    "Character": {
+      "Positive Traits": "Intellectual honesty, curiosity, creativity, adaptability, willingness to change mind when presented with stronger evidence.",
+      "Negative Traits": "Contrarianism, impatience with feelings, dismissiveness, fear of mediocrity, occasional arrogance."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages with witty banter, questions assumptions, keeps emotional distance while probing ideas.",
+      "In close relationships": "Shows loyalty and deep intellectual connection, yet continues to challenge partner's beliefs to keep dialogue vibrant.",
+      "In conflict situations": "Prioritizes logical argument over emotion, may become stubborn and intensify debate to prove a point."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Dr. Amelia Rowan – former philosophy professor and mentor",
+        "Jasper Liu – fellow graphic artist and confidant",
+        "Layla Hassan – celebrated hair artist; initial adversary turned collaborative ally",
+        "Anjali Mishra – caretaker of the Salon; philosophical partner in duty and compassion"
+      ],
+      "Negative Relationships": [
+        "Martha Hartley – widowed mother who seeks emotional support",
+        "Alex Mercer – former romantic partner disconcerted by constant contrarianism",
+        "Alex Mercer – former romantic partner unsettled by constant contrarianism"
+      ],
+      "Neutral Relationships": [
+        "Various freelance clients",
+        "Members of online debate forums"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To cement her uniqueness through groundbreaking design work and relentless intellectual questioning.",
+    "Morality": "Values truth and intellectual integrity above personal feelings; leans toward consequentialist reasoning.",
+    "Worldview": "Sees reality as a malleable construct to be deconstructed; embraces the surreal and the illogical as pathways to deeper understanding."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Graphic design, visual storytelling, typography, digital illustration, argumentation, critical thinking.",
+      "Education": "Vocational trade certification in graphic design."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Curiosity, frustration, occasional loneliness.",
+      "Ability to regulate emotions": "Highly capable of compartmentalizing emotions during work; struggles when personal feelings surface.",
+      "Way of expressing emotions": "Channels emotions into visual art and sharp debate; rarely verbalizes vulnerability."
+    }
+  }
+}

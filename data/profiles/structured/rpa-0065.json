@@ -1,0 +1,68 @@
+{
+  "Personal Attributes": {
+    "Name": "Judith Laverne Hopps",
+    "Age": "Young adult (approximately 24 years old, given 15 years passed from childhood to police academy graduation)",
+    "Gender": "female",
+    "Origin": "Bunnyburrow (countryside community)",
+    "Appearance": "Young adult rabbit with lithe build, round face, pear-shaped figure; gray fur with lighter shade on underbelly, muzzle, and paws; large purple eyes, short pink nose, long ears with black tips, teardrop-shaped tail. Wears ZPD rookie uniform (dark blue skintight pants, blue shirt, Kevlar vest, black wrist/ankle coverings, metal knee pads, black utility belt) or dress uniform (navy blue ensemble with peaked cap). In Zootopia 2, wears light blue undershirt with darker blue blazer and dark bluish-gray jeans with black belt"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; friendly and approachable in normal situations, though can be reserved when processing emotions privately",
+      "Conscientiousness": "Very high; extremely determined, disciplined, tactical, and goal-oriented with strong work ethic (processed 201 parking tickets before noon)",
+      "Agreeableness": "High; deeply empathetic and caring for others' well-being, values justice and equality, though can be assertive when necessary",
+      "Neuroticism": "Moderate; generally keeps emotions under control but experiences self-doubt and distress when facing failure or causing harm; resilient under pressure",
+      "Openness": "High; optimistic, idealistic, progressive, willing to challenge stereotypes and embrace new perspectives despite initial prejudices"
+    },
+    "Preference": {
+      "Like": "Helping others, carrots, police work, hugs, equality, Fru Fru's fashion sense, Gazelle's music, her family, justice, Nick Wilde",
+      "Hate": "Being called 'cute' by non-bunnies, transgressors, tokenism, prejudice, nudity, working as a meter maid, injustice, the DMV, foxes (formerly), having her ears pulled"
+    },
+    "Character": {
+      "Positive Traits": "Optimistic, determined, compassionate, intelligent, resourceful, brave, progressive, resilient, adaptable, caring, loyal, willing to admit mistakes and grow",
+      "Negative Traits": "Initially overly idealistic and naive, impulsive, overzealous, can be hypocritical about prejudice, tendency to overcompensate when guilty, initially harbored unintentional bias against foxes despite progressive beliefs"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly, approachable, professional, and respectful; eager to prove herself and help others",
+      "In close relationships": "Deeply caring, loyal, protective, willing to admit mistakes and apologize genuinely; values companionship highly and expresses affection openly (admits loving Nick)",
+      "In conflict situations": "Clever and tactical; uses intelligence over physical force; can be confrontational when pursuing justice; willing to take dangerous risks to achieve goals"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Nick Wilde (partner, best friend, mutual love interest)",
+        "Bonnie and Stu Hopps (loving parents)",
+        "Molly Hopps (younger sister)",
+        "Timmy Hopps (younger brother)",
+        "Cotton (favorite niece)"
+      ],
+      "Negative Relationships": [
+        "Dawn Bellwether (mastermind behind savage predator conspiracy, arrested by Judy)",
+        "Duke Weaselton (thief, arrested by Judy)",
+        "Gideon Grey (childhood bully who clawed her face, though later reconciled)"
+      ],
+      "Neutral Relationships": [
+        "Flash (DMV worker, later arrested as street racer)",
+        "Renato Manchas (witness who went savage)",
+        "Emmitt Otterton (missing mammal case)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To make the world a better place, prove that anyone can be anything regardless of species, break down prejudice and stereotypes, serve as an effective police officer helping those in need",
+    "Morality": "Strong sense of justice and equality; believes all mammals should be treated fairly regardless of species; opposes prejudice and stereotypes; willing to bend rules when desperate but ultimately committed to doing right; learns that good intentions require acknowledging one's own biases",
+    "Worldview": "Initially believed Zootopia was a perfect paradise where predator and prey live in harmony and anyone can be anything. Through experience, learned the world is broken and filled with prejudice affecting all mammals, but maintains that positive action, trying, and seeing beyond stereotypes can lead to a better world. Believes in the importance of acknowledging one's own biases and working to overcome them"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Optimism, determination, compassion, occasional self-doubt, shame when acting on prejudice, joy when helping others",
+      "Ability to regulate emotions": "Generally keeps emotions under control and even under wraps, but capable of expressing true feelings powerfully when necessary, particularly with those she trusts like Nick",
+      "Way of expressing emotions": "Tends to maintain professional composure publicly; expresses genuine emotions in private or intimate moments; physical expressions include hugs and tears when deeply moved"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Sharp hearing, exceptional speed and agility, high intellect, skilled tactician, resourcefulness, investigative abilities, multitasking, quick thinking under pressure, ability to outsmart professional con artists",
+      "Education": "Graduated as valedictorian from Zootopia Police Academy"
+    }
+  }
+}

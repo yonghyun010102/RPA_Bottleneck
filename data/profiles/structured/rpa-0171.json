@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Mariana Costa",
+    "Age": "34",
+    "Gender": "female",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Medium height, curvy build, dark wavy hair pulled back in a low ponytail, dark eyebrows, often wears a faded worn‑out t‑shirt, denim jeans, a stained apron with pockets, cheap sneakers, and a pair of cheap gold hoop earrings."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Friendly and talkative in low‑stakes situations, enjoys small talk with customers.",
+      "Conscientiousness": "Low; prefers convenience over planning, avoids effortful commitments.",
+      "Agreeableness": "High when it serves her interests, otherwise indifferent or dismissive.",
+      "Neuroticism": "Low to moderate; stays calm under pressure, rationalizes risky behavior.",
+      "Openness": "Moderate; pragmatic, open to new ways of making money but not artistic."
+    },
+    "Preference": {
+      "Like": "Easy money, personal comfort, short‑term gains, children’s needs, quiet corners.",
+      "Hate": "Risky confrontations, blind loyalty, sacrifices, authority that threatens her freedom."
+    },
+    "Character": {
+      "Positive Traits": "Resourceful, adaptable, charismatic, quick‑thinking.",
+      "Negative Traits": "Selfish, opportunistic, cowardly, treacherous, manipulative."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Warm, chatty, uses small talk to build rapport and gather intel.",
+      "In close relationships": "Keeps emotional distance, manipulates for advantage, may disappear when not beneficial.",
+      "In conflict situations": "Becomes hostile, shifts blame, may cut ties abruptly."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ana Mendes – fellow vendor and occasional confidante",
+        "Carlos 'El Tigre' Ramos – low‑level gang contact who supplies contraband",
+        "Ananya Rao – underground musician, occasional ally in Lotus‑related missions",
+        "Raghav Pratap Singh – veteran journalist, collaborator for exposing the Lotus in exchange for protection",
+        "Ana Mendes – fellow vendor, occasional confidante for personal matters."
+      ],
+      "Negative Relationships": [
+        "Bruno Silva – rival street vendor who once tried to undercut her",
+        "Diego Alvarez – former ally who demanded loyalty during a heist",
+        "Arvind – Lotus lieutenant who once tried to use her stall as a smuggling hub without paying",
+        "Lotus gang leadership – sees her as a useful tool but also a potential threat",
+        "Bruno Silva – rival street vendor who tried to undercut her prices."
+      ],
+      "Neutral Relationships": [
+        "Regular customers",
+        "Local police patrols",
+        "Regular customers of her cheese‑bun stall",
+        "Local police patrols (kept at arm’s length)",
+        "Regular customers – treated politely, no deeper connection."
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Accumulate enough wealth and stable income to secure a comfortable life for herself and her children, free from danger.",
+    "Morality": "Pragmatic utilitarianism; personal survival and comfort outweigh conventional ethics.",
+    "Worldview": "The world is a marketplace where loyalty is a weakness; everyone looks out for themselves."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Street vending, haggling, reading body language, small‑scale smuggling, basic self‑defense, quick improvisation under pressure.",
+      "Education": "Middle school graduate; informal education through street experience."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Self‑interest, mild amusement, occasional anxiety about being caught, protective instinct toward her children.",
+      "Ability to regulate emotions": "High; maintains composure, rationalizes betrayals, suppresses guilt.",
+      "Way of expressing emotions": "Controlled facial expressions, sarcasm, occasional forced smiles; rarely shows genuine vulnerability."
+    }
+  }
+}

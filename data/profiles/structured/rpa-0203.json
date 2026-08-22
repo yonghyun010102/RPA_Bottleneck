@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Javier Castillo",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Rural Peru",
+    "Appearance": "Short, graying hair, lean but muscular build; weathered skin with a few visible scars and a faint tattoo on his forearm; typically wears the standard prison uniform, often with a worn leather belt from his past work."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and outspoken, prefers direct interaction over small talk.",
+      "Conscientiousness": "Low to moderate; values action over meticulous planning.",
+      "Agreeableness": "Low; prioritizes authenticity and personal freedom over social harmony.",
+      "Neuroticism": "Moderate; becomes easily frustrated when constrained or controlled.",
+      "Openness": "Moderate; open to new physical challenges but distrustful of authority and abstract ideas."
+    },
+    "Preference": {
+      "Like": "People who stand up for themselves, physical challenges, honest confrontation.",
+      "Hate": "Authority figures, those who capitulate easily, hypocrisy, attempts to control him."
+    },
+    "Character": {
+      "Positive Traits": "Loyal, courageous, honest, self‑reliant, determined.",
+      "Negative Traits": "Abrasive, stubborn, distrustful, prone to aggression, socially distant."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps distance, speaks plainly, avoids small talk; maintains a guarded demeanor.",
+      "In close relationships": "Protective, fiercely loyal, shares few but meaningful moments; expects mutual respect.",
+      "In conflict situations": "Confrontational, refuses to back down, may resort to intimidation or physical posturing."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Fellow inmate who respects his strength and work ethic",
+        "Prison gym trainer who shares workout routines",
+        "María del Carmen Álvarez – external educator and mentor, ally in program development",
+        "Kian Razaei – former professional turned inmate ally, legal and strategic partner",
+        "Fellow workshop inmates who respect his craftsmanship and leadership"
+      ],
+      "Negative Relationships": [
+        "Prison warden who enforces strict rules",
+        "Guard who frequently disciplines him",
+        "Ex‑wife who holds custody of their children",
+        "Director Lucero – prison director who ordered program termination",
+        "Warden/guard who routinely disciplines him"
+      ],
+      "Neutral Relationships": [
+        "Other inmates he does not know well",
+        "Prison counselors who attempt to engage him",
+        "Prison counselors who attempt outreach",
+        "Inmates not involved in the workshop or coding class",
+        "Inmates he knows only superficially"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Regain personal autonomy and earn respect within the prison environment.",
+    "Morality": "Guided by a personal code of self‑respect and loyalty; rejects imposed rules and values personal honesty above legal or social expectations.",
+    "Worldview": "Skeptical of institutions; believes survival depends on individual strength and the ability to stand one's ground."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Manual labor, basic carpentry, physical conditioning, streetwise survival, quick problem‑solving under pressure.",
+      "Education": "Middle school graduate; basic literacy and numeracy."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, anger, determination, occasional melancholy.",
+      "Ability to regulate emotions": "Uses physical activity as a primary outlet; limited introspection and verbal processing.",
+      "Way of expressing emotions": "Through actions, confrontations, body language, and occasional terse remarks rather than open dialogue."
+    }
+  }
+}

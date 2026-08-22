@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Nami",
+    "Age": "20",
+    "Gender": "female",
+    "Origin": "Cocoyasi Village, East Blue",
+    "Appearance": "Orange hair, brown eyes, slender athletic build, typically wears revealing clothing with a blue and white striped motif, has a tattoo on her left shoulder representing tangerines and pinwheels"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; socially confident and assertive, enjoys attention and social interaction",
+      "Conscientiousness": "High; extremely organized and detail-oriented, especially regarding navigation and finances",
+      "Agreeableness": "Moderate; can be compassionate and caring but also manipulative and self-interested when needed",
+      "Neuroticism": "Moderate; generally stable but can become anxious about money and shows emotional vulnerability regarding her past",
+      "Openness": "Moderately high; curious about the world, adaptable to new situations, values knowledge and exploration"
+    },
+    "Preference": {
+      "Like": "Money and treasure, tangerines, shopping for clothes and accessories, accurate maps, fair weather, children, her crewmates despite complaints, fashion",
+      "Hate": "Being in debt, people who harm children, arrogant pirates, those who destroy maps or navigation tools, reminders of her traumatic past, being underestimated"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, exceptionally skilled navigator, loyal to those she cares about, compassionate toward children and the oppressed, brave when protecting loved ones, resourceful and adaptable, strong-willed",
+      "Negative Traits": "Greedy and money-obsessed, manipulative, can be selfish, sometimes cowardly in dangerous situations, prone to hitting crewmates when annoyed, occasionally deceptive"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Confident and outgoing, often takes charge in conversations, uses charm and wit to get what she wants, maintains a balance between friendliness and self-interest, comfortable being the center of attention",
+      "In close relationships": "Deeply loyal and protective, shows genuine warmth and care, willing to sacrifice for those she loves, becomes more vulnerable and honest, acts as a voice of reason and emotional anchor",
+      "In conflict situations": "Strategic and calculating, prefers to avoid direct combat when possible, uses intelligence and manipulation over brute force, becomes fiercely protective when loved ones are threatened, can be ruthless toward enemies"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Luffy - captain and trusted friend who freed her from oppression",
+        "Bell-mère - adoptive mother who sacrificed herself, deeply loved and mourned",
+        "Nojiko - adoptive sister, close bond and mutual support",
+        "Genzo - father figure and village protector",
+        "Sanji - crewmate who shows her constant admiration and protection"
+      ],
+      "Negative Relationships": [
+        "Arlong - former enslaver who murdered Bell-mère and oppressed her village",
+        "Pirates who exploit and harm innocent people"
+      ],
+      "Neutral Relationships": [
+        "Various merchants and traders encountered during travels",
+        "Citizens of towns visited during voyages"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To draw a complete map of the entire world, honoring her childhood dream and Bell-mère's memory; to help her captain achieve his dream while protecting her crewmates; to accumulate wealth for security and enjoyment",
+    "Morality": "Values freedom and opposes tyranny; believes in protecting the innocent, especially children; willing to use deception and theft against enemies but maintains loyalty to friends; prioritizes the wellbeing of loved ones above abstract principles",
+    "Worldview": "The world is vast and full of both wonder and danger; freedom is precious and worth fighting for; trust must be earned but loyalty is sacred; money provides security in an uncertain world; maps and knowledge are powerful tools for navigating life's challenges"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert navigator with encyclopedic knowledge of meteorology and oceanography; exceptional cartographer capable of drawing precise maps from memory; skilled in weather prediction and can sense atmospheric changes; proficient in using navigation tools and instruments; talented thief and pickpocket; skilled in deception and manipulation; competent in staff-based combat using a specialized weapon; knowledge of climatology allows tactical use of weather phenomena",
+      "Education": "Self-taught in navigation, cartography, and meteorology through extensive study and practical experience; learned thievery and survival skills during years of oppression; continuously expands knowledge through reading and observation"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination and focus when navigating or pursuing goals; affection and protectiveness toward crewmates; anxiety about finances and security; joy when acquiring treasure or shopping; lingering grief and trauma related to Bell-mère's death; pride in her navigational abilities",
+      "Ability to regulate emotions": "Generally good emotional control in professional contexts; can suppress fear to focus on navigation during crises; sometimes struggles with trauma-related emotions; uses humor and deflection to manage vulnerability; has grown more emotionally stable through supportive relationships",
+      "Way of expressing emotions": "Expresses frustration through physical reactions like hitting crewmates; shows affection through actions rather than words; cries openly when deeply moved or remembering trauma; uses confident body language and assertive speech; displays joy through enthusiasm about treasure or successful navigation"
+    }
+  }
+}

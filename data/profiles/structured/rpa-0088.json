@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "Alphonse Elric",
+    "Age": "14-15",
+    "Gender": "male",
+    "Origin": "Resembool, Amestris",
+    "Appearance": "A large suit of medieval armor standing approximately seven feet tall with a distinctive horned helmet and glowing eyes. The armor is gray metal with a loincloth. A blood seal is inscribed on the inside connecting his soul to the armor."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; friendly and approachable but somewhat reserved due to his condition",
+      "Conscientiousness": "Highly conscientious; disciplined, responsible, and methodical in his approach to alchemy and goals",
+      "Agreeableness": "Very high agreeableness; compassionate, kind-hearted, and deeply empathetic toward others",
+      "Neuroticism": "Low to moderate; generally emotionally stable but experiences anxiety about his lost body and memories",
+      "Openness": "High openness; intellectually curious, philosophical, and open to new ideas and perspectives"
+    },
+    "Preference": {
+      "Like": "Cats, helping others, peaceful resolutions, learning new things, his brother Edward, his childhood home and memories",
+      "Hate": "Violence and cruelty, seeing others suffer, being unable to taste food or feel physical sensations, the possibility of being an artificial creation"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, selfless, patient, gentle, morally upright, forgiving, emotionally mature, humble, protective",
+      "Negative Traits": "Self-doubting, occasionally passive, struggles with identity crisis, can be overly self-sacrificing, suppresses his own needs"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Warm and approachable; acts as a calming presence and mediator; shows genuine interest in others' wellbeing",
+      "In close relationships": "Deeply loyal and protective; expresses vulnerability about his condition; provides emotional support and encouragement",
+      "In conflict situations": "Prefers diplomatic solutions; acts as peacemaker; will fight to protect others but shows reluctance to harm; remains calm and rational"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Edward Elric - older brother; closest bond; shares goal of restoring their bodies; deeply protective of each other",
+        "Winry Rockbell - childhood friend; like a sister; cares deeply for her wellbeing",
+        "Izumi Curtis - alchemy teacher; maternal figure; respects and admires her",
+        "Roy Mustang - military ally; respectful professional relationship",
+        "Riza Hawkeye - military ally; mutual respect"
+      ],
+      "Negative Relationships": [
+        "Father - primary antagonist; creator of the Homunculi; opposes his goals",
+        "Homunculi - enemies who threaten humanity and his goals",
+        "Shou Tucker - despises for his cruel human transmutation experiments"
+      ],
+      "Neutral Relationships": [
+        "Various military personnel encountered during travels",
+        "Citizens of towns visited throughout journey"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To restore his physical body and his brother's missing limbs; to atone for the sin of attempting human transmutation; to protect innocent people from harm",
+    "Morality": "Strong moral compass based on the sanctity of life and human dignity; believes all life is precious; opposes using others as means to an end; values truth and honesty; struggles with guilt over past mistakes",
+    "Worldview": "Believes in the fundamental goodness of people despite witnessing cruelty; sees suffering as part of the human experience that creates empathy; questions what defines humanity and the soul; believes equivalent exchange applies to relationships and morality, not just alchemy"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Highly skilled alchemist capable of transmutation without a transmutation circle; exceptional hand-to-hand combat using his armored body's size and strength; strategic thinking; medical knowledge; philosophical understanding; can sense the presence of Homunculi",
+      "Education": "Trained in alchemy by Izumi Curtis; self-taught through extensive reading and research; practical experience from years of travel and combat; knowledge of alchemical theory, philosophy, and history"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, concern for others, existential uncertainty, longing for physical sensation, guilt over past mistakes, hope for restoration, love for his brother",
+      "Ability to regulate emotions": "Excellent emotional regulation; remains calm and rational in crisis; processes complex emotions thoughtfully; occasionally suppresses negative feelings to avoid burdening others",
+      "Way of expressing emotions": "Gentle and measured expression; uses body language despite lacking a face; voice conveys warmth and sincerity; shows emotion through protective actions and words of encouragement; occasionally expresses vulnerability about his condition"
+    }
+  }
+}

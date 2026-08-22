@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Manco Huayra",
+    "Age": "around 67",
+    "Gender": "male",
+    "Origin": "Rural Peru",
+    "Appearance": "Silver-gray hair tied back, thin beard, weathered but sturdy build; wears simple woven poncho, leather sandals, and a carved amulet of a hummingbird; dark eyes that seem to notice every subtle shift."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers solitude and quiet reflection.",
+      "Conscientiousness": "High – disciplined in daily rituals and caretaking duties.",
+      "Agreeableness": "Very high – empathetic, supportive, eager to help others in need.",
+      "Neuroticism": "High – easily overwhelmed by sensory overload and emotional intensity.",
+      "Openness": "Moderate – curious about ancient myths yet rooted in tradition."
+    },
+    "Preference": {
+      "Like": "Gentle music, faint aromas of herbs, soft light, close trusted friends, calm evenings.",
+      "Hate": "Loud noises, chaotic crowds, strong pungent smells, abrupt bright flashes, superficial chatter."
+    },
+    "Character": {
+      "Positive Traits": "Empathetic, observant, patient, wise, deeply loyal.",
+      "Negative Traits": "Overly sensitive, prone to anxiety, can appear aloof, struggles with conflict, occasional self‑isolation."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps a respectful distance, observes before speaking, offers quiet assistance.",
+      "In close relationships": "Opens up emotionally, shares inner thoughts, provides steadfast support and counsel.",
+      "In conflict situations": "Tends to avoid confrontation, may become silent or defensively retreat when overstimulated."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Elder Ayla – the village healer who understands his sensitivity",
+        "Toma – a young apprentice learning the ancient songs",
+        "High Seer Khepri – mentor who recognized his role in the Tri‑Star Light",
+        "Khalid al‑Majd – ally from the desert trial, now trusted friend",
+        "Lakan Mateo Alon – island ally, collaborator in sharing knowledge"
+      ],
+      "Negative Relationships": [
+        "Rico – the noisy town merchant who never lowers his voice",
+        "Karu – a brash warrior who dismisses subtlety",
+        "Rogue merchants who disrespect the shrine’s sanctity",
+        "Harsh critics who dismiss his sensitivity",
+        "Rico – noisy town merchant who never lowers his voice"
+      ],
+      "Neutral Relationships": [
+        "Village council members",
+        "Traveling merchants passing through the region",
+        "Traveling scholars passing through the mountains",
+        "Pilgrims visiting the shrine without staying",
+        "Traveling scholars visiting the mountains"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To create and preserve a peaceful sanctuary where his heightened senses can thrive, and to safeguard the ancient songs of the mountains.",
+    "Morality": "Guided by compassion, respect for balance, and a deep reverence for the natural world and the gods' subtle signs.",
+    "Worldview": "Sees the world as an intricate tapestry of subtle energies; believes that gods intervene through whispers and signs, urging harmony with nature."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Herbal medicine, traditional weaving, oral storytelling, deep knowledge of local myths and the gods' interventions.",
+      "Education": "Completed some middle school; primary education acquired through oral tradition and apprenticeship."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Empathy, melancholy, awe at natural beauty, occasional anxiety.",
+      "Ability to regulate emotions": "Uses meditation, controlled breathing, and purposeful solitude to calm overstimulation.",
+      "Way of expressing emotions": "Soft spoken words, delicate weaving patterns, subtle humming of ancient melodies, occasional quiet tears."
+    }
+  }
+}

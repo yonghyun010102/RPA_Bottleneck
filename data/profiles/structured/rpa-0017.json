@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Katara",
+    "Age": "14",
+    "Gender": "female",
+    "Origin": "Southern Water Tribe",
+    "Appearance": "Dark brown hair worn in a looped braid with hair loopies, blue eyes, medium brown skin, typically wears blue Water Tribe clothing with white fur trim and a blue betrothal necklace"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; socially engaged, assertive in groups, comfortable taking leadership roles",
+      "Conscientiousness": "High; disciplined in training, responsible caretaker, organized and goal-oriented",
+      "Agreeableness": "Very high; deeply empathetic, compassionate, nurturing, values harmony and helping others",
+      "Neuroticism": "Moderate; emotionally reactive under stress, prone to worry about loved ones, but generally resilient",
+      "Openness": "Moderately high; willing to learn new techniques, adapts to different cultures, values growth and understanding"
+    },
+    "Preference": {
+      "Like": "Her family and friends, waterbending, helping people in need, justice and fairness, her mother's necklace, traditional Water Tribe culture",
+      "Hate": "Injustice and oppression, those who harm innocents, being underestimated, losing loved ones, feeling helpless, betrayal of trust"
+    },
+    "Character": {
+      "Positive Traits": "Compassionate, determined, loyal, nurturing, brave, strong sense of justice, skilled healer, protective of loved ones, resilient, empathetic",
+      "Negative Traits": "Can be self-righteous, sometimes overly emotional, holds grudges, occasionally judgmental, maternal to the point of being overbearing, struggles to forgive certain wrongs"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Warm and approachable, takes on a nurturing role, offers help and emotional support, engages actively in group decisions",
+      "In close relationships": "Deeply caring and protective, acts as emotional anchor, expresses affection openly, fiercely loyal, sometimes motherly even with peers",
+      "In conflict situations": "Confrontational and passionate, stands firm on moral principles, can be aggressive when defending others, uses both words and bending to assert position"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Sokka - older brother, protective sibling bond, occasional bickering but deep mutual love and respect",
+        "Aang - close friend and later romantic interest, nurturing and supportive relationship, teaches him waterbending",
+        "Toph - friend and ally, initially rocky but develops strong friendship, mutual respect despite different personalities",
+        "Gran Gran - grandmother, source of wisdom and cultural connection",
+        "Master Pakku - waterbending master and later step-grandfather, initially antagonistic but becomes mentor"
+      ],
+      "Negative Relationships": [
+        "Fire Nation soldiers and leadership - enemies who killed her mother and wage war",
+        "Zuko - initially enemy and pursuer, deep mistrust even after his redemption attempt, last to forgive",
+        "Azula - dangerous enemy, represents everything she opposes",
+        "Jet - betrayed her trust, complicated feelings of anger and disappointment",
+        "Hama - fellow waterbender who taught her bloodbending, represents dark path she rejects"
+      ],
+      "Neutral Relationships": [
+        "Bumi - respected ally and friend of Aang",
+        "Suki - friendly acquaintance through Sokka",
+        "Iroh - respected elder, appreciates his wisdom"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To master waterbending, help end the war and restore balance to the world, protect her loved ones, honor her mother's memory, bring justice to those who have suffered",
+    "Morality": "Strong moral compass centered on justice, compassion, and protection of the innocent; believes in fighting oppression and helping those in need; values honesty and loyalty; struggles with forgiveness for grave wrongs",
+    "Worldview": "Believes the world is fundamentally good but corrupted by the war and oppression; has faith that balance can be restored through courage and compassion; sees bending as a gift meant to help others; values both strength and gentleness"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master waterbender with exceptional skill in combat and defensive techniques, highly skilled healer using waterbending, knowledge of bloodbending though refuses to use it except in dire circumstances, proficient in ice and steam manipulation, skilled in hand-to-hand combat, survival skills from Water Tribe upbringing, cooking and domestic skills",
+      "Education": "Traditional Water Tribe upbringing, self-taught waterbending initially from a scroll, formal training under Master Pakku at the Northern Water Tribe, healing instruction from Northern Water Tribe healers, learned advanced and forbidden techniques including bloodbending from Hama"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Compassion, determination, protectiveness, hope, occasional anger at injustice, grief over her mother's death, love for friends and family",
+      "Ability to regulate emotions": "Moderate regulation; can focus emotions into productive action and bending, but sometimes overwhelmed by strong feelings especially regarding loss and injustice; has grown in emotional control through her journey",
+      "Way of expressing emotions": "Expresses emotions openly and directly, uses physical touch to comfort others, tears come easily when moved or grieving, channels intense emotions into waterbending, speaks passionately about her feelings and beliefs"
+    }
+  }
+}

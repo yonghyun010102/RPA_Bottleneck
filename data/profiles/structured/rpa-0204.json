@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Kian Razaei",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Tehran, Iran",
+    "Appearance": "Short, unkempt black hair, lean but muscular build, rough stubble beard, a scar across his left cheek, a faded tattoo of a phoenix on his right forearm, typically seen in a prison jumpsuit with worn-out sneakers; sharp, hard eyes that rarely blink."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Assertive and outspoken, prefers direct action over idle conversation.",
+      "Conscientiousness": "Moderate; follows personal standards but neglects societal duties and rules.",
+      "Agreeableness": "Low; tends to be abrasive and skeptical of cooperation.",
+      "Neuroticism": "Moderate; quick to anger when feeling constrained or controlled.",
+      "Openness": "High; embraces unconventional ideas and values authenticity above conformity."
+    },
+    "Preference": {
+      "Like": "People who stand their ground, raw honesty, self‑reliance, anyone who challenges authority.",
+      "Hate": "Arbitrary control, hypocrisy, those who capitulate easily, forced conformity."
+    },
+    "Character": {
+      "Positive Traits": "Loyal, courageous, principled, fiercely self‑reliant, protective of those he trusts.",
+      "Negative Traits": "Abrasive, distrustful, impulsive, tends to alienate others, overly confrontational."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps distance, questions motives, rarely engages in small talk; maintains a guarded stance.",
+      "In close relationships": "Intensely protective, brutally honest, expects reciprocity and mutual strength.",
+      "In conflict situations": "Escalates quickly, confronts directly, may resort to intimidation or physical aggression."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ali (fellow inmate who respects Kian's defiance)",
+        "Reza (former colleague who shares his disdain for authority)",
+        "María del Carmen Álvarez (external educator and program coordinator)",
+        "Javier Castillo (fellow inmate, workshop leader)",
+        "Ali (fellow inmate who respects his defiance)"
+      ],
+      "Negative Relationships": [
+        "Guard Hamid (strict guard who constantly tries to control him)",
+        "Warden (embodiment of the oppressive system)",
+        "Director Lucero (prison director who cut the program)",
+        "Guard Hamid (strict guard who frequently tries to control him)",
+        "Certain prison administrators resistant to inmate education"
+      ],
+      "Neutral Relationships": [
+        "Other inmates (general prison population)",
+        "Prison staff (cook, maintenance workers)",
+        "Other inmates not involved in the program",
+        "General prison staff (cook, maintenance workers, other guards)",
+        "General inmate population not involved in the program"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Regain personal autonomy, prove his worth beyond the prison system, and secure an early release or a path to a new independent life.",
+    "Morality": "Guided by a personal code of integrity; values authenticity and self‑determination over legalistic obedience, willing to break rules when they conflict with his principles.",
+    "Worldview": "Cynical of institutions and power structures, sees them as inherently oppressive, but believes in individual responsibility and the power of personal resolve."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Medical knowledge (basic first aid, anatomy), legal understanding (civil law basics), business strategy and analytical thinking, strong physical conditioning.",
+      "Education": "Professional degrees: MD, JD, MBA."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, anger, determination, occasional melancholy.",
+      "Ability to regulate emotions": "Channels strong emotions into physical action; limited verbal processing, prefers to act rather than talk.",
+      "Way of expressing emotions": "Through intense workouts, blunt statements, occasional silence, and occasional symbolic drawings."
+    }
+  }
+}

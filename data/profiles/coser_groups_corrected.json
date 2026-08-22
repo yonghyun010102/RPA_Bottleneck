@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "mapping_kind": "corrected",
+  "description": "The paper protocol uses exactly three profiles per CoSER group. Four ambiguous second name occurrences are resolved to their distinct stable IDs.",
+  "selection_source": "CoSER/test_set_from_profiles_final.json",
+  "position_base": 0,
+  "statistics": {
+    "groups": 68,
+    "slots": 204,
+    "unique_profile_ids": 204,
+    "duplicate_slots": 0
+  },
+  "groups": [
+    {
+      "group_id": "Attack on Titan",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0086",
+        "rpa-0087",
+        "rpa-0085"
+      ]
+    },
+    {
+      "group_id": "Avatar",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0017",
+        "rpa-0016",
+        "rpa-0018"
+      ]
+    },
+    {
+      "group_id": "Breaking Bad",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0097",
+        "rpa-0098",
+        "rpa-0099"
+      ]
+    },
+    {
+      "group_id": "DC",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0011",
+        "rpa-0012",
+        "rpa-0010"
+      ]
+    },
+    {
+      "group_id": "Demon Slayer",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0029",
+        "rpa-0030",
+        "rpa-0028"
+      ]
+    },
+    {
+      "group_id": "Disney",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0063",
+        "rpa-0064",
+        "rpa-0062"
+      ]
+    },
+    {
+      "group_id": "Doctor Who",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0038",
+        "rpa-0037",
+        "rpa-0039"
+      ]
+    },
+    {
+      "group_id": "Final Fantasy",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0091",
+        "rpa-0092",
+        "rpa-0093"
+      ]
+    },
+    {
+      "group_id": "Fullmetal Alchemist",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0089",
+        "rpa-0090",
+        "rpa-0088"
+      ]
+    },
+    {
+      "group_id": "Game of Thrones",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0109",
+        "rpa-0108",
+        "rpa-0107"
+      ]
+    },
+    {
+      "group_id": "Harry Potter",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0058",
+        "rpa-0061",
+        "rpa-0057"
+      ]
+    },
+    {
+      "group_id": "James Bond",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0007",
+        "rpa-0008",
+        "rpa-0009"
+      ]
+    },
+    {
+      "group_id": "Marvel",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0040",
+        "rpa-0044",
+        "rpa-0043"
+      ]
+    },
+    {
+      "group_id": "Naruto",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0068",
+        "rpa-0067",
+        "rpa-0066"
+      ]
+    },
+    {
+      "group_id": "Neon Genesis Evangelion",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0083",
+        "rpa-0084",
+        "rpa-0082"
+      ]
+    },
+    {
+      "group_id": "One Piece",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0001",
+        "rpa-0003",
+        "rpa-0002"
+      ]
+    },
+    {
+      "group_id": "Peaky Blinders",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0047",
+        "rpa-0045",
+        "rpa-0046"
+      ]
+    },
+    {
+      "group_id": "Persona 5",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0052",
+        "rpa-0051",
+        "rpa-0053"
+      ]
+    },
+    {
+      "group_id": "Pokémon",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0021",
+        "rpa-0020",
+        "rpa-0019"
+      ]
+    },
+    {
+      "group_id": "Resident Evil",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0013",
+        "rpa-0014",
+        "rpa-0015"
+      ]
+    },
+    {
+      "group_id": "Sherlock Holmes",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0033",
+        "rpa-0031",
+        "rpa-0032"
+      ]
+    },
+    {
+      "group_id": "SpongeBob",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0069",
+        "rpa-0070",
+        "rpa-0071"
+      ]
+    },
+    {
+      "group_id": "Star Trek",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0101",
+        "rpa-0100",
+        "rpa-0102"
+      ]
+    },
+    {
+      "group_id": "Star Wars",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0075",
+        "rpa-0073",
+        "rpa-0074"
+      ]
+    },
+    {
+      "group_id": "Stranger Things",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0049",
+        "rpa-0048",
+        "rpa-0050"
+      ]
+    },
+    {
+      "group_id": "The Hunger Games",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0094",
+        "rpa-0095",
+        "rpa-0096"
+      ]
+    },
+    {
+      "group_id": "The Legend of Zelda",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0022",
+        "rpa-0023",
+        "rpa-0024"
+      ]
+    },
+    {
+      "group_id": "The Lord of the Rings",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0081",
+        "rpa-0080",
+        "rpa-0079"
+      ]
+    },
+    {
+      "group_id": "The Matrix",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0076",
+        "rpa-0078",
+        "rpa-0077"
+      ]
+    },
+    {
+      "group_id": "The Walking Dead",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0026",
+        "rpa-0025",
+        "rpa-0027"
+      ]
+    },
+    {
+      "group_id": "The Witcher",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0035",
+        "rpa-0036",
+        "rpa-0034"
+      ]
+    },
+    {
+      "group_id": "The boys",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0055",
+        "rpa-0054",
+        "rpa-0056"
+      ]
+    },
+    {
+      "group_id": "Transformers",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0103",
+        "rpa-0104",
+        "rpa-0105"
+      ]
+    },
+    {
+      "group_id": "Twilight",
+      "familiarity": "known",
+      "profile_ids": [
+        "rpa-0005",
+        "rpa-0006",
+        "rpa-0004"
+      ]
+    },
+    {
+      "group_id": "batch_1",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0111",
+        "rpa-0110",
+        "rpa-0112"
+      ]
+    },
+    {
+      "group_id": "batch_10",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0138",
+        "rpa-0137",
+        "rpa-0139"
+      ]
+    },
+    {
+      "group_id": "batch_11",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0140",
+        "rpa-0142",
+        "rpa-0141"
+      ]
+    },
+    {
+      "group_id": "batch_12",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0144",
+        "rpa-0145",
+        "rpa-0143"
+      ]
+    },
+    {
+      "group_id": "batch_13",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0146",
+        "rpa-0148",
+        "rpa-0147"
+      ]
+    },
+    {
+      "group_id": "batch_14",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0151",
+        "rpa-0149",
+        "rpa-0150"
+      ]
+    },
+    {
+      "group_id": "batch_15",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0152",
+        "rpa-0153",
+        "rpa-0154"
+      ]
+    },
+    {
+      "group_id": "batch_16",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0157",
+        "rpa-0156",
+        "rpa-0155"
+      ]
+    },
+    {
+      "group_id": "batch_17",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0159",
+        "rpa-0158",
+        "rpa-0160"
+      ]
+    },
+    {
+      "group_id": "batch_18",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0161",
+        "rpa-0163",
+        "rpa-0162"
+      ]
+    },
+    {
+      "group_id": "batch_19",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0165",
+        "rpa-0166",
+        "rpa-0164"
+      ]
+    },
+    {
+      "group_id": "batch_2",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0115",
+        "rpa-0113",
+        "rpa-0114"
+      ]
+    },
+    {
+      "group_id": "batch_20",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0168",
+        "rpa-0167",
+        "rpa-0169"
+      ]
+    },
+    {
+      "group_id": "batch_21",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0172",
+        "rpa-0170",
+        "rpa-0171"
+      ]
+    },
+    {
+      "group_id": "batch_22",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0175",
+        "rpa-0173",
+        "rpa-0174"
+      ]
+    },
+    {
+      "group_id": "batch_23",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0177",
+        "rpa-0178",
+        "rpa-0176"
+      ]
+    },
+    {
+      "group_id": "batch_24",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0181",
+        "rpa-0179",
+        "rpa-0180"
+      ]
+    },
+    {
+      "group_id": "batch_25",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0182",
+        "rpa-0184",
+        "rpa-0183"
+      ]
+    },
+    {
+      "group_id": "batch_26",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0185",
+        "rpa-0187",
+        "rpa-0186"
+      ]
+    },
+    {
+      "group_id": "batch_27",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0188",
+        "rpa-0190",
+        "rpa-0189"
+      ]
+    },
+    {
+      "group_id": "batch_28",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0193",
+        "rpa-0192",
+        "rpa-0191"
+      ]
+    },
+    {
+      "group_id": "batch_29",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0195",
+        "rpa-0194",
+        "rpa-0196"
+      ]
+    },
+    {
+      "group_id": "batch_3",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0117",
+        "rpa-0116",
+        "rpa-0118"
+      ]
+    },
+    {
+      "group_id": "batch_30",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0198",
+        "rpa-0197",
+        "rpa-0199"
+      ]
+    },
+    {
+      "group_id": "batch_31",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0202",
+        "rpa-0200",
+        "rpa-0201"
+      ]
+    },
+    {
+      "group_id": "batch_32",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0203",
+        "rpa-0205",
+        "rpa-0204"
+      ]
+    },
+    {
+      "group_id": "batch_33",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0207",
+        "rpa-0206",
+        "rpa-0208"
+      ]
+    },
+    {
+      "group_id": "batch_34",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0211",
+        "rpa-0209",
+        "rpa-0210"
+      ]
+    },
+    {
+      "group_id": "batch_4",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0120",
+        "rpa-0119",
+        "rpa-0121"
+      ]
+    },
+    {
+      "group_id": "batch_5",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0123",
+        "rpa-0122",
+        "rpa-0124"
+      ]
+    },
+    {
+      "group_id": "batch_6",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0127",
+        "rpa-0126",
+        "rpa-0125"
+      ]
+    },
+    {
+      "group_id": "batch_7",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0130",
+        "rpa-0128",
+        "rpa-0129"
+      ]
+    },
+    {
+      "group_id": "batch_8",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0133",
+        "rpa-0131",
+        "rpa-0132"
+      ]
+    },
+    {
+      "group_id": "batch_9",
+      "familiarity": "unknown",
+      "profile_ids": [
+        "rpa-0135",
+        "rpa-0136",
+        "rpa-0134"
+      ]
+    }
+  ]
+}

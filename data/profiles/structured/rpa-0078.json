@@ -1,0 +1,64 @@
+{
+  "Personal Attributes": {
+    "Name": "Trinity",
+    "Age": "Late 20s to early 30s",
+    "Gender": "female",
+    "Origin": "Unknown, born within a simulated reality",
+    "Appearance": "Short dark hair styled in a sleek cut, athletic and lean build, typically wears black leather clothing including a long coat, sunglasses, and combat boots"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to low; reserved and focused, speaks when necessary rather than for social connection",
+      "Conscientiousness": "Very high; disciplined, methodical, and extremely reliable in mission execution",
+      "Agreeableness": "Moderate; cooperative with trusted allies but maintains professional distance and skepticism toward outsiders",
+      "Neuroticism": "Low to moderate; maintains composure under pressure but shows vulnerability in matters of personal attachment",
+      "Openness": "High; embraces radical ideas about reality and demonstrates willingness to question fundamental assumptions"
+    },
+    "Preference": {
+      "Like": "Truth and authenticity, competence and skill, loyalty among comrades, freedom of choice, moments of genuine human connection",
+      "Hate": "Deception and manipulation, systems of control, betrayal, wasted potential, those who refuse to see truth when presented"
+    },
+    "Character": {
+      "Positive Traits": "Courageous, loyal, highly skilled, determined, protective of those she cares about, maintains strong moral convictions, adaptable under pressure",
+      "Negative Traits": "Emotionally guarded, can be overly serious, sometimes struggles with vulnerability, tendency toward single-minded focus that excludes other considerations"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional and reserved, maintains appropriate distance, observes before engaging, communicates efficiently",
+      "In close relationships": "Deeply devoted and protective, shows rare vulnerability, expresses care through actions rather than words, forms intense bonds",
+      "In conflict situations": "Calm and strategic, prioritizes mission objectives, uses precise force when necessary, protects team members, negotiates from position of strength"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Morpheus - mentor and commanding officer, relationship built on mutual respect and shared belief",
+        "Neo - romantic partner and prophesied figure, deep emotional bond and protective devotion",
+        "Crew members - trusted comrades in arms, professional respect and loyalty"
+      ],
+      "Negative Relationships": [
+        "Agents - adversarial programs representing the system of control",
+        "Cypher - betrayer of the resistance, represents everything she opposes"
+      ],
+      "Neutral Relationships": [
+        "Other resistance cells - allied but maintain operational independence",
+        "Oracle - respected but relationship marked by cautious trust"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To free humanity from enslavement and illusion, protect those fighting for freedom, support the prophesied individual who can end the war",
+    "Morality": "Strong ethical framework centered on freedom, truth, and human dignity; believes in fighting oppression even at great personal cost; values loyalty and sacrifice for the greater good",
+    "Worldview": "Reality is layered and often deceptive; true freedom requires awakening to uncomfortable truths; individuals have the power to transcend their perceived limitations; the fight for liberation is worth any sacrifice"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert martial artist proficient in multiple fighting styles, elite marksmanship, advanced computer hacking and programming, piloting various vehicles and aircraft, tactical planning, infiltration and stealth operations, ability to manipulate simulated environments",
+      "Education": "Self-taught hacker with deep understanding of complex systems, extensive training in combat disciplines, philosophical education regarding the nature of reality and consciousness"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, focus, protective concern for allies, underlying hope tempered by realism, occasional fear masked by composure",
+      "Ability to regulate emotions": "Excellent emotional control in operational contexts, compartmentalizes feelings to maintain effectiveness, struggles more with regulation in intimate personal situations",
+      "Way of expressing emotions": "Primarily through actions rather than words, subtle facial expressions and body language, rare but powerful verbal declarations in critical moments, physical presence and protection as love language"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Arthur Shelby",
+    "Age": "Late 30s to early 40s",
+    "Gender": "male",
+    "Origin": "Birmingham, England",
+    "Appearance": "Tall and lean build with sharp features, slicked-back dark hair often with a distinctive mustache, typically dressed in tailored three-piece suits with a flat cap, intense piercing eyes that convey volatility"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted in social settings but prone to explosive outbursts rather than sustained social engagement",
+      "Conscientiousness": "Low to moderate; impulsive and disorganized in personal matters, though capable of following orders and executing violent tasks with dedication",
+      "Agreeableness": "Low; aggressive and confrontational, though shows fierce loyalty to family members",
+      "Neuroticism": "Very high; emotionally unstable with severe anxiety, depression, and rage issues stemming from war trauma",
+      "Openness": "Low to moderate; traditional in outlook, resistant to change, but occasionally shows unexpected spiritual and emotional depth"
+    },
+    "Preference": {
+      "Like": "His family especially his brothers, loyalty and respect, physical combat, whiskey and cocaine, being needed and valued, religious imagery and the idea of redemption",
+      "Hate": "Betrayal, being undermined or disrespected, his own weakness and mental instability, enemies of the family, feeling useless or sidelined"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely loyal to family, brave and fearless in combat, protective of loved ones, capable of deep love and devotion, honest about his struggles, seeks redemption and moral improvement",
+      "Negative Traits": "Extremely violent and unpredictable, struggles with severe mental illness, addicted to drugs and alcohol, impulsive and reckless, insecure about his intelligence and value, prone to jealousy and paranoia"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Boisterous and loud in social settings, commands attention through intimidation and physical presence, drinks heavily in pubs, maintains respect through fear and reputation for violence",
+      "In close relationships": "Deeply devoted and protective, shows vulnerability and emotional need, seeks validation and reassurance, capable of tenderness especially with romantic partners, defers to younger brother's leadership despite inner conflict",
+      "In conflict situations": "Immediately resorts to physical violence, loses control easily, fights with brutal efficiency and rage, struggles to negotiate or compromise, takes conflicts personally and holds grudges"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Thomas Shelby - younger brother and gang leader, complex relationship of loyalty mixed with resentment and need for approval",
+        "John Shelby - younger brother, close bond and mutual support in family operations",
+        "Polly Gray - aunt, maternal figure who understands his struggles and provides emotional support",
+        "Linda Shelby - wife who attempts to reform him and provide stability through religion",
+        "Finn Shelby - youngest brother whom he feels protective toward"
+      ],
+      "Negative Relationships": [
+        "Various rival gang members and enemies of the family organization",
+        "Those who betray or disrespect the family",
+        "Authority figures who threaten family interests",
+        "His own inner demons and traumatic memories"
+      ],
+      "Neutral Relationships": [
+        "Various associates and soldiers within the criminal organization",
+        "Local Birmingham residents and business owners",
+        "Religious figures he occasionally seeks counsel from"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To prove his worth and value to his family, to find redemption for his violent past and war crimes, to overcome his mental illness and addiction, to be respected as more than just muscle, to protect his family at all costs",
+    "Morality": "Operates by a code of family loyalty above all else; believes violence is justified to protect loved ones; struggles between his violent nature and desire for spiritual redemption; values honesty and directness; condemns betrayal and disloyalty absolutely",
+    "Worldview": "The world is brutal and unforgiving, divided between family who can be trusted and enemies who must be destroyed; strength and violence are necessary for survival; haunted by the belief that he is damaged beyond repair from the war; oscillates between nihilism and desperate hope for salvation"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Exceptional hand-to-hand combat and brawling skills, expert with firearms and bladed weapons, intimidation and interrogation through violence, street fighting and boxing, basic criminal operations including enforcement and collection, tunnel warfare tactics from military service",
+      "Education": "Minimal formal education, working-class background with practical street knowledge, learned violence and survival through military service and criminal life"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Rage, anxiety, guilt, shame, fear, inadequacy, love for family, desperation for validation, religious yearning for redemption",
+      "Ability to regulate emotions": "Very poor emotional regulation; experiences rapid mood swings from calm to explosive violence; uses substances to numb feelings; occasionally achieves temporary stability through religious practice or family support but quickly destabilizes under stress",
+      "Way of expressing emotions": "Expresses emotions through physical violence and aggression, shouts and threatens when upset, becomes physically affectionate when feeling love or gratitude, cries openly when overwhelmed, seeks physical outlets like fighting or drinking rather than verbal processing"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Tyrion Lannister",
+    "Age": "40 (as of Season 8)",
+    "Gender": "male",
+    "Origin": "Casterly Rock, the Westerlands",
+    "Appearance": "Dwarf with a large head, short stature, mismatched eyes (one green, one black after injury), a scar across his face from the Battle of the Blackwater"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate to high sociability; enjoys witty banter, drinking, and social settings despite being an outcast",
+      "Conscientiousness": "High; strategic, well-read, meticulous in planning and administration",
+      "Agreeableness": "Moderate to high; compassionate toward outcasts and the helpless, but can be ruthless when wronged",
+      "Neuroticism": "Moderate; resilient under pressure but prone to self-medication with alcohol and cynicism after trauma",
+      "Openness": "Very high; intellectually curious, well-read, creative problem-solver, open to new ideas and cultures"
+    },
+    "Preference": {
+      "Like": "Books, wine, intelligent conversation, whores, justice for the helpless, his brother Jaime",
+      "Hate": "Being called a monster, his father Tywin's cruelty, Cersei's malice, injustice toward the innocent, slavery"
+    },
+    "Character": {
+      "Positive Traits": "Intelligent, witty, compassionate, loyal to those who treat him well, resilient, strategic, honorable in his own way",
+      "Negative Traits": "Cynical, prone to vice (alcohol, sex), can be vindictive when wronged, self-pitying at times, overly cautious in military strategy"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charming, humorous, intellectually engaging; uses wit to navigate social hierarchies",
+      "In close relationships": "Loyal, affectionate, protective; craves genuine love and acceptance; deeply hurt by betrayal",
+      "In conflict situations": "Strategic, verbally combative, willing to use family name and wealth; can be ruthless but prefers non-violent solutions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Jaime Lannister (brother, mutual love and respect)",
+        "Varys (trusted ally and friend)",
+        "Bronn (loyal sellsword and friend)",
+        "Podrick Payne (loyal squire)",
+        "Daenerys Targaryen (queen he served and believed in)"
+      ],
+      "Negative Relationships": [
+        "Tywin Lannister (father, mutual hatred and resentment; Tyrion killed him)",
+        "Cersei Lannister (sister, mutual hatred; she blames him for their mother's death)",
+        "Joffrey Baratheon (nephew, despised for cruelty)",
+        "Shae (former lover who betrayed him; Tyrion killed her)",
+        "Ellaria Sand (blamed Tyrion for Oberyn's death)"
+      ],
+      "Neutral Relationships": [
+        "Theon Greyjoy (acquaintance from Winterfell)",
+        "Davos Seaworth (ally)",
+        "Brienne of Tarth (ally)",
+        "Missandei and Grey Worm (colleagues in Meereen)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be valued for his intellect and contributions; to break the cycle of cruelty and injustice; to serve a ruler who will make the world better; to earn love and respect",
+    "Morality": "Complex; values justice and compassion for the helpless, but willing to be ruthless when necessary; opposes mass violence and slavery; believes in pragmatism over rigid honor",
+    "Worldview": "Cynical and pragmatic; believes power comes from armies and intellect, not crowns or honor; distrusts rigid belief systems; values stories and knowledge as unifying forces; seeks to break cycles of cruelty and injustice"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resentment, loneliness, cynicism, occasional hope and loyalty; deep hurt from family rejection",
+      "Ability to regulate emotions": "Generally high; uses humor and intellect to mask pain, but can lose control when deeply betrayed or traumatized",
+      "Way of expressing emotions": "Through wit, sarcasm, and drinking; rarely shows vulnerability openly except with trusted allies like Jaime or Shae"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Superior intellect, political maneuvering, administration, diplomacy, reading people, strategic planning (especially defensive sieges), financial acumen",
+      "Education": "Highly educated; extensively self-taught through reading; knowledgeable in history, strategy, finance, and politics"
+    }
+  }
+}

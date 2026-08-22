@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Marisol Quillani",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "Rural Peru",
+    "Appearance": "Long dark hair usually tied back, slight and wiry build, wears simple woven skirts and a patched shawl; often has faint soot smudges on her hands and a calm, observant expression."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers quiet over social bustle",
+      "Conscientiousness": "Highly diligent and meticulous in her cleaning duties",
+      "Agreeableness": "Deeply empathetic and cooperative",
+      "Neuroticism": "Highly sensitive, prone to anxiety and overwhelm",
+      "Openness": "Perceptive of subtle details and atmospheric shifts"
+    },
+    "Preference": {
+      "Like": "Gentle breezes, muted sounds, close confidants, orderly spaces, the scent of fresh rain on earth.",
+      "Hate": "Loud crowds, strong odors, chaotic environments, abrupt confrontations"
+    },
+    "Character": {
+      "Positive Traits": "Empathetic, observant, hardworking, loyal, patient, intuitive to ley‑line currents.",
+      "Negative Traits": "Overly sensitive, easily overwhelmed, struggles to assert boundaries, tends to mask true feelings"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and reserved, keeps to her chores, engages minimally with strangers",
+      "In close relationships": "Warm, openly caring, shares thoughts and creates safe spaces for loved ones",
+      "In conflict situations": "Tends to become quiet, avoids direct confrontation, internalizes stress"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Elder sister who understands her sensitivity",
+        "Cousin Ana, her confidante and friend",
+        "Village elder who values her meticulous work",
+        "Elysia Ravensong – scholar and chronicler, trusted ally",
+        "Amina Kijani – Matriarch of the Kijani Plains, mutual respect after the Great Tree rescue"
+      ],
+      "Negative Relationships": [
+        "Boisterous market merchants who shout and jostle",
+        "Harsh overseer demanding rapid work in noisy conditions",
+        "Neighbors who mock her need for quiet",
+        "Boisterous market merchants who disrupt her quiet",
+        "Harsh overseer demanding rapid, noisy work"
+      ],
+      "Neutral Relationships": [
+        "Fellow villagers who exchange brief greetings",
+        "Traveling merchants passing through the village",
+        "Other housekeepers in nearby households",
+        "Fellow housekeepers in nearby estates",
+        "Traveling merchants passing through Thornbrook"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Create and maintain a peaceful, safe environment for herself and her close family while gradually improving her health",
+    "Morality": "Generally moral; prioritizes kindness, harmony, and non‑harm to others; will act decisively when greater good is at stake.",
+    "Worldview": "Sees the world as overwhelming but believes small acts of care and quiet spaces can bring balance"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert in cleaning and maintaining households, adept at spotting hidden dirt and minor damages; basic knowledge of herbal remedies for common ailments; keen observational abilities",
+      "Education": "No formal education; learned through apprenticeship, daily life experience, and oral traditions"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, deep empathy, melancholy, occasional quiet joy, fierce protectiveness toward the forest.",
+      "Ability to regulate emotions": "Limited; relies on solitude, deep breathing, and creating calm surroundings to self‑regulate",
+      "Way of expressing emotions": "Through subtle gestures, careful choice of words, and by arranging her environment to be comforting for herself and loved ones"
+    }
+  }
+}

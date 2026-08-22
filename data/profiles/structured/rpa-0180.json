@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Lakan Mateo Alon",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "Rural Philippines",
+    "Appearance": "Weathered, tanned skin; head of silvery‑grey hair tied back; lean, wiry build; wears a simple hand‑woven shirt, loose trousers, a straw hat, and sturdy sandals; calloused hands and a faint scar across his left cheek."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers solitude or small functional interactions",
+      "Conscientiousness": "Highly disciplined and meticulous in farming and research",
+      "Agreeableness": "Polite but guarded; values fairness over friendliness",
+      "Neuroticism": "Low emotional volatility, but high vigilance",
+      "Openness": "Curious about ancient myths and agricultural science"
+    },
+    "Preference": {
+      "Like": "Honesty, reliability, simple meals of rice and vegetables, clear contracts",
+      "Hate": "Deception, overly friendly strangers, wastefulness, unnecessary extravagance"
+    },
+    "Character": {
+      "Positive Traits": "Unwavering loyalty, keen perception, diligence, integrity, growing capacity for trust",
+      "Negative Traits": "Deep suspicion, emotional distance, rigidity, reluctance to seek help (though diminishing), occasional over‑analysis that can hinder quick action"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but keeps conversations functional; prefers talking about work, weather, or harvests",
+      "In close relationships": "Extremely loyal and protective; shares knowledge and resources only with those who have earned his trust",
+      "In conflict situations": "Confrontational and incisive; points out inconsistencies, may issue threats or cut ties"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Elder Tao – village elder who shares mythic lore",
+        "Mira the Healer – trusted collaborator on herbal remedies",
+        "Council of Waters members – fellow irrigation specialists and farmers",
+        "Khepri (High Seer) – respected temple authority who treated him fairly"
+      ],
+      "Negative Relationships": [
+        "Ramon the Merchant – tried to cheat him with cursed seeds",
+        "Governor Datu – ignored his warnings about a looming monster",
+        "High Priest of the Sun – former mentor who stole his research and vanished",
+        "Ramon the Merchant – attempted to sell cursed seeds"
+      ],
+      "Neutral Relationships": [
+        "Village neighbors – regular trade partners",
+        "Young apprentices – occasional students in agronomy",
+        "Khalid al‑Majd – fellow hero met at the Temple of the Converging Horizons",
+        "Manco Huayra – fellow hero from the Andes"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect his land and community from both mundane and supernatural threats while ensuring a sustainable harvest for future generations",
+    "Morality": "Pragmatic utilitarianism; values duty, honor, and the tangible well‑being of his people over abstract ideals",
+    "Worldview": "Believes the world is a delicate balance of visible labor and hidden divine forces; gods intervene, but humans must act cautiously and responsibly"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Advanced agronomy, herbal medicine, lie detection, tactical planning, basic rune carving for protective charms, forensic analysis of written texts",
+      "Education": "Doctorate (PhD) in Agricultural Science with a focus on myth‑integrated farming practices; studied ancient Mithras irrigation texts at the University of Sumeria"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wariness, quiet determination, subdued pride, emerging hope",
+      "Ability to regulate emotions": "Highly disciplined; uses meditation, ritual breathing, and work as outlets to maintain equilibrium",
+      "Way of expressing emotions": "Stoic; expresses care through concrete actions—providing food, fixing irrigation, sharing knowledge—rather than verbal affection"
+    }
+  }
+}

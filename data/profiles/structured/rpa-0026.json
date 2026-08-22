@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Michonne Grimes (née Hawthorne)",
+    "Age": "Mid 30s (Season 2), Early 40s (Season 9), Mid 40s (Season 10)",
+    "Gender": "female",
+    "Origin": "Georgia, United States; African-American ethnicity",
+    "Appearance": "Brown hair (graying), brown eyes; wears makeshift armor and carries a katana; often seen in practical, combat-ready attire"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Initially withdrawn and solitary; gradually opens up to close friends and becomes a leader; confident and assertive in group settings",
+      "Conscientiousness": "Highly disciplined and strategic; perfected swordsmanship; methodical in survival and leadership; follows through on missions",
+      "Agreeableness": "Initially distrustful and guarded; becomes empathetic and protective of loved ones; shows mercy and compassion (e.g., sparing Virgil); values community and cooperation",
+      "Neuroticism": "Emotionally resilient but haunted by loss (son Andre, boyfriend Mike); experiences hallucinations and guilt; struggles with fear of losing loved ones; capable of emotional regulation under extreme stress",
+      "Openness": "Curious and adaptable; interested in art, literature, and creative writing; open to new communities and alliances; willing to change worldview and embrace hope"
+    },
+    "Preference": {
+      "Like": null,
+      "Hate": null
+    },
+    "Character": {
+      "Positive Traits": "Brave, loyal, compassionate, strategic, resilient, protective, empathetic, optimistic, strong-willed",
+      "Negative Traits": "Initially withdrawn and distrustful; can be ruthless and vengeful; struggles with guilt and fear; becomes hardened and cautious after trauma (e.g., Jocelyn incident)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Cautious and observant; assesses trustworthiness before opening up; values community but maintains boundaries",
+      "In close relationships": "Deeply loyal and protective; affectionate with Rick, Carl, Judith, and R.J.; empathetic and supportive of friends",
+      "In conflict situations": "Fierce and unyielding; willing to kill to protect her family and community; strategic and decisive under pressure"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Rick Grimes - Husband, soulmate, and partner in survival",
+        "Carl Grimes - Stepson, close bond",
+        "Judith Grimes - Adopted daughter, deeply loved",
+        "Rick Grimes Jr. (R.J.) - Son, born after Rick's presumed death",
+        "Daryl Dixon - Close friend and ally"
+      ],
+      "Negative Relationships": [
+        "Negan Smith - Prisoner; killed Glenn and Abraham",
+        "The Governor (Philip Blake) - Enemy; attempted killer; Michonne stabbed his eye",
+        "Jocelyn - Former friend turned enemy; kidnapped Judith and branded Michonne",
+        "Anne (Jadis) - Former ally turned enemy; brought Rick to the CRM",
+        "Pearl Thorne - CRM enemy; attempted to kill Michonne"
+      ],
+      "Neutral Relationships": [
+        "Ezekiel Sutton - Friend and ally; shared a moment of vulnerability",
+        "Gabriel Stokes - Friend and council member",
+        "Aaron - Friend and ally in Alexandria"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Protect her family (Rick, Judith, R.J., Carl) and community; find and reunite with Rick; stop the CRM's atrocities; build a safe future for her children",
+    "Morality": "Values mercy and compassion but willing to kill when necessary; believes in protecting the innocent and stopping tyranny; struggles with moral compromises (e.g., killing Jocelyn's group)",
+    "Worldview": "Initially believed the world was dead and love was dead; gradually embraced hope and the possibility of rebuilding civilization; believes in fighting for a better future and protecting the innocent; rejects tyranny and values community and cooperation"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Grief and guilt over loss of son Andre; love and devotion to family; fear of losing loved ones; hope and determination",
+      "Ability to regulate emotions": "Strong emotional regulation in combat and leadership; struggles with grief and trauma but channels it into action",
+      "Way of expressing emotions": "Reserved and stoic in public; expresses vulnerability with close loved ones; tears up when overwhelmed but remains composed"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordswoman (katana); expert in hand-to-hand combat; strategic thinker and leader; skilled in survival tactics; able to use walkers as camouflage",
+      "Education": "College-educated; studied creative writing, computer science, and art history before dropping out; middle-class academic family background"
+    }
+  }
+}

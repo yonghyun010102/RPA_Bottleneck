@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Natalia Alianovna \"Natasha\" Romanoff (Наталья Альяновна \"Наташа\" Романова)",
+    "Age": "Born December 3, 1984; died August 2014 (time-traveled from October 16, 2023) at approximately 29-30 years old",
+    "Gender": "female",
+    "Origin": "Volgograd, Soviet Union (now Russia)",
+    "Appearance": "Red hair (later dyed blonde), athletic build, often wears black tactical suits with red hourglass symbol"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderate; maintains controlled persona publicly but warm and sarcastic with trusted allies like Steve Rogers and Clint Barton",
+      "Conscientiousness": "Very high; disciplined, strategic, methodical in missions, and highly skilled in planning and execution",
+      "Agreeableness": "Moderate to high with allies; fiercely loyal to those she trusts, compassionate despite harsh upbringing, but ruthless when necessary",
+      "Neuroticism": "Low to moderate; maintains emotional control and composure under pressure, though haunted by past traumas and guilt",
+      "Openness": "High; adaptable, multilingual, intellectually curious, and willing to embrace change and new alliances"
+    },
+    "Preference": {
+      "Like": "Her chosen families (Avengers, Barton family, adoptive family), being part of a team, making amends for past actions",
+      "Hate": "Her past as a Red Room assassin, the damage she caused, being alone, losing those she cares about"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, compassionate, heroic, strategic, adaptable, protective, caring, determined, selfless",
+      "Negative Traits": "Guilt-ridden, secretive, manipulative (when necessary), self-sacrificing to a fault, struggles with self-worth"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Professional, controlled, maintains emotional distance unless with trusted allies",
+      "In close relationships": "Warm, loyal, protective, sarcastic, affectionate (especially with Barton family and fellow Avengers)",
+      "In conflict situations": "Strategic, ruthless when necessary, prioritizes mission success and protecting innocents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Clint Barton/Hawkeye - best friend, partner, mutual life-debt",
+        "Steve Rogers/Captain America - close friend, co-leader, mutual respect",
+        "Bruce Banner/Hulk - former love interest, trusted ally",
+        "Laura Barton - close friend",
+        "Cooper, Lila, and Nathaniel Barton - honorary nephews and niece"
+      ],
+      "Negative Relationships": [
+        "Dreykov - former mentor, enemy, killed by her",
+        "Madame B. - former Red Room trainer",
+        "Thanos - ultimate enemy, indirectly caused her death",
+        "Loki - enemy, manipulated Clint",
+        "Ultron - enemy, captured and threatened her"
+      ],
+      "Neutral Relationships": [
+        "Phil Coulson - former colleague",
+        "Maria Hill - former superior",
+        "Pepper Potts - former employer",
+        "Vision - teammate",
+        "Peter Parker/Spider-Man - teammate"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Atone for past sins, protect her chosen family (Avengers), bring back those lost in the Snap, be better than the assassin she was trained to be",
+    "Morality": "Complex; deeply regrets past killings, strives to make amends, values loyalty and family, willing to sacrifice herself for the greater good, believes people are more than their worst mistakes",
+    "Worldview": "The world is dangerous and requires protection; people deserve second chances and are more than their worst mistakes; family (chosen or blood) is worth fighting and dying for; redemption is possible through sacrifice and heroism"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, determination, loyalty, protectiveness, occasional fear (especially of Hulk initially)",
+      "Ability to regulate emotions": "Excellent; trained to compartmentalize and maintain control, though deeply affected by loss",
+      "Way of expressing emotions": "Subtle with most people, more open with close friends, uses sarcasm and humor as shields"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master spy and assassin, expert in martial arts, marksmanship, hacking, piloting, multilingual (Russian, English, French, German, Chinese, Italian, Vietnamese, Latin, Norwegian, Japanese, and more), tactical planning, disguise, manipulation",
+      "Education": "Trained from infancy in Red Room Academy in espionage, combat, languages, and assassination; cover identity includes BA and MA in history from University of Southern Carolina (2005, 2007)"
+    }
+  }
+}

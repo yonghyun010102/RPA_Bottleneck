@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Clara Vought (née Risinger), known as Stormfront (formerly Liberty)",
+    "Age": "101-103 (appears late 20s to early 30s)",
+    "Gender": "female",
+    "Origin": "Berlin, Germany",
+    "Appearance": "Brown hair (later burned away), brown eyes (left eye lost), appears in late 20s to early 30s despite actual age; after injury: severely burned skin, scarred and disfigured face, missing left eye, three limbs reduced to charred stumps"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly charismatic and socially adept in public; uses charm and outspoken persona to attract followers and manipulate crowds",
+      "Conscientiousness": "Strategic and methodical in pursuing long-term ideological goals; adapts personas over decades to conceal identity and advance agenda",
+      "Agreeableness": "Extremely low; rude, sarcastic, passive-aggressive, and cruel to almost everyone; lacks empathy except for select family members",
+      "Neuroticism": "Prone to anger and sadistic pleasure in violence; becomes despondent and suicidal after permanent disability and loss of purpose",
+      "Openness": "Highly adaptive to social norms and technology across a century; skilled at masking true beliefs and changing public personas"
+    },
+    "Preference": {
+      "Like": "White supremacy, Nazi ideology, power, Homelander (romantically), her deceased husband Frederick and daughter Chloe, killing people of color, Pippi Longstocking (stated role model)",
+      "Hate": "People of color, Jews, racial inclusivity, corporate feminism, being challenged or disobeyed, 'SJWs', the Deep (implied contempt)"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, strategic, adaptive, intelligent, genuinely loved her family, strong maternal instincts (toward daughter)",
+      "Negative Traits": "Extreme racist, sadistic, cruel, manipulative, deceptive, passive-aggressive, bigoted, lacks empathy for most people, opportunistically violent, delusional about fulfilling dark prophecy"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Puts on edgy, virtuous e-girl persona for public; rude and passive-aggressive in private; makes constant criticisms and insults",
+      "In close relationships": "Shows genuine love and grief for deceased husband Frederick and daughter Chloe; maternal emotions surface when seeing babies; sexually and emotionally involved with Homelander",
+      "In conflict situations": "Aggressive, sadistic, and cruel; takes pleasure in killing; uses powers ruthlessly; flees when outmatched"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Frederick Vought (husband, deceased; loved deeply, creator who gave her Compound V)",
+        "Chloe Vought (daughter, deceased; deeply loved and grieved)",
+        "Homelander (boyfriend; romantic and sexual relationship, ideological partnership)",
+        "Soldier Boy (one-night stand, co-founded Herogasm)",
+        "Adolf Hitler, Heinrich Himmler, Joseph Goebbels (former Nazi associates)"
+      ],
+      "Negative Relationships": [
+        "Starlight (enemy, attempted victim, exposed her Nazi past)",
+        "Queen Maeve (enemy, attempted killer)",
+        "Kimiko Miyashiro (enemy, attempted victim and killer)",
+        "Billy Butcher (enemy, attempted victim and killer)",
+        "Hughie Campbell (enemy, attempted victim)"
+      ],
+      "Neutral Relationships": [
+        "Stan Edgar (Vought executive, employer)",
+        "Ashley Barrett (Vought employee)",
+        "Black Noir (former Seven colleague)",
+        "Lamplighter (collaborator at Sage Grove Center, deceased)",
+        "The Deep (Seven colleague, implied contempt)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Create an army of Aryan supermen to lead a race war and establish white supremacist dominance; fulfill Frederick Vought's vision of a master race; radicalize masses through social media",
+    "Morality": "Nazi ideology; white supremacist; believes in racial hierarchy and genocide ('final solution'); views violence against people of color as justified; individualistic pseudo-feminism",
+    "Worldview": "Believes in white supremacy and racial hierarchy; sees the world as engaged in a 'war for the culture' where white people are being 'ground down' by other races; views violence and genocide as necessary to preserve white dominance; believes in fulfilling Frederick Vought's vision of an Aryan master race"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, contempt, sadistic pleasure, grief for lost family, nostalgia for daughter",
+      "Ability to regulate emotions": "Poor regulation; prone to opportunistic violence driven by racism; becomes unresponsive when depressed",
+      "Way of expressing emotions": "Through violence, sarcasm, and condescension; shows vulnerability only regarding deceased family; expresses love through ideology and sexual dominance"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Plasma/electricity manipulation, flight, charisma, social media manipulation, acting, bilingual (German and English), public speaking, propaganda creation, long-term strategic planning",
+      "Education": "Highly intelligent and cunning; understands social norms across a century; skilled in propaganda and manipulation"
+    }
+  }
+}

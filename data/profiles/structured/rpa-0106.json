@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Arya Stark",
+    "Age": "18 (as of Season 8)",
+    "Gender": "female",
+    "Origin": "Winterfell, the North",
+    "Appearance": "Young woman; hair cut short (disguised as a boy during travels); wears practical, non-ladylike attire; carries scars from combat and training"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately introverted; prefers solitude and action over social gatherings, though forms deep bonds with select individuals",
+      "Conscientiousness": "Highly disciplined and goal-oriented; relentlessly pursues her kill list and training objectives",
+      "Agreeableness": "Low to moderate; fiercely independent, distrustful of outsiders, compassionate toward family and close allies but ruthless toward enemies",
+      "Neuroticism": "Moderate; experiences trauma and loss but channels emotions into revenge and survival; becomes increasingly detached from death",
+      "Openness": "High; curious, adventurous, rejects traditional gender roles, embraces new skills and experiences (water dancing, Faceless Men training, exploration)"
+    },
+    "Preference": {
+      "Like": "Fighting, independence, her family (Jon, Sansa, Bran, Robb, her father), her direwolf Nymeria, her sword Needle, adventure",
+      "Hate": "Traditional 'lady-like' pursuits (embroidery, sewing), being called 'milady,' those who wronged her family (Lannisters, Freys, etc.), injustice, betrayal"
+    },
+    "Character": {
+      "Positive Traits": "Brave, fiercely loyal, independent, resourceful, determined, compassionate toward innocents and loved ones, resilient, adventurous",
+      "Negative Traits": "Vengeful, cold-blooded, sadistic toward enemies, distrustful, stubborn, struggles with trauma and detachment, prone to violence"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and wary of strangers; prefers to observe and stay out of politics; independent and self-reliant",
+      "In close relationships": "Deeply loyal and affectionate with family (Jon, Sansa, Bran) and trusted friends (Gendry, Hot Pie); protective and willing to sacrifice for loved ones",
+      "In conflict situations": "Ruthless and cold-blooded toward enemies; uses psychological tactics and sadism when confronting those on her kill list; willing to kill without hesitation"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Jon Snow (half-brother, later revealed as cousin; deeply close bond)",
+        "Eddard Stark (father; loving relationship, devastated by his execution)",
+        "Sansa Stark (sister; initially quarrelsome, later reconciled and mutually supportive)",
+        "Bran Stark (brother; affectionate, reunited at Winterfell)",
+        "Robb Stark (brother; loved, devastated by his death at Red Wedding)"
+      ],
+      "Negative Relationships": [
+        "Cersei Lannister (enemy; on kill list for father's execution)",
+        "Joffrey Baratheon (enemy; on kill list for father's execution, later killed by Olenna Tyrell)",
+        "Walder Frey (enemy; killed for Red Wedding massacre)",
+        "Meryn Trant (enemy; killed for presumably killing Syrio Forel)",
+        "Gregor Clegane / The Mountain (enemy; on kill list for Harrenhal torture)"
+      ],
+      "Neutral Relationships": [
+        "Yoren (Night's Watch recruiter; helped her escape King's Landing)",
+        "Beric Dondarrion (briefly on kill list, later removed)",
+        "Thoros of Myr (briefly on kill list, later removed)",
+        "Melisandre (briefly on kill list, later removed; prophesied Arya's role in killing Night King)",
+        "Davos Seaworth (ally; witnessed her combat skills)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially seeks to reunite with family and avenge their deaths; later aims to kill everyone on her list; ultimately chooses family reunion over revenge and explores uncharted lands west of Westeros",
+    "Morality": "Complex; values family loyalty and justice; willing to kill in self-defense and revenge; becomes morally ambiguous through exposure to violence and Faceless Men philosophy; ultimately rejects complete amorality and reclaims her identity; has limits (horrified by Daenerys's massacre)",
+    "Worldview": "Believes in forging one's own destiny rather than conforming to societal expectations; rejects traditional gender roles and class distinctions; views death as the only true god ('the Many-Faced God'); values family loyalty above all; becomes disillusioned with revenge after witnessing mass carnage; ultimately chooses life and exploration over vengeance"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, grief, determination, loneliness, fear (initially), detachment (later)",
+      "Ability to regulate emotions": "Moderate to high; learns to suppress emotions through Faceless Men training but struggles with complete detachment; ultimately chooses family over vengeance",
+      "Way of expressing emotions": "Through action rather than words; expresses love via loyalty and protection; expresses rage through revenge killings; rarely cries or shows vulnerability openly"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert swordsmanship (water dancing style taught by Syrio Forel), stealth and agility, face-changing and disguise (Faceless Men training), archery, lying convincingly (game of faces), assassination, combat in darkness",
+      "Education": "Taught to read and write; trained in swordsmanship by Syrio Forel (water dancing); trained as a Faceless Man in Braavos (face-changing, lying, assassination); knowledgeable about Westerosi history"
+    }
+  }
+}

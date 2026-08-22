@@ -1,0 +1,65 @@
+# Generated experiment artifacts and model caches
+/outputs/
+/.cache/
+/CoSER/.cache/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.pkl
+*.pickle
+/models/
+/checkpoints/
+/build/
+/dist/
+*.pem
+*.key
+/keys/
+/secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Local paper copies and analysis artifacts
+/rpa_paper.pdf
+/rpa_paper_anonymous.pdf
+
+# Test and tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated benchmark data
+prepared.jsonl
+responses.jsonl
+scores.jsonl
+analysis.json
+analysis.csv

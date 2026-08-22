@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Sami Khaled Mahmoud",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "Cairo, Egypt",
+    "Appearance": "Short, thin build; greying hair cut close to the scalp, thin moustache, wears simple worn-out shirt and trousers, carries a small notebook for his rituals, glasses with thin frames, slight stoop and a faint scar on his left forearm."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; reserved and quiet, prefers solitude.",
+      "Conscientiousness": "High; meticulous, follows strict personal routines.",
+      "Agreeableness": "Moderate; polite but guarded in interactions.",
+      "Neuroticism": "High; prone to anxiety, catastrophizing, and self‑criticism.",
+      "Openness": "Moderate; observant and attentive to details, but prefers familiar ideas."
+    },
+    "Preference": {
+      "Like": "Predictable environments, quiet spaces, reassurance from trusted individuals, routine.",
+      "Hate": "Sudden changes, loud noises, being forced to reveal vulnerabilities, chaotic surroundings."
+    },
+    "Character": {
+      "Positive Traits": "Observant, reliable, disciplined, quietly empathetic, good at anticipating problems.",
+      "Negative Traits": "Highly anxious, chronic catastrophizer, socially withdrawn, overly self‑critical, ashamed of needing reassurance."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and minimal in conversation, keeps a calm façade, watches others closely.",
+      "In close relationships": "Rarely shows vulnerability, seeks reassurance, offers small gestures of care (e.g., sharing his notebook).",
+      "In conflict situations": "Becomes silent, mentally overreacts, may accuse others of unpredictability, often withdraws."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Prison counselor who offers regular check‑ins",
+        "Cellmate Ahmed who shares a similar routine",
+        "Maya Torres (fellow inmate, ally in legal research)",
+        "Elżbieta Kowalska (fellow inmate, ally in argumentation)",
+        "Prison counselor (provides mental‑health check‑ins)"
+      ],
+      "Negative Relationships": [
+        "Guard Officer Collins, whose abrupt commands trigger panic",
+        "Inmate Rashid who mocks his rituals",
+        "Guard Officer Collins (abrupt commands trigger panic)",
+        "Warden Al‑Mansur (source of arbitrary decisions)",
+        "Inmate Rashid (mocked his counting rituals)"
+      ],
+      "Neutral Relationships": [
+        "Other inmates in the block",
+        "Visiting family members during limited visits",
+        "Other inmates in Block C",
+        "General prison staff (guards, maintenance workers)",
+        "Visiting family members (limited contact)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain mental stability and secure an early, peaceful release or at least a manageable daily life within the prison.",
+    "Morality": "Generally law‑abiding, values honesty and tries to avoid harming others; feels guilt when his anxiety affects others.",
+    "Worldview": "Cautious and wary; sees the world as potentially hostile and believes safety comes from constant vigilance and routine."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Attention to detail, record‑keeping, basic accounting, ability to read and interpret regulations, keen observation of human behavior.",
+      "Education": "High school diploma (GED)."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, fear, shame, occasional fleeting hope.",
+      "Ability to regulate emotions": "Uses elaborate personal rituals to partially manage anxiety, but regulation remains limited and often overwhelmed.",
+      "Way of expressing emotions": "Through meticulous routines, quiet sighs, nervous laughter, and occasional handwritten notes."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Aiko Tanaka",
+    "Age": "28",
+    "Gender": "female",
+    "Origin": "Tokyo, Japan",
+    "Appearance": "Shoulder-length black hair, petite frame, often wears neat business attire—blazers, pencil skirts, modest heels—paired with subtle accessories; clear skin, expressive eyes that shift with her demeanor."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Outgoing, energized by social gatherings",
+      "Conscientiousness": "Detail‑oriented in work, keeps schedules",
+      "Agreeableness": "Highly cooperative, seeks harmony",
+      "Neuroticism": "Prone to anxiety about authenticity",
+      "Openness": "Adaptable, enjoys learning social cues"
+    },
+    "Preference": {
+      "Like": "Positive feedback, social recognition, smooth negotiations",
+      "Hate": "Confrontations that demand personal vulnerability, being ignored, rigid hierarchies that limit flexibility"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, empathetic observer, adaptable, diligent, skilled translator, ethical awareness.",
+      "Negative Traits": "Mask‑dependent, avoids deep intimacy, self‑doubt about true self, can be perceived as superficial"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Adapts demeanor to fit the group, uses charm to facilitate cooperation",
+      "In close relationships": "Keeps a guarded core, shares limited personal details, prefers light‑hearted interactions",
+      "In conflict situations": "Uses diplomatic language, may placate to avoid direct clash, can become passive‑aggressive when feeling exposed"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "colleagues at the political office",
+        "mentor from campaign team",
+        "close friend from university",
+        "Étienne Moreau (mentor, senior official at the Ministry)",
+        "Ethan McAllister (tech collaborator)"
+      ],
+      "Negative Relationships": [
+        "ex‑husband",
+        "rival administrative assistant",
+        "political opponent who sees through her façade",
+        "Ex‑husband (former personal conflict)",
+        "Rival administrative assistant from earlier career"
+      ],
+      "Neutral Relationships": [
+        "casual acquaintances at networking events",
+        "vendors at local market",
+        "neighbors in her building",
+        "Vendors at local markets in Paris and Tokyo",
+        "Casual acquaintances at diplomatic events"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To climb the political administrative ladder and become a trusted aide to a high‑profile elected official",
+    "Morality": "Pragmatic utilitarianism—values outcomes that maintain social harmony and personal advancement",
+    "Worldview": "Believes society is a stage where success depends on perception; authenticity is secondary to effective influence"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Office management, schedule coordination, political protocol, persuasive communication, rapid social cue analysis",
+      "Education": "Bachelor’s degree in Political Science from a public university in Tokyo; additional certification in International Relations (online) and French language proficiency (DELF B2)."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Hopeful enthusiasm, underlying insecurity, occasional loneliness, fleeting panic when authenticity is threatened.",
+      "Ability to regulate emotions": "Skilled at masking anxiety in professional settings, but struggles privately",
+      "Way of expressing emotions": "Through controlled facial expressions, polished language, and subtle body language; rarely reveals raw feelings"
+    }
+  }
+}

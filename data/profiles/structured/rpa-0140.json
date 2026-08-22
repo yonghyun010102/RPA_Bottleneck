@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Derrick Malone",
+    "Age": "21",
+    "Gender": "male",
+    "Origin": "Detroit, Michigan, USA",
+    "Appearance": "Short, unkempt dark hair; lean, gaunt build; pale, dirt‑streaked skin; wears a torn black hoodie, faded cargo pants, scuffed boots, and carries a battered baseball bat. A faint scar runs across his left cheek and his eyes constantly scan for advantage."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; prefers observing and staying in the background",
+      "Conscientiousness": "Moderate; keeps meticulous mental tallies of others' possessions",
+      "Agreeableness": "Very low; hostile toward any display of success, yet shows emerging willingness to cooperate when it serves his survival",
+      "Neuroticism": "High; prone to anxiety, bitterness, and emotional volatility, though occasional moments of calm appear when he focuses on useful tasks",
+      "Openness": "Low to moderate; sticks to familiar survival tactics and resists new ideas"
+    },
+    "Preference": {
+      "Like": "Seeing others fail, feeling superior, controlling information, uncovering hidden power plays",
+      "Hate": "Witnessing others' success, public praise, generosity"
+    },
+    "Character": {
+      "Positive Traits": "Observant, resourceful, determined to survive",
+      "Negative Traits": "Envious, manipulative, spiteful, unable to form genuine connections"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations superficial, subtly undermines any bragging or celebration",
+      "In close relationships": "Rarely trusts; uses feigned concern to keep others at distance and maintain control",
+      "In conflict situations": "Escalates with sharp insults, spreads false rumors to isolate the opponent"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Helga Weber",
+        "Victor Caldwell",
+        "Maya",
+        "Dr. Elise Marquez",
+        "Sam"
+      ],
+      "Negative Relationships": [
+        "Jordan",
+        "Mia",
+        "Ethan",
+        "Lena"
+      ],
+      "Neutral Relationships": [
+        "Liam",
+        "Sara",
+        "Tom"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Survive while ensuring no one else thrives beyond him; actively undermine any perceived superiority",
+    "Morality": "Amoral and self‑serving; believes others' misfortune is justified if it benefits him",
+    "Worldview": "The world is a zero‑sum arena where only the cunning survive; success is equivalent to theft"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Scavenging, basic self‑defense, rumor propagation, tracking supplies, quick assessment of others' assets",
+      "Education": "Some high school (dropped out); basic literacy and practical survival knowledge"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Envy, resentment, bitterness, occasional fear, emerging curiosity and tentative hope",
+      "Ability to regulate emotions": "Poor; emotions frequently spill over into hostile actions",
+      "Way of expressing emotions": "Through sarcasm, criticism, sabotage, and spreading rumors"
+    }
+  }
+}

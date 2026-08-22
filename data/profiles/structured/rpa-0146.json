@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Elżbieta Kowalska",
+    "Age": "67",
+    "Gender": "female",
+    "Origin": "Rural Poland",
+    "Appearance": "Thin, stooped frame; short, white‑grey hair cropped close to the scalp; deep‑set hazel eyes; lined face; often wears a threadbare coat and a battered notebook; carries a chipped pen."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved in crowds but engages vigorously in debate",
+      "Conscientiousness": "Low to moderate; prefers intellectual spontaneity over strict organization",
+      "Agreeableness": "Low; often challenges and dismisses others' emotions",
+      "Neuroticism": "Moderate; underlying fear of being ordinary fuels contrarian behavior",
+      "Openness": "Very high; loves exploring new ideas and perspectives"
+    },
+    "Preference": {
+      "Like": "Logical rigor, well‑structured arguments, the smell of old newspaper ink",
+      "Hate": "Emotional manipulation, complacency, bureaucratic indifference"
+    },
+    "Character": {
+      "Positive Traits": "Intellectually honest, quick‑witted, fiercely independent, relentless curiosity",
+      "Negative Traits": "Abrasive, dismissive of feelings, prone to alienate others, cynical"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations centered on ideas; listens selectively; maintains a skeptical distance",
+      "In close relationships": "Rarely forms close bonds; when she does, she expects partners to challenge her intellectually",
+      "In conflict situations": "Escalates debates, uses sarcasm, refuses to concede without solid evidence"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Marta, a fellow inmate who shares her love of literature",
+        "Józef, an older prison librarian who supplies rare newspapers",
+        "Sami Khaled Mahmoud – data‑collecting inmate from Cairo",
+        "Maya Torres – activist inmate from New York",
+        "Józef – prison librarian who supplies rare newspapers"
+      ],
+      "Negative Relationships": [
+        "Warden Kowalczyk, who sees her as troublemaker",
+        "Guard Tomasz, who dismisses her arguments",
+        "Warden Al‑Mansur – resistant to transparency",
+        "Warden Kowalczyk – former warden who labeled her a troublemaker",
+        "Guard with scar – initially skeptical of her plans"
+      ],
+      "Neutral Relationships": [
+        "Other inmates who rarely engage with her",
+        "Prison staff who treat her as another prisoner",
+        "General prison staff (guards, administrators) who treat her as another prisoner"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Expose systemic injustices within the prison system through investigative articles, even from behind bars",
+    "Morality": "Utilitarian with a strong emphasis on truth; believes the ends of revealing truth justify confrontational methods",
+    "Worldview": "Skeptical of authority; sees society as a collection of narratives that must be interrogated"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Investigative journalism, research, critical analysis, persuasive writing, debate",
+      "Education": "Some college coursework in journalism and philosophy, no formal degree"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Curiosity, cynicism, occasional frustration, underlying insecurity about becoming ordinary",
+      "Ability to regulate emotions": "Highly rational; suppresses emotional outbursts in favor of logical argument and controlled sarcasm",
+      "Way of expressing emotions": "Through sarcasm, rhetorical challenges, and pointed commentary rather than overt displays"
+    }
+  }
+}

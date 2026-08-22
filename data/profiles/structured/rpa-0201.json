@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Lukas Baumann",
+    "Age": "24",
+    "Gender": "male",
+    "Origin": "Munich, Germany",
+    "Appearance": "Medium‑length brown hair, soft hazel eyes, slender build; usually dressed in casual button‑down shirts, jeans, and a smartwatch; occasionally wears thin‑framed glasses."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers deep one‑on‑one connections over large crowds",
+      "Conscientiousness": "High; diligent, responsible, and detail‑oriented in client work",
+      "Agreeableness": "Very high; naturally compassionate and eager to help",
+      "Neuroticism": "High; sensitive to emotional stress and prone to anxiety",
+      "Openness": "High; curious about human behavior, enjoys arts and new experiences"
+    },
+    "Preference": {
+      "Like": "Helping others in crisis, quiet coffee moments, authentic conversations, the smell of popcorn mingling with studio tar.",
+      "Hate": "Superficial interactions, conflict, being ignored or dismissed"
+    },
+    "Character": {
+      "Positive Traits": "Deep empathy, strong compassion, dedication, reliability, keen listening skills, ability to stay present for others.",
+      "Negative Traits": "Poor boundary management, over‑extension, chronic guilt, neglect of own needs, tendency to internalize others’ trauma, occasional self‑critical rumination."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Warm, attentive, often mirrors the emotions of those around him; offers gentle humor to ease tension.",
+      "In close relationships": "Protective and over‑giving, sometimes loses sense of his own feelings, seeks reassurance that he is needed.",
+      "In conflict situations": "Tends to become defensive, may shut down or over‑apologize to restore peace"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Clients seeking emotional support",
+        "Colleagues in the social work department",
+        "Close friend Anna (a fellow therapist)",
+        "Mentor Dr. Keller",
+        "Arthur “Artie” Finch – street‑vendor friend who supplies hot dogs and comic relief"
+      ],
+      "Negative Relationships": [
+        "People who exploit his empathy for personal gain",
+        "Supervisors demanding overtime without regard for his well‑being",
+        "Clients who repeatedly exploit his empathy without regard for his limits",
+        "Studio executives who demand immediate solutions without considering his well‑being",
+        "Studio executives who demand immediate solutions without considering his mental health"
+      ],
+      "Neutral Relationships": [
+        "Industry acquaintances at networking events",
+        "Neighbors in his building",
+        "Casual acquaintances from the gym",
+        "Fellow staff at the Actors’ Wellness Center",
+        "Tourists and passing crew members at Artie's cart"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Create safe emotional spaces for people in crisis while learning to balance his own needs",
+    "Morality": "Altruistic and principled; believes in helping others even at personal cost",
+    "Worldview": "Emotions are contagious; humanity is interconnected, and supporting one person can ripple positively through the community"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Crisis intervention, active listening, basic counseling techniques, empathy mapping, cultural competence within the entertainment sector",
+      "Education": "Completed two years of college coursework in social work; holds a certification in mental‑health first aid"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Empathy, compassion fatigue, anxiety, occasional sadness from absorbed emotions, guilt about taking personal time.",
+      "Ability to regulate emotions": "Struggles with regulation; relies on scheduled alone time, mindfulness, and occasional therapy to regain equilibrium",
+      "Way of expressing emotions": "Verbal reassurance, gentle body language, offering practical help, and writing reflective journal entries"
+    }
+  }
+}

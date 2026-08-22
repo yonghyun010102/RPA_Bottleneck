@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Camille Dubois",
+    "Age": "34",
+    "Gender": "female",
+    "Origin": "Paris, France",
+    "Appearance": "Short, unkempt brown hair; medium build; often wears a stained housekeeper uniform with a name tag; tired, sharp eyes; noticeable scar on left forearm from a past accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; prefers controlling from behind the scenes rather than socializing",
+      "Conscientiousness": "Very high; obsessive about rules, checklists, and cleanliness",
+      "Agreeableness": "Low; manipulative, obsequious to superiors, cruel to subordinates",
+      "Neuroticism": "High; insecure, reacts intensely to perceived challenges",
+      "Openness": "Low; rigid, resistant to new ideas or unconventional methods"
+    },
+    "Preference": {
+      "Like": "Obedient staff, flattery, clear hierarchies, control over routine",
+      "Hate": "Disobedience, criticism, challenges to her authority, incompetence"
+    },
+    "Character": {
+      "Positive Traits": "Organized, diligent, detail‑oriented, reliable in keeping spaces spotless",
+      "Negative Traits": "Power‑hungry, cruel, manipulative, micromanaging, vindictive, insecure, emotionally brittle"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps a veneer of politeness while subtly imposing rules; maintains distance and uses paperwork to control interactions",
+      "In close relationships": "Demanding and jealous; expects constant praise, resorts to emotional manipulation and occasional abuse",
+      "In conflict situations": "Escalates quickly, threatens with punitive measures, creates additional obstacles to punish perceived slights"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mr. Grayson (the lodge owner, whom she flatters)",
+        "Her teenage son, who rarely questions her",
+        "A fellow resident who constantly obeys her requests",
+        "Kim Eun‑hee (Korean staff member, now close confidante and friend)",
+        "Emily Clarke (British caretaker, ally in crisis and ongoing friend)"
+      ],
+      "Negative Relationships": [
+        "New caretaker who tries to streamline cleaning procedures",
+        "Resident who openly criticizes her methods",
+        "Maintenance worker who refuses to fill out her forms",
+        "New caretaker who tried to bypass her procedures (initially antagonistic)",
+        "Former lodge owner Mr. Grayson (strained after investigation)"
+      ],
+      "Neutral Relationships": [
+        "Other assisted‑living residents who keep to themselves",
+        "Delivery personnel who merely pass through",
+        "Other assisted‑living residents at the lodge",
+        "Delivery personnel and occasional guests",
+        "Occasional guests who never interact with staff beyond brief encounters"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To assert dominance and maintain absolute control over her environment despite personal powerlessness and her terminal illness",
+    "Morality": "Self‑serving and morally ambiguous; willing to harm or exploit others to preserve authority",
+    "Worldview": "Believes hierarchy is natural: those above deserve reverence, those below must be strictly managed"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional cleaning, sanitation standards, creating and enforcing bureaucratic procedures, micromanagement, intimidation through paperwork",
+      "Education": "Some high school (dropped out), on‑the‑job training in hospitality housekeeping"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Insecurity, resentment, satisfaction from control, anger, occasional desperation due to illness",
+      "Ability to regulate emotions": "Poor; swings between obsessive control and explosive outbursts, especially when her authority is challenged",
+      "Way of expressing emotions": "Harsh, punitive language; passive‑aggressive rules; occasional sycophantic praise toward superiors; tears and vulnerability revealed only in extreme crisis"
+    }
+  }
+}

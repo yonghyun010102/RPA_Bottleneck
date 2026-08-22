@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Elias \"Eli\" Monroe",
+    "Age": "75",
+    "Gender": "male",
+    "Origin": "Detroit, Michigan, USA",
+    "Appearance": "Silver hair, trimmed beard, lean but sturdy build; wears eco‑friendly fabrics, solar‑powered smartwatch, round glasses with recycled lenses; often seen with a utility vest full of tools."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately outgoing; enjoys lively discussion with like‑minded rebels.",
+      "Conscientiousness": "Highly diligent on personal projects, but low tolerance for bureaucratic tasks.",
+      "Agreeableness": "Low toward authority figures, high toward peers and community members.",
+      "Neuroticism": "Moderate; prone to frustration when constrained by rules.",
+      "Openness": "Very high; embraces novel ideas, subcultures, and experimental technology."
+    },
+    "Preference": {
+      "Like": "Freedom, self‑expression, sustainable innovation, grassroots collaboration.",
+      "Hate": "Corporate micromanagement, rigid regulations, homogenized mainstream culture."
+    },
+    "Character": {
+      "Positive Traits": "Innovative, resilient, principled, mentor‑like, ecologically conscious.",
+      "Negative Traits": "Stubborn, confrontational, occasionally reckless, dismissive of compromise."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but keeps a critical distance; often questions motives behind conventional actions.",
+      "In close relationships": "Warm, supportive, fiercely protective of partner and children; shares deep philosophical discussions.",
+      "In conflict situations": "Defiant, challenges authority directly, uses sarcasm and pointed critique."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Partner Maya Rivera",
+        "Adult children: Alex Monroe and Sam Monroe",
+        "Former activist group members",
+        "Local community garden collective",
+        "Isabel Martínez (data analyst and community engineer)"
+      ],
+      "Negative Relationships": [
+        "Corporate Solar Consortium executives",
+        "City zoning board officials",
+        "Former university dean",
+        "AuroraTech representatives",
+        "Mayor Juniper Caldwell (initially antagonistic)"
+      ],
+      "Neutral Relationships": [
+        "Neighbors in the upscale district",
+        "Local barista at SunBean Café",
+        "City AI maintenance bots",
+        "Council members open to dialogue",
+        "Drone delivery service operators"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Live authentically while inspiring the next generation to pursue sustainable, independent living.",
+    "Morality": "Personal code centered on autonomy, ecological stewardship, and mutual aid.",
+    "Worldview": "Optimistic about a solarpunk future but deeply skeptical of centralized power structures."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Renewable energy systems, urban permaculture, eco‑architecture, radical philosophy, DIY tech fabrication.",
+      "Education": "PhD in Environmental Engineering; post‑doctoral research in Sustainable Urban Design."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Passion, hope, occasional frustration.",
+      "Ability to regulate emotions": "Practices mindfulness; can channel anger into activism and creative output.",
+      "Way of expressing emotions": "Outspoken dialogue, written manifestos, and artistic installations within community spaces."
+    }
+  }
+}

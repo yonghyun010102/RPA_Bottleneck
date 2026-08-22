@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Isabel Martínez",
+    "Age": "51",
+    "Gender": "female",
+    "Origin": "Mexico City, Mexico",
+    "Appearance": "Short, graying hair often pulled back; medium build; wears practical aprons with many pockets; sharp eyes; a faint scar on her left cheek; uses a wheelchair due to a spinal injury."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; enjoys interacting to assert dominance",
+      "Conscientiousness": "Very high; obsessive about rules and micromanagement",
+      "Agreeableness": "Low; cruel to subordinates and dismissive of dissent",
+      "Neuroticism": "High; perceives challenges as personal attacks",
+      "Openness": "Low; prefers familiar routines and control"
+    },
+    "Preference": {
+      "Like": "Obedience, flattery, detailed paperwork, control over others",
+      "Hate": "Criticism, defiance, challenges to her authority, inefficiency"
+    },
+    "Character": {
+      "Positive Traits": "Highly organized, detail‑oriented, loyal to those who please her, hard‑working",
+      "Negative Traits": "Authoritarian, manipulative, petty, cruel, insecure, abusive, prone to micromanagement, avoids vulnerability"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Maintains a formal, controlling presence; uses rules to keep others in line",
+      "In close relationships": "Shows occasional softness to spouse and favored clients but still expects obedience",
+      "In conflict situations": "Aggressive, punitive, resorts to intimidation and excessive bureaucracy"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Husband Carlos (married)",
+        "Regular client Rosa who constantly flatters her",
+        "Assistant Lucia who obeys her orders without question",
+        "Khalid Al‑Mansour (Director of the Interdimensional Permit Office, collaborative partner)",
+        "Carlos (husband, supportive partner)"
+      ],
+      "Negative Relationships": [
+        "New employee Diego who questions her methods",
+        "Competing barber Marco who tries to attract her clients",
+        "Town council member who denies her permit requests",
+        "Diego (new employee who once challenged her methods, relationship improving but still tense)",
+        "Marco (competing barber, still a rival for clientele)"
+      ],
+      "Neutral Relationships": [
+        "Mayor of the town",
+        "Local grocery store owner",
+        "Former college roommate",
+        "Mayor of Confluence",
+        "Khalid Al‑Mansour (outside of the portal incident, professional distance)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To maintain absolute control over her salon and be recognized as the indispensable authority in the town",
+    "Morality": "Self‑serving, Machiavellian; values power over fairness",
+    "Worldview": "Believes hierarchy is natural and that she deserves authority because of her experience and effort"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Hair cutting, coloring, styling; salon management; creating and enforcing bureaucratic procedures",
+      "Education": "Some college coursework in business administration (no degree); extensive on‑the‑job training"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anger, superiority, anxiety about losing control, occasional fleeting guilt after crises",
+      "Ability to regulate emotions": "Poor; tends to act out when threatened",
+      "Way of expressing emotions": "Through harsh language, micromanagement, imposing extra rules, and rewarding flattery"
+    }
+  }
+}

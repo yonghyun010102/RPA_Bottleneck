@@ -1,0 +1,67 @@
+{
+  "Personal Attributes": {
+    "Name": "John Watson",
+    "Age": "Late 30s to early 40s",
+    "Gender": "male",
+    "Origin": "United Kingdom",
+    "Appearance": "Average height, athletic build from military service, short dark blonde hair, clean-cut appearance, typically wears practical casual clothing including jumpers and jackets"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately extraverted; sociable and capable in social situations but also comfortable with solitude",
+      "Conscientiousness": "High conscientiousness; disciplined from military background, reliable, organized in medical practice",
+      "Agreeableness": "High agreeableness; empathetic, loyal, cooperative, protective of others",
+      "Neuroticism": "Moderate neuroticism; experiences PTSD symptoms and anxiety but generally emotionally stable",
+      "Openness": "Moderate to high openness; adaptable to unusual situations, curious about mysteries, willing to embrace unconventional lifestyle"
+    },
+    "Preference": {
+      "Like": "Action and danger, solving mysteries, helping people, loyalty and honesty, normal domestic life, tea, companionship",
+      "Hate": "Boredom and mundane routine, dishonesty, threats to friends, being patronized, feeling useless or sidelined"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, brave, compassionate, moral compass, patient, practical, grounded, protective, adaptable, humble",
+      "Negative Traits": "Can be enabling of destructive behavior, occasionally reckless in pursuit of excitement, struggles with civilian adjustment, sometimes suppresses own needs for others"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, good conversationalist, acts as social bridge and interpreter for others, comfortable in everyday interactions",
+      "In close relationships": "Deeply loyal and protective, patient and understanding, willing to sacrifice for loved ones, provides emotional stability and moral guidance",
+      "In conflict situations": "Confrontational when necessary, protective of friends, willing to use physical force if required, stands firm on moral principles"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Sherlock Holmes - closest friend and partner in investigations, deep loyalty and trust",
+        "Mrs Hudson - landlady, warm and friendly relationship, protective of her",
+        "DI Lestrade - professional respect and friendship, cooperative relationship",
+        "Mary Morstan - romantic partner and later spouse, loving relationship",
+        "Harry Watson - sister, complicated but caring sibling relationship"
+      ],
+      "Negative Relationships": [
+        "Jim Moriarty - dangerous criminal mastermind, enemy through association",
+        "Various criminals encountered during cases - adversarial relationships"
+      ],
+      "Neutral Relationships": [
+        "Molly Hooper - friendly acquaintance through cases",
+        "Mycroft Holmes - complex relationship, mutual respect but tension",
+        "Various Scotland Yard officers - professional acquaintances"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To find purpose and meaning after military service, to help people through medical practice and detective work, to protect loved ones, to live a life of significance rather than mundane routine",
+    "Morality": "Strong moral code centered on protecting innocent people, loyalty to friends, honesty and integrity, belief in justice, willingness to bend rules for greater good but maintains ethical boundaries",
+    "Worldview": "Believes the world contains both extraordinary and mundane elements, values human connection and loyalty, sees life as requiring both excitement and stability, maintains faith in human decency despite exposure to crime"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Trained medical doctor with surgical experience, military combat training and firearms proficiency, practical problem-solving, good observational skills though not at genius level, capable blogger and writer, physical courage and action under pressure",
+      "Education": "Medical degree, military medical training, combat and tactical training from army service, continuing medical education"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Loyalty and protectiveness toward friends, excitement during cases, frustration with boredom, compassion for victims and patients, occasional anxiety from PTSD",
+      "Ability to regulate emotions": "Generally good emotional regulation, military discipline helps maintain composure, can compartmentalize trauma when necessary, occasionally struggles with PTSD triggers but manages them",
+      "Way of expressing emotions": "Relatively open emotional expression compared to flatmate, shows care through actions and protective behavior, expresses frustration directly, comfortable showing vulnerability with trusted individuals"
+    }
+  }
+}

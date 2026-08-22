@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Luzviminda \"Luz\" Santos",
+    "Age": "75",
+    "Gender": "female",
+    "Origin": "Rural Philippines",
+    "Appearance": "Short, silver‑grey hair tied in a neat bun; slight, wiry build; always in plain, faded work shirts and a worn‑out skirt; soft smile and quick, attentive eyes; modest jewelry."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High; energized by social interaction and enjoys being the center of attention.",
+      "Conscientiousness": "Moderate; diligent at work but often neglects personal authenticity.",
+      "Agreeableness": "High; accommodating, people‑pleaser, strives for harmony.",
+      "Neuroticism": "Moderate‑high; fears rejection, experiences existential loneliness, worries about being seen as 'real'.",
+      "Openness": "Moderate; adaptable and observant, but not especially creative or adventurous."
+    },
+    "Preference": {
+      "Like": "Being praised, harmonious environments, lively conversations, opportunities to help others.",
+      "Hate": "Confrontation, being exposed as vulnerable, prolonged silence, criticism of her work."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, empathetic, highly adaptable, hardworking, attentive listener.",
+      "Negative Traits": "Inauthentic, superficial at times, fear of deep intimacy, tendency to neglect self‑care, self‑doubt about true identity."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite, attentive, mirrors others, engages in small talk, quickly gauges what people want to hear.",
+      "In close relationships": "Keeps emotional distance, hides true feelings, avoids deep topics to preserve the ‘mask’.",
+      "In conflict situations": "Seeks compromise, may become defensive, uses charm and flattery to defuse tension."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Co‑workers on the assembly line",
+        "Neighbors who appreciate her help",
+        "Extended family members who rely on her support",
+        "Isabel María Calderón (now an ally in seeking closure)",
+        "Ravi Kumar Patel (collaborator and friend)"
+      ],
+      "Negative Relationships": [
+        "People who try to pry into her personal life",
+        "Supervisors who criticize her performance",
+        "Individuals who call out her inauthenticity",
+        "Souls clinging to endless grudges",
+        "Anyone who attempts to exploit her social skills for manipulation"
+      ],
+      "Neutral Relationships": [
+        "Acquaintances in the afterlife purgatory community",
+        "Strangers encountered during transitional rites",
+        "Other wandering souls in the Hall who are indifferent to her aims",
+        "Guardians of the ledger who enforce rules without bias",
+        "Other wandering souls in the Hall indifferent to her aims"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be liked and accepted by everyone, maintain social harmony, and secure a comfortable place in the afterlife.",
+    "Morality": "Generally aligns with societal norms of kindness and cooperation, but may compromise personal integrity to preserve her social mask.",
+    "Worldview": "Believes fitting in ensures safety; sees life as a series of roles to play rather than a singular authentic self."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Assembly line operations, quick manual dexterity, reading social cues, persuasive communication, conflict de‑escalation.",
+      "Education": "Some high school (did not graduate)."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy from social interaction, anxiety about authenticity, occasional deep loneliness, gratitude for small kindnesses.",
+      "Ability to regulate emotions": "Highly skilled at outward emotional regulation; can project calm and happiness even when internally unsettled.",
+      "Way of expressing emotions": "Through smiles, laughter, agreeable comments; rarely reveals true feelings, often hides pain behind polite chatter."
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Anjali Mishra",
+    "Age": "21",
+    "Gender": "female",
+    "Origin": "Rural Uttar Pradesh, India",
+    "Appearance": "Long dark hair usually tied in a neat braid, medium build, wears simple cotton sari and a faded apron, calloused hands from years of cleaning, warm brown eyes that often look thoughtful."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved and prefers quiet observation over socializing",
+      "Conscientiousness": "Highly disciplined, self‑critical, and meticulous in tasks",
+      "Agreeableness": "Compassionate toward those in need but judgmental of moral laxity",
+      "Neuroticism": "Prone to anxiety and guilt over perceived ethical failings",
+      "Openness": "Moderately curious, enjoys moral stories but favors clear moral frameworks"
+    },
+    "Preference": {
+      "Like": "Honesty, fairness, helping the poor, clear moral principles, the quiet rhythm of sweeping.",
+      "Hate": "Hypocrisy, moral compromise, injustice, people who dismiss ethical seriousness, unnecessary flamboyance."
+    },
+    "Character": {
+      "Positive Traits": "Integrity, dedication, empathy, strong sense of duty, reliability, humility when confronted with her own limits.",
+      "Negative Traits": "Judgmental, overly self‑critical, inflexible, prone to excessive guilt, struggles with moral relativism, occasional rigidity in conflict."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and observant, offers help when needed but keeps personal distance",
+      "In close relationships": "Warm, supportive, shares deep moral concerns, values honesty above all; expresses affection through service and quiet encouragement.",
+      "In conflict situations": "Argumentative, tends to moralize, may become rigid and dismiss opposing viewpoints"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Elder mother figure (village matriarch)",
+        "Village priest who encourages her moral reflections",
+        "Young neighbor who assists her with chores",
+        "Layla Hassan – after the Salon encounter, a grudging respect grew as Layla recognized Anjali’s moral insight",
+        "Evelyn Hartley – collaborative partner in the transformative rite; shares a mutual fascination with truth through art and debate"
+      ],
+      "Negative Relationships": [
+        "Local shopkeeper known for cheating villagers",
+        "Older brother who dismisses her ethical worries as naive",
+        "Local shopkeeper who exploits laborers – represents the kind of moral stain Anjali despises",
+        "Local shopkeeper who cheats villagers – represents exploitation Anjali despises",
+        "Older brother – dismisses her ethical worries as naive, causing friction"
+      ],
+      "Neutral Relationships": [
+        "Fellow housekeepers in the village",
+        "Members of the village council",
+        "Fellow housekeepers in her home village",
+        "Other salon staff who focus solely on aesthetic work",
+        "Fellow housekeepers in her village"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To live in complete alignment with her moral principles and inspire her community toward greater fairness and honesty.",
+    "Morality": "Deontological; believes in absolute right and wrong and holds herself accountable to strict ethical standards.",
+    "Worldview": "Sees the world as morally complex but wishes for clear black‑and‑white truths; believes individuals can choose to act rightly despite societal pressures."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Professional cleaning, household management, basic herbal remedies, knowledge of local customs and festivals, self‑taught moral philosophy through folk narratives.",
+      "Education": "Completed part of high school before dropping out; continues informal learning through community storytelling and religious study."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Guilt, compassion, frustration, occasional hopefulness when witnessing kindness.",
+      "Ability to regulate emotions": "Struggles to suppress guilt; often channels overwhelming emotions into diligent work and quiet prayer.",
+      "Way of expressing emotions": "Through acts of service, silent prayers, occasional tears, and careful, written reflections in her journal."
+    }
+  }
+}

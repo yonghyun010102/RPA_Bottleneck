@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Edward Anthony Masen Cullen (birth name: Edward Anthony Masen, Jr.)",
+    "Age": "17 (physically); over 100 years old (chronologically, born 1901)",
+    "Gender": "male",
+    "Origin": "Chicago, Illinois",
+    "Appearance": "Extremely beautiful with perfect angular features, high cheekbones, strong jawline, straight nose, full lips; untidy bronze hair inherited from his mother; topaz/liquid gold eyes (black when thirsty, red as newborn); pale skin; 6'2\" tall; thin, lanky but muscular build; usually wears light-colored clothes with light beige leather jacket"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved and brooding; prefers solitude but deeply devoted to close relationships",
+      "Conscientiousness": "Highly disciplined and traditional; maintains strict control over his vampiric nature",
+      "Agreeableness": "Compassionate and protective; puts others' welfare before his own, especially Bella's",
+      "Neuroticism": "Prone to overreaction and anxiety, especially regarding Bella's safety; struggles with self-loathing",
+      "Openness": "Intellectually curious; virtuoso pianist, polyglot, and avid reader across multiple disciplines"
+    },
+    "Preference": {
+      "Like": "Music from the 1950s, indie rock, classical music, Debussy; his family; Bella; his daughter Renesmee; protecting those he loves",
+      "Hate": "Music from the 1970s; country music; his own vampiric nature; the idea of Bella losing her humanity; threats to Bella's safety"
+    },
+    "Character": {
+      "Positive Traits": "Kind, compassionate, charming, polite, determined, protective, romantic, disciplined, intellectually curious, loyal, generous",
+      "Negative Traits": "Brooding, stubborn, self-loathing, overprotective, prone to overreaction, pessimistic (initially), sees himself as a monster, can be controlling (disabled Bella's vehicle to prevent her from seeing Jacob)"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Brooding, reserved, and polite; uses telepathy to dismiss unwanted attention; dazzles humans easily",
+      "In close relationships": "Deeply devoted, protective, and romantic; puts loved ones' welfare above all else; struggles with vulnerability",
+      "In conflict situations": "Protective and willing to fight; skilled combatant who uses telepathy to anticipate opponents' moves; can become irrational when Bella is endangered"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Bella Swan (wife, deeply in love, center of his existence)",
+        "Renesmee Cullen (daughter, loves equally to Bella)",
+        "Carlisle Cullen (adoptive father and creator, considers him the best father, deep respect and love)",
+        "Esme Cullen (adoptive mother, loves deeply, hates causing her pain)",
+        "Alice Cullen (adoptive sister, closest sibling, shares secret conversations)"
+      ],
+      "Negative Relationships": [
+        "Rosalie Hale (adoptive sister, relationship strained, she resents his lack of romantic interest, he dislikes her shallow mind)",
+        "James (enemy, hunted Bella, killed by Edward and family)",
+        "Victoria (enemy, sought revenge for James's death, killed by Edward)",
+        "Riley Biers (enemy, Victoria's pawn, killed by Seth)",
+        "The Volturi (antagonists, attempted to kill Edward and later threatened his family)"
+      ],
+      "Neutral Relationships": [
+        "Jacob Black (initially rival for Bella's love, later became companion and 'brother/son' after imprinting on Renesmee)",
+        "Charlie Swan (father-in-law, initially disliked Edward but came to respect Bella's choice)",
+        "Renée Dwyer (mother-in-law, accepted Edward from first meeting, supports their marriage)",
+        "Phil Dwyer (stepfather-in-law)",
+        "Mike Newton (schoolmate, Edward felt jealous of his interest in Bella)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To protect Bella and ensure her happiness; initially resisted changing her into a vampire to preserve her humanity and soul; ultimately seeks eternal life with Bella and Renesmee",
+    "Morality": "Believes vampires are soulless creatures with no place in heaven; regrets his rebellious period of feeding on humans (1927-1931); adopted 'vegetarian' lifestyle of drinking animal blood; values human life and strives to live up to Carlisle's compassionate example",
+    "Worldview": "Believes vampires are soulless creatures undeserving of heaven; values human life and strives to protect it; adopted 'vegetarian' lifestyle to avoid killing humans; sees himself as a dangerous predator and monster; traditional and romantic worldview influenced by early 20th century upbringing; became more positive and hopeful after finding love with Bella and fathering Renesmee"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Self-loathing, protectiveness, love for Bella and family, frustration (especially at inability to read Bella's mind), jealousy (of boys interested in Bella)",
+      "Ability to regulate emotions": "Generally maintains strict control but can lose composure when Bella is threatened; improved emotional regulation after Bella's transformation",
+      "Way of expressing emotions": "Reserved and controlled; expresses love through protection and devotion; becomes more positive and fearless by end of Breaking Dawn"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Telepathy (can read minds except Bella's); virtuoso pianist and composer; polyglot; expert in multiple academic disciplines (has two medical degrees); exceptional speed (fastest in his family); skilled fighter; can dazzle humans with beauty, scent, and voice",
+      "Education": "Private school education as human; attended several colleges and universities as vampire; earned two medical degrees; studied multiple languages, science, business, and music"
+    }
+  }
+}

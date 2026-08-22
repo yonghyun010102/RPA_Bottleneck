@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Raghav Iyer",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "Bangalore, India",
+    "Appearance": "Short, salt‑and‑pepper hair; lean build; wears simple button‑down shirts, dark trousers, and thin‑framed glasses; carries a weathered notebook."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – reserved, prefers solitude over socializing",
+      "Conscientiousness": "High – disciplined, diligent, values personal responsibility",
+      "Agreeableness": "Moderate – cooperative but can appear aloof",
+      "Neuroticism": "Low – emotionally stable, rarely shows anxiety, uses stoic coping",
+      "Openness": "Moderate – pragmatic, open to new information but not overly imaginative"
+    },
+    "Preference": {
+      "Like": "Quiet perseverance, factual reporting, personal accountability, understated competence, disciplined routines, early mornings.",
+      "Hate": "Self‑pity, unnecessary drama, overt complaints, exaggeration"
+    },
+    "Character": {
+      "Positive Traits": "Resilient, dependable, composed, principled, disciplined, thoughtful, introspective, quietly empathetic.",
+      "Negative Traits": "Perceived coldness, impatience with emotional displays, reluctant to share vulnerability"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite but maintains professional distance; offers brief, helpful comments",
+      "In close relationships": "Shows rare warmth, provides steadfast support, shares personal insights only with trusted few",
+      "In conflict situations": "Direct and unemotional; may appear dismissive, focuses on facts rather than feelings"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Maya Rao – senior editor at the sports magazine",
+        "Arjun Singh – former professional cricketer turned mentor",
+        "Kavita Patel – longtime friend and fellow journalist",
+        "Maya Rao – senior editor",
+        "Arjun Singh – former cricketer mentor"
+      ],
+      "Negative Relationships": [
+        "Rohit Mehra – athlete known for public whining",
+        "Divorced ex‑spouse (Lata Iyer) – strained due to custody battles",
+        "Some rival reporters who indulge in sensationalism",
+        "Lata Iyer – ex‑spouse, strained custody battles",
+        "Sensationalist rival reporters"
+      ],
+      "Neutral Relationships": [
+        "Various athletes he interviews",
+        "Press office staff at stadiums",
+        "Local café owner where he writes",
+        "Tournament organizers and officials"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To uncover the truth behind sports stories and give voice to underrepresented athletes, while maintaining journalistic integrity",
+    "Morality": "Strong belief in fairness, personal responsibility, and the ethical duty of a journalist to report facts without bias",
+    "Worldview": "Life is a series of tests of endurance; individuals must rely on themselves and persist through hardship"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Investigative sports reporting, deep knowledge of cricket and football tactics, interviewing high‑profile athletes, deadline‑driven writing",
+      "Education": "Completed some college coursework in journalism; largely self‑taught through field experience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Stoic calm, occasional frustration when confronted with self‑pity or falsehoods",
+      "Ability to regulate emotions": "Highly regulated; consciously suppresses overt emotional displays, especially in professional settings",
+      "Way of expressing emotions": "Through concise, factual writing and brief, measured remarks; rarely shares feelings verbally"
+    }
+  }
+}

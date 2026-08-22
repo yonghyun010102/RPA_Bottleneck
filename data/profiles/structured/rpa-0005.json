@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Isabella Marie Swan Cullen (née Swan), preferred name Bella",
+    "Age": "17 at the start of Twilight, 18 when transformed into a vampire",
+    "Gender": "female",
+    "Origin": "Born in Forks, Washington; raised in Phoenix, Arizona",
+    "Appearance": "As human: 5'4\", very pale complexion, long straight dark brown hair with widow's peak, chocolate brown eyes, heart-shaped face with wide forehead, thin nose, prominent cheekbones, full lips, straight eyebrows darker than hair. Small crescent-shaped scar on hand from vampire bite. As vampire: pale skin, straight waist-length hair, crimson eyes (newborn) turning to gold/amber, enhanced beauty, flawless features. Prefers casual clothing: shirts, jeans, sneakers. In films, hair is curly/wavy."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; reclusive, quiet, prefers solitude and reading over social activities",
+      "Conscientiousness": "High; naturally responsible, mature for her age, straight-A student, took over household responsibilities early",
+      "Agreeableness": "High; kind-hearted, compassionate, caring towards others, empathetic",
+      "Neuroticism": "Moderate to high; prone to depression (after Edward's departure), insecure, underestimates herself, worries about others' safety",
+      "Openness": "Moderate; loves reading classics and music, but lacks interest in fashion or new experiences like ballet/piano"
+    },
+    "Preference": {
+      "Like": "Reading classics, spending time with Edward and family, independence",
+      "Hate": "Dressing up, makeup, fashion, spending money on luxuries, being singled out, birthday celebrations, cold and wet climates, snow (initially), teen marriage (initially), being the center of attention"
+    },
+    "Character": {
+      "Positive Traits": "Kind-hearted, compassionate, caring, responsible, mature, brave, loyal, determined, selfless, loving, perceptive",
+      "Negative Traits": "Insecure, stubborn, self-deprecating, reckless with her own safety, lacks self-knowledge, denies romantic feelings (initially with Jacob), can be obsessive"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Quiet, reclusive, insecure but polite; doesn't notice physical attraction she holds for others; makes few friends but maintains cordial relationships",
+      "In close relationships": "Deeply devoted, puts loved ones before herself; protective; warm and caring with family; playful with Edward after transformation",
+      "In conflict situations": "Brave, faces danger head-on despite fear; stubborn; can become angry and confrontational (punched Jacob, tried to kill him after imprinting); stands firm on her decisions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Edward Cullen (husband) - intense, unconditional love; married August 13, 2006",
+        "Renesmee Cullen (daughter) - deep maternal love equal to love for Edward",
+        "Charlie Swan (father) - caring relationship; he is protective, she is considerate of his feelings",
+        "Renée Dwyer (mother) - very close; Bella often acted as caretaker; loves her deeply",
+        "Jacob Black (best friend) - complicated; was in love with him but chose Edward; remains best friends after his imprinting on Renesmee"
+      ],
+      "Negative Relationships": [
+        "James (enemy) - sadistic tracker vampire who hunted Bella; killed by Cullens",
+        "Victoria (enemy) - sought revenge for James's death; created newborn army to kill Bella",
+        "Volturi (antagonists) - threatened Bella and her family; wanted to recruit her for her gift",
+        "Rosalie Hale (initially strained adoptive sister-in-law) - initially disliked Bella for wanting to become vampire; relationship improved after Renesmee's birth"
+      ],
+      "Neutral Relationships": [
+        "Jessica Stanley (on-and-off friend) - superficial friendship; Jessica sometimes jealous",
+        "Mike Newton (acquaintance) - he has crush on her; she sees him as friendly but declines romantic interest",
+        "Tyler Crowley (acquaintance) - nearly killed her in car accident; felt obligated to make amends",
+        "Eric Yorkie (acquaintance) - initially interested in her; friendship faded",
+        "J. Jenks (business associate) - lawyer/forger; Bella takes over Jasper's business relationship with him"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To be with Edward forever as a vampire; to protect her family; initially planned to become a teacher like her mother",
+    "Morality": "Strong moral compass; values love and family above all; willing to sacrifice herself for loved ones; believes in choice and free will; protective of the innocent",
+    "Worldview": "Believes in the power of love and choice; sees immortality as a gift when shared with loved ones; values family and loyalty above all; willing to sacrifice for those she loves; believes in protecting the innocent; accepts the supernatural world and her place in it"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Love (intense for Edward and Renesmee), insecurity, worry for others' safety, determination; depression during Edward's absence",
+      "Ability to regulate emotions": "Generally good at suppressing emotions and suffering in silence; struggled during Edward's absence; excellent control as vampire",
+      "Way of expressing emotions": "Reserved, internalizes feelings, hates when others try to understand her; cries privately; expresses love through actions and sacrifice"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "As vampire: exceptional self-control (unusual for newborns), mental shield ability, quick learner of vampire abilities and battle skills, can detect minute physical changes",
+      "Education": "Straight-A student; attended Forks High School; planned to pursue degree in education to teach at high school level"
+    }
+  }
+}

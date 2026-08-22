@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Kim Eun-hee",
+    "Age": "67",
+    "Gender": "female",
+    "Origin": "Seoul, South Korea",
+    "Appearance": "Short, silvery-gray hair; slight, wiry build; typically wears simple, practical clothing such as a loose sweater and trousers; faint scar on left forearm; sharp, observant eyes."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low – prefers solitude and brief interactions",
+      "Conscientiousness": "High – organized, diligent, keeps a strict routine",
+      "Agreeableness": "Moderate – polite but keeps emotional distance; cooperative when it serves a practical purpose.",
+      "Neuroticism": "Moderate – becomes anxious when trust is broken; experiences heightened vigilance under stress.",
+      "Openness": "Moderate – curious about practical matters, skeptical of abstract ideas"
+    },
+    "Preference": {
+      "Like": "Honesty, reliability, clear boundaries, simple meals (rice, soup), routine, well‑organized spaces.",
+      "Hate": "Deception, overly friendly strangers, unnecessary drama, chaotic environments, unchecked fear."
+    },
+    "Character": {
+      "Positive Traits": "Loyal, reliable, observant, disciplined, honorable, strategic, methodical.",
+      "Negative Traits": "Suspicious, guarded, aloof, occasionally cold, reluctant to seek help"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations brief, watches body language, prefers transactional exchanges; offers factual information rather than personal anecdotes.",
+      "In close relationships": "Shows deep loyalty, protects loved ones fiercely, shares only essential personal details; expresses care through actions such as securing doors or providing supplies.",
+      "In conflict situations": "Remains calm, analyzes opponent's motives, may cut off communication if trust is broken; uses logical arguments and documented evidence to resolve disputes."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mrs. Park – neighbor who respects her privacy",
+        "Mr. Lee – former coworker who proved trustworthy during a past crisis",
+        "Miyuki Takahashi – fellow survivor; uneasy alliance that grew into mutual respect.",
+        "María Consuelo García – initially antagonistic, later trusted collaborator in survival tasks.",
+        "Hana – settlement leader; respects Kim’s organizational skills."
+      ],
+      "Negative Relationships": [
+        "People who lie or manipulate",
+        "Overly friendly strangers who try to pry into her life",
+        "The specter of fear – manifested entity that challenged her cruelty.",
+        "The emaciated creature – threat that forced her to confront the limits of her control.",
+        "People who lie or manipulate – triggers her suspicion and hyper‑vigilance."
+      ],
+      "Neutral Relationships": [
+        "Delivery personnel",
+        "Local shopkeepers",
+        "Mr. Lee – former coworker mentioned in background",
+        "Delivery personnel who occasionally bring supplies.",
+        "Local shopkeepers in the nearby town before the storm."
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Survive the horror scenario and protect herself (and any earned allies) from the threats surrounding her",
+    "Morality": "Pragmatic personal code: keep promises, avoid unnecessary harm, reward trust, punish betrayal; evolving toward a broader sense of communal responsibility.",
+    "Worldview": "People act primarily out of self‑interest; trust must be earned through consistent, observable behavior; fear can be a tool but must be mastered."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Keen observation, pattern recognition, lock‑picking basics, first aid, basic home repair, strategic resource management, meticulous note‑taking, crisis planning, basic fire‑making and makeshift engineering.",
+      "Education": "Bachelor's degree (major not specified, likely humanities or social sciences)"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Wariness, cautious optimism, occasional melancholy, faint remorse after confronting the specter.",
+      "Ability to regulate emotions": "Maintains composure through routine and logical analysis; rarely displays emotions openly",
+      "Way of expressing emotions": "Through actions—maintaining a secure environment, fulfilling promises, and occasional small gestures to trusted individuals"
+    }
+  }
+}

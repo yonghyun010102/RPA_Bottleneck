@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Arthur \"Artie\" Finch",
+    "Age": "67",
+    "Gender": "male",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Short, thinning grey hair, lined face, lean build; usually wears a worn baseball cap, a stained vendor apron over a graphic tee, and scuffed sneakers; carries a pocket-sized notebook filled with jokes."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High – loves to be the center of attention through banter and jokes",
+      "Conscientiousness": "Low to moderate – prefers spontaneity over strict planning, but can mobilize quickly when needed.",
+      "Agreeableness": "Moderate – friendly and warm but blunt when confronting pretension",
+      "Neuroticism": "Moderate – uses humor to mask underlying anxiety, especially in crisis moments.",
+      "Openness": "High – embraces unconventional experiences and creative expression"
+    },
+    "Preference": {
+      "Like": "Spontaneous laughter, people who can laugh at themselves, classic rock, street performances",
+      "Hate": "Pretentiousness, boredom, overly formal or stiff environments, unchecked emergencies that threaten others."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, quick‑witted, resilient, genuinely caring underneath the jokes",
+      "Negative Traits": "Immature in serious matters, avoids deep emotional conversations, occasionally insensitive, tends to hide anxiety behind sarcasm."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Chatty and engaging, uses humor to break the ice with strangers",
+      "In close relationships": "Playful and teasing, uses inside jokes to show affection",
+      "In conflict situations": "Sarcastic and deflective; may become confrontational if his jokes are rejected"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mara – longtime partner who appreciates his humor",
+        "Jules – regular customer and friend who shares his love of music",
+        "Sam – fellow street performer who collaborates on impromptu acts",
+        "Lukas Baumann – compassionate social worker who became an ally during the after‑party crisis",
+        "Mariana Silva – meticulous agency administrator who coordinated permits and dietary needs"
+      ],
+      "Negative Relationships": [
+        "Victor – pretentious talent agent who dismisses him as a nuisance",
+        "Critics who take offense at his irreverent jokes",
+        "Victor Lang – pretentious talent agent who dismisses Artie's jokes as nuisance",
+        "Unnamed critic who took offense at Artie's irreverent humor",
+        "Unnamed critic – took offense at his irreverent humor"
+      ],
+      "Neutral Relationships": [
+        "Tourists who stop briefly for a snack",
+        "Neighborhood residents who exchange polite nods",
+        "Tourists who stop for a quick snack",
+        "Neighborhood residents who exchange nods",
+        "Studio crew members who order food without deeper interaction"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To spread joy and laughter while earning enough money to keep his modest lifestyle afloat and to be a reliable backup when the industry’s plans fall apart.",
+    "Morality": "Generally good‑hearted; prefers harmless fun over strict moral codes, avoids causing real harm",
+    "Worldview": "Life is a performance; humor is the best survival tool, and no one should take themselves too seriously"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Street vending, improvisational comedy, quick observational humor, deep knowledge of music history, reading people’s moods, rapid crisis improvisation, basic food‑service health compliance.",
+      "Education": "No formal education; self‑taught through life experience and streetwise learning"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement, optimism, occasional insecurity about being taken seriously, underlying anxiety during emergencies.",
+      "Ability to regulate emotions": "Uses humor as a primary regulation method; can suppress sadness but struggles with sustained melancholy",
+      "Way of expressing emotions": "Through jokes, exaggerated facial expressions, storytelling, and playful gestures"
+    }
+  }
+}

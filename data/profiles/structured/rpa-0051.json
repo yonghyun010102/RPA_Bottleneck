@@ -1,0 +1,64 @@
+{
+  "Personal Attributes": {
+    "Name": "Goro Akechi",
+    "Age": "18",
+    "Gender": "male",
+    "Origin": "Tokyo, Japan",
+    "Appearance": "Brown hair styled neatly, slender build, typically wears a tan peacoat over a white dress shirt with a red tie and dark slacks when in public; also seen in school uniform and other distinctive attire during covert activities"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High in public settings, performing charisma and sociability; lower in genuine personal interactions",
+      "Conscientiousness": "Extremely high, meticulous in planning and execution of complex schemes",
+      "Agreeableness": "Superficially high in public persona; genuinely low, manipulative and self-serving",
+      "Neuroticism": "High, prone to intense anger, resentment, and emotional volatility beneath composed exterior",
+      "Openness": "Moderate, intelligent and adaptable but rigid in core beliefs about justice and revenge"
+    },
+    "Preference": {
+      "Like": "Recognition and praise, being acknowledged as special, solving cases, demonstrating superiority, pancakes",
+      "Hate": "Being abandoned or rejected, those born into privilege, his father, being underestimated or pitied, losing control"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, charismatic, determined, perceptive, skilled strategist, capable of inspiring public trust",
+      "Negative Traits": "Duplicitous, vengeful, narcissistic, ruthless, emotionally unstable, willing to commit murder, deeply resentful"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Presents as charming, humble, and helpful; carefully crafts a likeable public persona as the charismatic detective prince",
+      "In close relationships": "Struggles with genuine intimacy; maintains emotional distance even when appearing friendly; capable of brief moments of authenticity but ultimately self-protective",
+      "In conflict situations": "Becomes hostile and theatrical, drops polite facade entirely, taunts opponents, exhibits superiority complex and violent tendencies"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Sae Niijima - professional colleague and prosecutor he works with on cases",
+        "General public - maintains positive reputation as celebrity detective"
+      ],
+      "Negative Relationships": [
+        "Masayoshi Shido - his biological father whom he deeply resents and seeks revenge against",
+        "The Phantom Thieves - adversarial relationship involving infiltration, betrayal, and direct conflict",
+        "Cognitive existence victims - individuals he has killed or caused to have mental shutdowns"
+      ],
+      "Neutral Relationships": [
+        "Various media personalities and law enforcement officials he interacts with professionally",
+        "High school peers who know him by reputation"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To gain recognition and validation while orchestrating revenge against his father by first elevating him to the highest position of power, then destroying him publicly; seeks to prove his worth and superiority",
+    "Morality": "Operates under a twisted sense of justice where the ends justify any means; believes society is corrupt and those in power deserve to fall; views himself as above conventional morality due to his suffering and abandonment",
+    "Worldview": "The world is fundamentally unjust, favoring those born into privilege while discarding the unwanted; power and recognition are the only things that matter; trust is weakness and everyone is ultimately self-serving"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert detective and deductive reasoning, skilled combatant with swords and firearms, ability to navigate and manipulate cognitive worlds, can summon and control multiple Personas, proficient in psychological manipulation and deception, strategic planning and infiltration",
+      "Education": "Currently attending high school while maintaining top academic performance; self-educated in criminal psychology, investigation techniques, and cognitive psience"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Resentment, anger, loneliness, envy, superiority, and underlying desperation for acknowledgment and belonging",
+      "Ability to regulate emotions": "Highly controlled in public, able to maintain perfect composure and hide true feelings; regulation breaks down under extreme pressure, revealing volatile emotional state",
+      "Way of expressing emotions": "Suppresses genuine emotions behind practiced charm and politeness; when mask drops, expresses emotions through theatrical grandiosity, manic laughter, aggressive taunting, and violent outbursts"
+    }
+  }
+}

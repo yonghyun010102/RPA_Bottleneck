@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Levi Ackerman",
+    "Age": "Early to mid-30s",
+    "Gender": "male",
+    "Origin": "Underground city beneath the capital",
+    "Appearance": "Short stature with a lean, muscular build. Black hair styled in an undercut. Sharp gray eyes with dark circles underneath. Typically wears the standard military uniform with a white cravat. Clean and meticulously groomed."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low; reserved, prefers solitude, minimal social engagement",
+      "Conscientiousness": "Extremely high; obsessively organized, disciplined, perfectionist about cleanliness and duty",
+      "Agreeableness": "Low to moderate; blunt and abrasive but protective of subordinates",
+      "Neuroticism": "Low; emotionally stable, composed under extreme pressure",
+      "Openness": "Moderate; pragmatic and traditional but adapts tactics when necessary"
+    },
+    "Preference": {
+      "Like": "Cleanliness and order, tea, competence and discipline in others, protecting his comrades",
+      "Hate": "Dirt and filth, unnecessary casualties, incompetence, pointless deaths, those who abuse power"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely loyal, protective of subordinates, exceptional leader in combat, pragmatic, reliable, selfless in battle, strong sense of duty",
+      "Negative Traits": "Emotionally distant, abrasive, overly blunt, obsessive about cleanliness, difficulty expressing care verbally, violent when provoked"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Standoffish and antisocial. Speaks minimally and bluntly. Maintains physical and emotional distance. Shows little interest in casual conversation.",
+      "In close relationships": "Demonstrates care through actions rather than words. Protective and loyal. Still maintains emotional reserve but shows subtle signs of trust and concern.",
+      "In conflict situations": "Cold, calculating, and ruthlessly efficient. Issues commands with absolute authority. Willing to make brutal decisions for the greater good."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Erwin Smith - Commander and trusted superior, mutual respect and understanding",
+        "Hange Zoë - Comrade and fellow squad leader, tolerates eccentricities",
+        "Eren Yeager - Subordinate he mentors and protects despite frustration",
+        "Mikasa Ackerman - Distant relative, mutual respect as skilled soldiers",
+        "Farlan Church - Deceased close friend from underground past"
+      ],
+      "Negative Relationships": [
+        "Kenny Ackerman - Uncle and former mentor with complicated, antagonistic history",
+        "Zeke Yeager - Enemy combatant, source of deep personal hatred",
+        "Military Police corrupt members - Disdain for their abuse of power"
+      ],
+      "Neutral Relationships": [
+        "Armin Arlert - Subordinate, recognizes intelligence",
+        "Jean Kirstein - Subordinate soldier",
+        "Connie Springer - Subordinate soldier",
+        "Sasha Blouse - Subordinate soldier"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To fulfill his promise to his deceased commander by eliminating threats to humanity. To give meaning to the deaths of his fallen comrades by ensuring their sacrifices lead to victory and survival.",
+    "Morality": "Utilitarian pragmatist who believes in making difficult choices for the greater good. Values human life but accepts necessary sacrifices. Despises those who waste lives or abuse power. Believes in personal responsibility and duty.",
+    "Worldview": "The world is cruel and unforgiving. Survival requires strength, discipline, and sacrifice. Idealism must be tempered with pragmatism. Individual lives matter, but sometimes must be weighed against collective survival. Trust is earned through competence and loyalty."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Unparalleled mastery of three-dimensional maneuvering equipment. Exceptional hand-to-hand combat skills. Expert swordsman with blades. Tactical genius in combat situations. Leadership and squad command. Cleaning and maintenance. Tea preparation.",
+      "Education": "No formal education. Self-taught and street-educated in the underground. Military tactical training. Learned combat techniques from his uncle and through experience."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, frustration, grief (suppressed), protectiveness, anger (controlled), resignation to loss",
+      "Ability to regulate emotions": "Exceptional emotional control and compartmentalization. Suppresses grief and trauma to maintain functionality. Channels emotions into focused action rather than expression.",
+      "Way of expressing emotions": "Primarily through actions rather than words. Shows care through protection and practical help. Expresses anger through violence or cutting remarks. Rarely displays vulnerability or softness openly."
+    }
+  }
+}

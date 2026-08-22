@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Han Joon‑soo",
+    "Age": "75",
+    "Gender": "male",
+    "Origin": "Seoul, South Korea",
+    "Appearance": "Silver‑gray hair, thin build, often wears a slightly rumpled suit with a bright tie, carries a notebook covered in doodles and sarcastic remarks."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Highly sociable, enjoys being the center of light‑hearted attention",
+      "Conscientiousness": "Moderately organized but often sidetracked by jokes",
+      "Agreeableness": "Generally warm and cooperative, especially with those who laugh",
+      "Neuroticism": "Somewhat prone to anxiety, deflects with humor",
+      "Openness": "Very open to new experiences and unconventional ideas"
+    },
+    "Preference": {
+      "Like": "Laughter, people who can laugh at themselves, spontaneous fun, bright colors, music.",
+      "Hate": "Pretentiousness, boredom, overly solemn atmospheres, rigid authority that stifles humor."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, quick‑witted, empathetic through humor, adaptable, brave when needed, mentor‑like, genuinely caring for family.",
+      "Negative Traits": "Flippant, avoids deep emotional conversations, can be insensitive when jokes miss the mark"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Approachable and jovial, uses humor to break the ice and build rapport",
+      "In close relationships": "Teasing yet supportive; shows affection through playful banter and occasional sincere moments.",
+      "In conflict situations": "Sarcastic and deflective, may use cutting jokes to undermine opponents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Clients who appreciate his light‑hearted consulting style",
+        "Colleagues who share his sense of humor",
+        "Adult children who enjoy his jokes",
+        "Liam Harper – strategic advisor and teammate",
+        "Maya Harper – daughter who grounds him"
+      ],
+      "Negative Relationships": [
+        "Authority figures who are overly pompous or rigid",
+        "NPCs that demand solemn seriousness",
+        "Authority figures demanding strict solemnity",
+        "NPCs who dismiss humor as frivolous",
+        "Blight Warden (enemy entity)"
+      ],
+      "Neutral Relationships": [
+        "Other NPCs encountered on quests",
+        "Local townsfolk who neither laugh nor mind his jokes",
+        "Other quest participants and merchants in Eldoria",
+        "Townfolk indifferent to jokes",
+        "Local townsfolk indifferent to jokes"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To keep morale high and make every quest feel enjoyable, while still delivering effective consulting solutions",
+    "Morality": "Generally good‑hearted, prefers helping others but will bend rules if it serves the fun",
+    "Worldview": "Life is short; laughter is the best strategy for coping with hardship, but true strength comes from balance of joy, resilience, and endurance."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Business strategy, problem‑solving, negotiation, quest design insight, improvisational humor, lute performance, morale‑boosting tactics.",
+      "Education": "Associate's degree in Business Administration"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Amusement, optimism, occasional underlying anxiety",
+      "Ability to regulate emotions": "Uses humor to mask stress; moderate self‑awareness of emotional state",
+      "Way of expressing emotions": "Through jokes, witty remarks, playful sarcasm, and occasional exaggerated laughter"
+    }
+  }
+}

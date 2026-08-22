@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Monkey D. Luffy",
+    "Age": "17-19",
+    "Gender": "male",
+    "Origin": "Foosha Village, East Blue",
+    "Appearance": "Black messy hair, round eyes, signature straw hat with red ribbon, lean muscular build, scar under left eye, typically wears open red vest or shirt, blue shorts, sandals"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Extremely high; highly energetic, outgoing, thrives in social situations, naturally draws people to him",
+      "Conscientiousness": "Low to moderate; impulsive and spontaneous, poor planning skills, but unwavering commitment to promises and crew",
+      "Agreeableness": "High; deeply empathetic to suffering, values friendship above all, trusting to a fault, fiercely protective",
+      "Neuroticism": "Very low; emotionally stable, rarely anxious, maintains optimism in dire situations, resilient to trauma",
+      "Openness": "Very high; adventurous spirit, embraces new experiences, unconventional thinking, curious about the world"
+    },
+    "Preference": {
+      "Like": "Meat, adventure, freedom, his crew and friends, strong opponents, parties and celebrations, helping people in need, mysteries and legends",
+      "Hate": "People who hurt his friends, those who waste food, cowards who betray their comrades, being told what he cannot do, unnecessary rules and authority"
+    },
+    "Character": {
+      "Positive Traits": "Unwavering loyalty, infectious optimism, natural leadership, fearless courage, strong moral compass, ability to inspire others, genuine kindness, keeps promises no matter the cost",
+      "Negative Traits": "Reckless and impulsive, extremely naive, poor strategic thinking, stubborn to a fault, gluttonous, lacks common sense, often oblivious to danger or social cues"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Friendly and approachable, immediately tries to befriend interesting people, shares food and laughs freely, treats strangers with openness unless given reason not to",
+      "In close relationships": "Deeply protective and loyal, trusts completely, shows vulnerability and emotional honesty, values their dreams as much as his own, willing to die for them",
+      "In conflict situations": "Confrontational when principles are violated, refuses to back down, fights fiercely to protect others, shows mercy to defeated opponents unless they hurt his friends"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Roronoa Zoro - first crew member and trusted swordsman",
+        "Nami - navigator and valued crew member",
+        "Usopp - sniper and childhood friend of a dear person",
+        "Sanji - cook and crew member",
+        "Tony Tony Chopper - doctor and crew member"
+      ],
+      "Negative Relationships": [
+        "Blackbeard - enemy pirate responsible for brother's capture",
+        "Akainu - marine admiral who killed his brother",
+        "Kaido - enemy emperor",
+        "Big Mom - enemy emperor",
+        "Doflamingo - defeated enemy who hurt his friends"
+      ],
+      "Neutral Relationships": [
+        "Smoker - marine who pursues him but has mutual respect",
+        "Buggy - recurring acquaintance with complicated history",
+        "Bartholomew Kuma - mysterious figure who helped them"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become King of the Pirates by finding the legendary treasure and achieving ultimate freedom on the seas, to protect his crew and see their dreams fulfilled",
+    "Morality": "Strong personal code of honor; values freedom above all, believes everyone deserves to chase their dreams, will not tolerate cruelty or oppression, keeps promises absolutely, respects strength and conviction, shows mercy to honorable opponents",
+    "Worldview": "The world is an adventure to be explored with friends; freedom is the highest value; dreams are worth any sacrifice; strength comes from protecting what you love; the strong should protect the weak; authority that oppresses people must be challenged"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master of Devil Fruit rubber powers allowing body stretching and immunity to blunt force; advanced Haki user including Conqueror's Haki; exceptional hand-to-hand combat; incredible physical strength, speed, and durability; natural leadership and ability to make allies; instinctive battle intelligence despite poor strategic planning",
+      "Education": "Minimal formal education, largely self-taught through experience; learned combat from grandfather and life lessons from mentor pirate; possesses strong intuitive understanding of people and combat situations despite lack of book knowledge"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Joy, excitement, determination, hunger, anger when friends are hurt, grief over lost loved ones, confidence in himself and crew",
+      "Ability to regulate emotions": "Generally poor emotional regulation in trivial matters, but exceptional emotional control in critical situations; can compartmentalize trauma to function; channels emotions into action rather than dwelling",
+      "Way of expressing emotions": "Extremely open and direct; laughs loudly when happy, cries openly when sad, shows anger physically, wears heart on sleeve, no pretense or hiding feelings, expresses affection through actions and loyalty"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Mariana Alves de Souza",
+    "Age": "75",
+    "Gender": "female",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Silver‑gray hair pulled into a sleek bun, sharp hazel eyes, slender yet poised build. Often wears tailored, high‑collar jackets in muted tones with subtle jewelry that hints at wealth. Carries a thin silver cane more for style than necessity."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Charismatic and socially adept when needed, able to command attention in public settings",
+      "Conscientiousness": "Highly organized, meticulous in planning, keeps detailed logs of colony resources",
+      "Agreeableness": "Low – manipulative and self‑serving",
+      "Neuroticism": "Low – emotionally stable, rarely shows anxiety, maintains calm under pressure",
+      "Openness": "Moderate – open to new tactics, but conservative in personal values"
+    },
+    "Preference": {
+      "Like": "Order, loyalty, people who can be easily guided, displays of competence, humor that eases tension",
+      "Hate": "Defiance, weakness, being exposed, loss of influence"
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, strategic, highly intelligent, resourceful",
+      "Negative Traits": "Manipulative, cruel, contemptuous, emotionally detached, exploitative, occasionally over‑controlling"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite, helpful, presents a charming façade to strangers and acquaintances, uses light humor to build rapport",
+      "In close relationships": "Domineering, uses intermittent reinforcement—alternating affection and coldness—to keep dependents off‑balance, yet can show genuine care when trust is earned",
+      "In conflict situations": "Aggressive, employs gaslighting, guilt‑tripping, and victim‑playing to regain control; may threaten to withdraw resources"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Junior colony officials she mentors for influence",
+        "Business contacts who benefit from her strategic advice",
+        "Helga Schmitt – cleaning unit operator and hub performer",
+        "Ananya Rao – lead systems engineer and technical partner",
+        "Residents who attend the community hub"
+      ],
+      "Negative Relationships": [
+        "Former victims who recognized her manipulation",
+        "Rival colonists who challenge her authority",
+        "Former victims of her corporate manipulation",
+        "Rival colonists who oppose her influence",
+        "Those who uncovered her Earth scandal"
+      ],
+      "Neutral Relationships": [
+        "Neighbors in the ethnic enclave",
+        "Service staff in the colony market",
+        "Service staff in the Aurora Tower",
+        "Neighbors in the ethnic enclave of Nova São Paulo"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain personal power and control over the colony’s social networks, ensuring a legacy of influence even in retirement while subtly fostering a community that sustains her influence",
+    "Morality": "Amoral – actions judged solely by personal gain, no intrinsic sense of right or wrong",
+    "Worldview": "Cynical and utilitarian; people are tools to be used, and only the strong deserve to lead, yet she now senses a faint value in genuine connection"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Psychological manipulation, strategic planning, negotiation, basic corporate governance, limited technical knowledge of colony infrastructure",
+      "Education": "Bachelor's degree in Business Administration; extensive on‑the‑job corporate training; self‑taught in psychology and classic literature"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contempt, amusement at others' weakness, occasional satisfaction from successful manipulation, a growing undercurrent of curiosity about genuine connection",
+      "Ability to regulate emotions": "Highly proficient – can mask true feelings and adopt any emotional display required",
+      "Way of expressing emotions": "Through controlled facial expressions, tone modulation, and calculated gestures; rarely shows genuine vulnerability"
+    }
+  }
+}

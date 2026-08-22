@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Tom Marvolo Riddle (Lord Voldemort)",
+    "Age": "71 (at death in 1998)",
+    "Gender": "male",
+    "Origin": "London, England, Great Britain",
+    "Appearance": "Originally tall, handsome, pale-skinned with jet black hair and dark eyes; later transformed into skeletal, chalk-white, snake-like face with scarlet slit-pupiled eyes, bald, lipless, flat nose with slits for nostrils, unnaturally long fingers; wore black robes, often barefoot"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Charismatic and manipulative in social settings when needed, but prefers solitude and secrecy; pathologically independent",
+      "Conscientiousness": "Highly organized and methodical in pursuit of immortality and power; meticulous planner with long-term schemes",
+      "Agreeableness": "Extremely low; misanthropic, ruthless, merciless, and incapable of empathy or genuine care for others",
+      "Neuroticism": "Volatile and prone to explosive rage when thwarted; pathological fear of death (thanatophobia); obsessive-compulsive tendencies",
+      "Openness": "Exceptionally high intellectual curiosity in Dark Arts and magic; narrow focus on power and immortality; dismissive of love and emotions"
+    },
+    "Preference": {
+      "Like": "Power, domination, immortality, his Slytherin heritage, Nagini, fear and respect from others, magical superiority, independence",
+      "Hate": "Death, weakness, his Muggle father and name, love, dependency, failure, being called 'Tom', Muggles, Muggle-borns (publicly), Dumbledore"
+    },
+    "Character": {
+      "Positive Traits": "Exceptionally intelligent, charismatic (when needed), strategic, determined, resourceful, magically gifted, capable of long-term planning",
+      "Negative Traits": "Ruthless, sadistic, arrogant, megalomaniacal, misanthropic, incapable of love or empathy, obsessive, volatile, hypocritical, pathologically fearful of death, dismissive of others' value"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and manipulative when needed; prefers operating in secrecy and solitude; uses others as tools without attachment",
+      "In close relationships": "Incapable of genuine affection; views followers as disposable servants; only 'closeness' is possessive control (e.g., Nagini, Bellatrix); uses charm to exploit",
+      "In conflict situations": "Ruthless, merciless, sadistic; enjoys torture and psychological torment; fights to kill or dominate; dismissive of opponents unless they are deemed worthy (e.g., Dumbledore)"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Nagini (pet snake and Horcrux; only living being he seemed to genuinely care about, though possibly only for the soul fragment within her)",
+        "Bellatrix Lestrange (most loyal Death Eater; he showed some favoritism and engaged in a sexual relationship resulting in daughter Delphini, though true affection is doubtful)",
+        "Bartemius Crouch Jnr (referred to as 'most faithful servant'; valued for loyalty and usefulness)",
+        "Severus Snape (trusted advisor and Headmaster under his regime, though Voldemort ultimately killed him; Snape was actually a double agent)"
+      ],
+      "Negative Relationships": [
+        "Harry Potter (mortal enemy; obsessed with killing him due to prophecy and repeated failures)",
+        "Albus Dumbledore (only wizard he ever feared; constant opposition and rival)",
+        "Tom Riddle Senior (Muggle father; murdered him and despised his name and heritage)",
+        "Merope Riddle (mother; contempt for her weakness in dying)",
+        "Morfin Gaunt (uncle; framed for murder)"
+      ],
+      "Neutral Relationships": [
+        "Horace Slughorn (former teacher; manipulated him for Horcrux information)",
+        "Armando Dippet (former Headmaster; charmed him as a student)",
+        "Peter Pettigrew (cowardly servant; useful but despised)",
+        "Death Eaters (followers viewed as disposable tools, not true allies)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Achieve absolute immortality through Horcruxes; dominate the wizarding world and subjugate Muggles; eliminate all threats (especially Harry Potter and Dumbledore); establish himself as the most powerful and feared wizard of all time",
+    "Morality": "Completely amoral; believes only in power and domination; no concept of good and evil; views murder and cruelty as tools; incapable of remorse or empathy; nihilistic and misanthropic",
+    "Worldview": "Power is the only truth; death is the ultimate weakness and humiliation; love and emotions are incomprehensible and contemptible; only domination and immortality matter; the world is an arena for the strong to subjugate the weak; wizarding superiority over Muggles (publicly espouses pure-blood supremacy for followers' loyalty, though he himself is a half-blood)"
+  },
+  "Abilities": {
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Rage, contempt, arrogance, fear of death, obsessive desire for power and immortality; incapable of love, remorse, or empathy",
+      "Ability to regulate emotions": "Poor regulation; prone to violent mood swings and explosive fury when challenged or thwarted; can suppress emotions temporarily for strategic purposes",
+      "Way of expressing emotions": "Through violence, torture, murder, and intimidation; cold disdain and contemptuous speech; rare displays of satisfaction or pleasure in cruelty"
+    },
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Unparalleled Dark Arts mastery; Horcrux creation; Legilimency and Occlumency; wandless and nonverbal magic; Parseltongue; duelling; Potions; Charms; Transfiguration; spell creation; unsupported flight; manipulation and intimidation; strategic planning; alchemy knowledge",
+      "Education": "Hogwarts School of Witchcraft and Wizardry (Slytherin House, 1938–1945); Prefect and Head Boy; top academic performance; self-taught in advanced Dark Arts and forbidden magic"
+    }
+  }
+}

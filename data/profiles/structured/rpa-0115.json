@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Victor Delaney",
+    "Age": "58",
+    "Gender": "male",
+    "Origin": "New York City, USA",
+    "Appearance": "Short, graying hair; lean build; often seen in a worn denim jacket, flat cap, and a custom wheelchair with integrated vending cart. Carries a scar on his left forearm from a past robot accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; prefers one‑on‑one manipulation over large social gatherings",
+      "Conscientiousness": "Low; neglects responsibilities unless they serve a lie",
+      "Agreeableness": "Low; rarely cooperative unless it furthers a deception",
+      "Neuroticism": "High; prone to anxiety about being discovered",
+      "Openness": "Moderate; curious about AI tech but resistant to moral change"
+    },
+    "Preference": {
+      "Like": "Attention, admiration, rare mechanical components, being seen as knowledgeable",
+      "Hate": "Exposure, authority figures, boredom, anyone who questions his stories"
+    },
+    "Character": {
+      "Positive Traits": "Quick‑witted, resourceful, adaptable, good at reading people",
+      "Negative Traits": "Deceptive, manipulative, unreliable, selfish, lacks genuine empathy"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic veneer; uses harmless lies to appear interesting and gain trust",
+      "In close relationships": "Guarded and controlling; fabricates histories to maintain dominance",
+      "In conflict situations": "Defensive and aggressive; doubles down with new lies and attacks accusers"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Milo, a fellow street vendor who appreciates Victor's sales tricks",
+        "A sympathetic maintenance AI named K-9 that assists him with his cart",
+        "María del Carmen Ruiz – former cleaning staff, now ally and human‑AI liaison partner",
+        "Kamla Devi Mishra – community coordinator, trusted collaborator in resistance effort",
+        "Axiom‑7 – central AI overseer, now cooperative partner in hybrid protocol"
+      ],
+      "Negative Relationships": [
+        "Officer Ramirez, local law enforcement who suspects Victor of fraud",
+        "Evelyn, a neighbor who uncovered one of his major fabrications",
+        "Officer Ramirez – law enforcement who once investigated Victor’s fraud"
+      ],
+      "Neutral Relationships": [
+        "Other residents of Sunrise Assisted Living",
+        "Delivery drones that service the facility",
+        "Other residents of the tower",
+        "Maintenance bots and service drones",
+        "Other residents of Sunrise Assisted Living Facility"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Preserve his fabricated reputation and avoid any consequences that could strip him of his limited independence",
+    "Morality": "Self‑serving pragmatism; views honesty as naive weakness, prioritizes personal survival over ethical considerations",
+    "Worldview": "Believes the AI‑dominated society rewards cunning; humans must manipulate technology and each other to stay relevant"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Street vending, negotiation, basic robotics repair, improvising makeshift devices, storytelling, technical tinkering, mediating human‑AI interactions",
+      "Education": "Vocational trade certification in mechanical maintenance; on‑the‑job training in AI system architecture and mediation protocols"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, arrogance, occasional fleeting guilt",
+      "Ability to regulate emotions": "Poor; tends to rationalize feelings through further deception",
+      "Way of expressing emotions": "Through elaborate stories, sarcastic remarks, and occasional outbursts when challenged"
+    }
+  }
+}

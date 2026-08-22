@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Lena Mae Caldwell",
+    "Age": "58",
+    "Gender": "female",
+    "Origin": "Rural Texas, USA",
+    "Appearance": "Short, silver‑gray hair cut in a practical bob; petite build; often wears a dark apron over sturdy work clothes; a faint scar runs along the back of her left hand from a past accident; walks with a cane due to a chronic knee condition."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved, prefers quiet, structured interactions",
+      "Conscientiousness": "Highly organized, diligent, detail‑oriented",
+      "Agreeableness": "Caring through acts of service, but can be perceived as controlling",
+      "Neuroticism": "Prone to anxiety and guilt when plans are disrupted",
+      "Openness": "Practical and traditional; prefers familiar methods over novel experimentation"
+    },
+    "Preference": {
+      "Like": "Punctuality, clean workspaces, predictable schedules, helping clients feel confident, orderly environments, serving others as a way to create safety",
+      "Hate": "Last‑minute cancellations, chaotic situations, unpredictability, idle time, sloppy workmanship, being blamed without evidence"
+    },
+    "Character": {
+      "Positive Traits": "Responsible, dependable, meticulous, compassionate through service, loyal to clients, protective of others’ well‑being",
+      "Negative Traits": "Controlling, inflexible, overly self‑critical, difficulty relaxing, tends to micromanage, occasionally overly cautious about trusting others"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and reserved; engages in small talk only when it follows a clear structure",
+      "In close relationships": "Supportive and attentive; shows love by handling logistics and planning for loved ones, though may overstep boundaries",
+      "In conflict situations": "Defensive, may become overly controlling or withdraw into planning as a coping mechanism"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Regular clients who appreciate her reliability",
+        "Fellow stylists who share her work ethic",
+        "Local professional athletes who need consistent grooming",
+        "Kamla Sharma – diligent cleaner and investigative partner",
+        "Samuel Njoroge – investigative journalist who respects her evidence"
+      ],
+      "Negative Relationships": [
+        "Impulsive clients who frequently change appointments",
+        "Rival barbers who view her meticulousness as pretentious",
+        "Impulsive clients who constantly reschedule appointments",
+        "Impulsive clients who frequently change or cancel appointments",
+        "Staff who disregard her schedule and cause last‑minute disruptions"
+      ],
+      "Neutral Relationships": [
+        "Suppliers of hair‑care products",
+        "Sports team staff who occasionally use her services",
+        "Stadium security guard Ramesh – occasional collaborator",
+        "Coach Patel – strength coach under investigation",
+        "Ramesh – stadium security guard, occasional collaborator"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Establish a stable, well‑run salon that provides financial security for her children and herself while maintaining a reputation for flawless service",
+    "Morality": "Highly principled; values honesty, responsibility, and doing the job right even when it’s difficult",
+    "Worldview": "Believes that order and preparation are the only ways to protect oneself from life's inherent unpredictability; sees structure as a form of service to others"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert hair cutting, styling, and barbering; advanced scheduling and logistics planning; client relationship management; basic inventory control",
+      "Education": "Some high school (dropped out); extensive on‑the‑job training; self‑taught mastery of scheduling systems"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety when plans change, guilt when not productive, pride when a client is satisfied, self‑criticism from an inner critic, occasional calm satisfaction from orderly work",
+      "Ability to regulate emotions": "Relies on meticulous planning to manage anxiety; struggles with sudden emotional spikes; occasionally needs quiet moments to regroup",
+      "Way of expressing emotions": "Through flawless work, acts of service, and maintaining an impeccably organized environment; rarely verbalizes feelings directly"
+    }
+  }
+}

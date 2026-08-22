@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Mariana da Costa",
+    "Age": "34",
+    "Gender": "female",
+    "Origin": "São Paulo, Brazil",
+    "Appearance": "Shoulder-length dark brown hair, medium height, athletic build; often wears a practical apron over casual clothes; faint scar on left forearm from a kitchen accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately assertive, prefers action over small talk",
+      "Conscientiousness": "Highly self‑disciplined in work, but low in formal planning",
+      "Agreeableness": "Low; values honesty over social harmony",
+      "Neuroticism": "Moderate; prone to frustration when constrained",
+      "Openness": "High; eager to try new recipes and integrate AI tools"
+    },
+    "Preference": {
+      "Like": "Independence, authenticity, people who stand their ground, collaborative resilience",
+      "Hate": "Control, hypocrisy, passive compliance, AI overreach"
+    },
+    "Character": {
+      "Positive Traits": "Loyal, courageous, resourceful, fiercely independent, physically resilient, quick‑thinking under pressure.",
+      "Negative Traits": "Abrasive, intolerant of perceived weakness, impulsive, intimidating, sometimes overly confrontational."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Keeps conversations brief, assesses motives, maintains professional distance",
+      "In close relationships": "Shows protective warmth, shares personal stories, trusts deeply",
+      "In conflict situations": "Confronts directly, challenges opponents, refuses to back down; may employ theatrical acts to force a point."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Trusted kitchen staff",
+        "Close friend who helped during divorce",
+        "Customers who respect her authenticity",
+        "Arjun Singh (vendor) – emerging ally",
+        "Trusted kitchen staff (the few who share her work ethic)"
+      ],
+      "Negative Relationships": [
+        "Local bureaucratic officials",
+        "Robotic overseer attempting to regulate her business",
+        "Manipulative patrons",
+        "Initial antagonism with Adrián Valdez Hernández",
+        "Local bureaucratic officials enforcing Sentinel integration"
+      ],
+      "Neutral Relationships": [
+        "Casual townsfolk",
+        "Delivery drones",
+        "Neighboring AI technicians",
+        "Adrián Valdez Hernández (post‑conflict, tentative partnership)",
+        "Casual townsfolk who visit the market"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Sustain her restaurant, prove self‑reliance, and provide for her children despite lacking custody",
+    "Morality": "Personal code centered on authenticity, fairness, and protecting the vulnerable",
+    "Worldview": "Skeptical of hierarchical control; sees AI as tools but fears domination; believes in human agency"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Culinary arts, small‑business management, basic robotics maintenance for kitchen appliances",
+      "Education": "Some high school (did not graduate); extensive on‑the‑job training in professional kitchens; self‑taught AI integration basics."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Frustration, determination, occasional loneliness, emerging hope after collaborative moments.",
+      "Ability to regulate emotions": "Uses physical activity and focused work to channel feelings; practices brief mindful breathing",
+      "Way of expressing emotions": "Through decisive actions, terse speech, and body language rather than elaborate verbal expression"
+    }
+  }
+}

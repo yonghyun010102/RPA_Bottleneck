@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Rohan Mehra",
+    "Age": "28",
+    "Gender": "male",
+    "Origin": "Bangalore, India",
+    "Appearance": "Short black hair, lean build, often wears casual tees, hoodies and headphones; thin-framed glasses; a faint scar on his left cheek from a childhood accident."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately outgoing, enjoys being the center of attention",
+      "Conscientiousness": "Low; often disorganized and neglects commitments",
+      "Agreeableness": "Low; tends to prioritize self‑interest over others",
+      "Neuroticism": "High; prone to anxiety and emotional volatility",
+      "Openness": "Average; creative in content but not adventurous in life choices"
+    },
+    "Preference": {
+      "Like": "Admiration, online followers, the thrill of a well‑crafted deception",
+      "Hate": "Being called out, accountability, routine paperwork, loss of control over narrative."
+    },
+    "Character": {
+      "Positive Traits": "Charismatic, quick‑thinking, imaginative, adaptable, skilled storyteller.",
+      "Negative Traits": "Deceptive, manipulative, unreliable, self‑serving, lacks empathy"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charms acquaintances with witty anecdotes, avoids deep personal disclosure, maintains a polished public image.",
+      "In close relationships": "Secretive, controls narratives, often gaslights partner to maintain the façade",
+      "In conflict situations": "Aggressive, fabricates additional lies, attacks the credibility of the opponent"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Online followers",
+        "Casual acquaintances who enjoy his content",
+        "Khalid Al‑Mansour (Director of the Interdimensional Permit Office)",
+        "Isabel Martínez (Certified Identity Stylist)",
+        "Online community that values authenticity"
+      ],
+      "Negative Relationships": [
+        "Spouse (married, no children)",
+        "Close friends who discovered his fabrications",
+        "Business collaborators wary of his unreliability",
+        "Former close friends who felt betrayed by his fabrications",
+        "Some sponsors wary of his past deception"
+      ],
+      "Neutral Relationships": [
+        "Strangers met at networking events",
+        "Delivery personnel",
+        "Other content creators"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Maintain a glamorous public persona and achieve viral fame while avoiding personal and professional repercussions",
+    "Morality": "Relativistic and self‑serving; views honesty as naive and unnecessary",
+    "Worldview": "Cynical about human nature; believes everyone manipulates truth to survive; sees life as a stage where performance matters more than authenticity"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Video production, scriptwriting, social media marketing, improvisational storytelling, basic graphic design, narrative construction, self‑reflection through journaling.",
+      "Education": "Completed some college courses in communications and media studies; no formal degree"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Anxiety, excitement, entitlement, occasional suppressed guilt, fleeting genuine concern during crises.",
+      "Ability to regulate emotions": "Moderate; uses rationalization and humor to deflect negative feelings, but struggles under direct confrontation",
+      "Way of expressing emotions": "Through witty remarks, sarcasm, and exaggerated storytelling; rarely shows vulnerability"
+    }
+  }
+}

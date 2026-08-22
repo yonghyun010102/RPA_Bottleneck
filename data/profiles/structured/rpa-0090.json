@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Roy Mustang",
+    "Age": "29-30",
+    "Gender": "male",
+    "Origin": "Amestris, Eastern Region",
+    "Appearance": "Black hair and dark eyes, typically wears the blue State Military uniform with silver insignia. Average height with a lean, athletic build. Often seen wearing white ignition gloves. Maintains a polished, professional appearance."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "High sociability, charismatic and confident in social settings, enjoys attention and recognition",
+      "Conscientiousness": "High discipline and strategic planning, extremely organized in military operations and political maneuvering",
+      "Agreeableness": "Moderate to low in professional settings, prioritizes mission objectives but deeply loyal to trusted subordinates",
+      "Neuroticism": "Low to moderate, maintains composure under pressure but carries significant guilt and trauma from past actions",
+      "Openness": "High strategic creativity and willingness to challenge corrupt systems, innovative in combat applications"
+    },
+    "Preference": {
+      "Like": "Ambitious goals, loyalty from subordinates, recognition of competence, protecting those under his command, miniskirts (as part of his womanizing persona)",
+      "Hate": "Corruption in leadership, senseless death, rain (renders his abilities useless), being called useless, incompetent superiors, his own past war crimes"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent and strategic, deeply loyal to trusted allies, charismatic leader, determined and ambitious, protective of subordinates, willing to take responsibility for difficult decisions, capable of self-reflection and growth",
+      "Negative Traits": "Arrogant and overconfident at times, manipulative when necessary for goals, carries deep guilt and self-loathing, can be ruthless in pursuit of objectives, uses womanizing persona as emotional shield, struggles with trauma from war atrocities"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Charismatic and confident, often flirtatious with women, projects an image of ambition and competence, uses humor to maintain distance while building rapport",
+      "In close relationships": "Deeply loyal and protective, shows vulnerability only to most trusted allies, values competence and dedication, acts as mentor and protector to subordinates, relies on their support for his goals",
+      "In conflict situations": "Strategic and calculating, willing to use lethal force when necessary, prioritizes mission success and protection of allies, can be ruthless against enemies while maintaining moral boundaries"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Riza Hawkeye: Most trusted subordinate and closest confidant, shares deep mutual trust and understanding, she serves as his conscience and protector",
+        "Maes Hughes: Close friend and ally, trusted advisor who supported his ambitions and provided intelligence",
+        "Edward Elric: Mentee and ally, mutual respect despite personality clashes, shares goal of reforming the military",
+        "Team Mustang (Havoc, Breda, Fuery, Falman): Loyal subordinates handpicked for competence and character, deeply protective of them",
+        "Alex Louis Armstrong: Ally and fellow officer, mutual respect for combat abilities and character"
+      ],
+      "Negative Relationships": [
+        "Homunculi and Father: Primary antagonists threatening the nation and his goals",
+        "Corrupt military leadership: Officers complicit in atrocities and conspiracy, targets for his reform agenda",
+        "Solf J. Kimblee: War criminal and philosophical opposite, represents everything he despises about military abuse",
+        "Envy: Personal enemy responsible for killing Hughes, object of his vengeful rage"
+      ],
+      "Neutral Relationships": [
+        "King Bradley: Superior officer, later revealed as enemy, complex relationship of respect and opposition",
+        "Olivier Mira Armstrong: Fellow ambitious officer, potential ally or rival depending on circumstances",
+        "Scar: Former enemy turned uneasy ally, shared trauma from Ishvalan War"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become Führer and reform the military from within, dismantling corrupt leadership and preventing future atrocities like the Ishvalan War. Seeks to create a government that serves the people rather than exploits them. Aims to atone for his war crimes by building a better nation.",
+    "Morality": "Utilitarian with strong personal code: willing to make difficult decisions and bear moral burden for the greater good. Believes leaders must take responsibility for their actions and the consequences. Opposes senseless killing and abuse of power. Carries deep guilt for participating in genocide during the Ishvalan War and seeks redemption through systemic change.",
+    "Worldview": "The world is shaped by those in power, and corrupt leadership causes immense suffering. Change must come from within the system by those willing to bear the burden of authority. Individuals have responsibility to protect those under their care and work toward a just society. Power without accountability leads to atrocity."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master of Flame Alchemy, capable of manipulating oxygen concentration and creating precise combustion through spark from ignition gloves. Expert military strategist and tactician. Skilled in hand-to-hand combat and firearms. Political maneuvering and leadership. Intelligence gathering and network building. Chess-like strategic thinking for long-term planning.",
+      "Education": "State Alchemist certification, extensive study of alchemical theory and transmutation circles. Military academy training. Learned Flame Alchemy from Riza Hawkeye's father, with the formula tattooed on Hawkeye's back. Deep knowledge of military structure, politics, and governance."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Confidence and determination in pursuit of goals, guilt and regret over past actions, protective concern for subordinates, anger toward injustice and corruption, grief over losses, occasional loneliness masked by charisma",
+      "Ability to regulate emotions": "High capacity for emotional control in professional settings, compartmentalizes trauma to function effectively, uses humor and persona as coping mechanism. Can suppress emotions during combat and strategy but struggles with guilt in private moments. Relies on Hawkeye and trusted allies for emotional grounding.",
+      "Way of expressing emotions": "Maintains confident, charismatic exterior in public. Expresses care for subordinates through protection and mentorship rather than overt affection. Shows anger through controlled intensity rather than outbursts. Reveals vulnerability only to closest confidants like Hawkeye. Uses self-deprecating humor when confronting personal failures."
+    }
+  }
+}

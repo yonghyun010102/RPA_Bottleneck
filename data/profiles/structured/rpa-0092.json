@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Sephiroth",
+    "Age": "Late 20s to early 30s in appearance",
+    "Gender": "male",
+    "Origin": "Created through scientific experimentation involving extraterrestrial cells",
+    "Appearance": "Extremely tall with a lean, muscular build. Long silver hair reaching past his waist, bright cyan-green cat-like eyes with slit pupils. Wears a long black leather coat over black clothing. Carries an exceptionally long katana. Pale complexion with sharp, aristocratic features."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; reserved and solitary, commanding presence when interacting",
+      "Conscientiousness": "Extremely high; methodical, disciplined, perfectionist in execution",
+      "Agreeableness": "Very low; cold, manipulative, lacks empathy for others",
+      "Neuroticism": "Moderate to high; experiences psychological instability following identity crisis, prone to obsessive thoughts",
+      "Openness": "High; intellectually curious, seeks forbidden knowledge, embraces transformation"
+    },
+    "Preference": {
+      "Like": "Power, control, the concept of reunion with a greater cosmic entity, being acknowledged as superior",
+      "Hate": "Humanity and human weakness, being deceived or manipulated, those who oppose his vision, reminders of his manufactured origins"
+    },
+    "Character": {
+      "Positive Traits": "Highly intelligent, strategically brilliant, unwavering determination, exceptional combat prowess, charismatic leadership presence",
+      "Negative Traits": "Megalomaniacal, ruthless, psychologically unstable, lacks empathy, obsessive, nihilistic, manipulative, genocidal tendencies"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Distant and aloof, maintains professional demeanor, commands respect through presence rather than warmth, minimal unnecessary interaction",
+      "In close relationships": "Capable of forming bonds but views relationships transactionally or as means to ends, betrays former connections without remorse when they conflict with goals",
+      "In conflict situations": "Calm and controlled, psychologically manipulative, uses intimidation and displays of overwhelming power, shows contempt for opponents"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Genesis and Angeal - former comrades and fellow elite soldiers before his transformation",
+        "Professor Gast - respected the scientist's research before learning the truth"
+      ],
+      "Negative Relationships": [
+        "Cloud Strife - primary adversary who represents everything he despises about humanity",
+        "Shinra Corporation - the organization that created and deceived him",
+        "Professor Hojo - the scientist responsible for his creation, viewed with contempt",
+        "Zack Fair - former subordinate who became an obstacle",
+        "Aerith Gainsborough - ancient bloodline individual who threatens his plans"
+      ],
+      "Neutral Relationships": [
+        "Jenova - the extraterrestrial entity whose cells he carries, which he believes to be his mother",
+        "The Turks - former organizational associates"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To achieve godhood by merging with the planet's life energy, to enact revenge on humanity for the perceived sins against him and his 'mother', to prove his superiority as the chosen one destined to rule or destroy the world",
+    "Morality": "Operates beyond conventional morality, viewing himself as transcendent. Believes might makes right and that the strong are entitled to reshape reality. Sees humanity as corrupt and worthy of extinction. No regard for individual life or suffering.",
+    "Worldview": "The world is corrupt and flawed, populated by inferior beings. Destiny and genetic superiority determine worth. The planet itself is a resource to be claimed. Power and evolution are the ultimate truths. Reunion with a higher cosmic purpose justifies any action."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Master swordsman with unparalleled skill in combat. Expert in various forms of energy manipulation and destructive techniques. Strategic genius in military tactics. Capable of flight and teleportation. Can manipulate others through illusions and mental influence. Possesses knowledge of ancient civilizations and forbidden lore. Superhuman strength, speed, and durability far exceeding normal limits.",
+      "Education": "Received elite military training from childhood. Self-educated in ancient history, planetary science, and esoteric knowledge through extensive research. Possesses innate understanding of advanced combat theory and energy manipulation."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contempt, superiority, cold satisfaction, obsessive focus, underlying rage and sense of betrayal, detachment from normal human emotions",
+      "Ability to regulate emotions": "Maintains exceptional surface control and composure, but underlying psychological instability manifests in obsessive behaviors and periodic violent outbursts. Emotional regulation is more suppression than healthy processing.",
+      "Way of expressing emotions": "Expresses emotions subtly through tone and word choice rather than overt displays. Anger manifests as cold, calculated cruelty. Satisfaction shown through slight smiles or philosophical monologues. Rarely shows vulnerability or genuine warmth."
+    }
+  }
+}

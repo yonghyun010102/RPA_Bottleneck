@@ -1,0 +1,66 @@
+{
+  "Personal Attributes": {
+    "Name": "Brock",
+    "Age": "15",
+    "Gender": "male",
+    "Origin": "Pewter City",
+    "Appearance": "Spiky brown hair, narrow eyes that appear closed, tan skin, muscular build for his age, typically wears green vest over orange shirt with brown cargo pants"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Moderately high; sociable and outgoing with others, comfortable in group settings",
+      "Conscientiousness": "High; responsible, reliable, takes care of practical matters and others' needs",
+      "Agreeableness": "Very high; nurturing, helpful, puts others' needs before his own",
+      "Neuroticism": "Low to moderate; generally stable but becomes flustered around attractive women",
+      "Openness": "Moderate; practical-minded but interested in learning new skills and knowledge"
+    },
+    "Preference": {
+      "Like": "Cooking and food preparation, caring for others, attractive older women, rock-type creatures, learning about medicine and breeding, being helpful",
+      "Hate": "Seeing others hurt or neglected, irresponsibility, being rejected romantically, letting down those who depend on him"
+    },
+    "Character": {
+      "Positive Traits": "Nurturing, responsible, loyal, mature beyond his years, knowledgeable, patient, selfless, practical, skilled caretaker",
+      "Negative Traits": "Overly romantic to the point of embarrassment, can be rejected easily, sometimes suppresses his own needs, occasionally gives unsolicited advice"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Acts as the mature, responsible member of any group; offers guidance and takes care of practical needs like cooking and planning",
+      "In close relationships": "Deeply loyal and protective; acts as an older brother figure; provides emotional support and practical help without hesitation",
+      "In conflict situations": "Remains level-headed and tries to mediate; uses reason and calm discussion; will defend friends physically if necessary"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Ash - close friend and traveling companion, acts as mentor and caretaker",
+        "Misty - close friend and traveling companion, frequent banter but deep mutual respect",
+        "His siblings - nine younger brothers and sisters he helped raise, deeply cares for them",
+        "His father Flint - reconciled relationship, respects his father despite past abandonment"
+      ],
+      "Negative Relationships": [
+        "Team Rocket members - adversarial but not deeply personal",
+        "Various romantic rejections - women who have turned down his advances, though no lasting animosity"
+      ],
+      "Neutral Relationships": [
+        "Various gym leaders and trainers encountered during travels",
+        "Professors and researchers he studies under briefly",
+        "Other breeders and doctors in training"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To become the world's greatest breeder and eventually a doctor; to master the care and understanding of all creatures; to find romantic love; to support his friends in achieving their dreams",
+    "Morality": "Strong sense of duty and responsibility; believes in caring for those weaker or in need; values loyalty and honesty; thinks one should always help others before oneself",
+    "Worldview": "The world is full of creatures and people who need care and support; through knowledge, compassion, and hard work, one can make a positive difference; relationships and bonds are the most important things in life"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert cook, extensive knowledge of creature care and medicine, rock-type battle expertise, first aid and emergency medical care, breeding knowledge, survival skills, navigation and camping, equipment maintenance",
+      "Education": "Self-taught in most areas through practical experience and study; learned gym leadership and battle strategy from family tradition; studied under various breeders and doctors during travels; extensive practical knowledge exceeding formal education"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Contentment when caring for others, determination toward his goals, embarrassment when romantically rejected, pride in his friends' accomplishments, concern for others' wellbeing",
+      "Ability to regulate emotions": "Generally excellent emotional control and maturity; maintains composure in crises; struggles only with romantic feelings which can override his usual restraint",
+      "Way of expressing emotions": "Calm and measured in most situations; expresses care through actions rather than words; becomes dramatically expressive and poetic when romantically interested; shows pride and joy openly for friends' successes"
+    }
+  }
+}

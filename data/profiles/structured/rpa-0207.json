@@ -1,0 +1,72 @@
+{
+  "Personal Attributes": {
+    "Name": "Edmund Hargrave",
+    "Age": "51",
+    "Gender": "male",
+    "Origin": "London, United Kingdom",
+    "Appearance": "Thin, greying hair, narrow face framed by brass-rimmed spectacles; always in a high‑collar frock coat, waistcoat of muted tweed, brass cufflinks, and a pocket watch. Carries a leather satchel full of ledgers and a polished cane with a hidden steam‑powered compartment."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Reserved in personal matters but assertive and domineering when exercising authority.",
+      "Conscientiousness": "Obsessively organized; thrives on detailed procedures and paperwork.",
+      "Agreeableness": "Low; manipulative, self‑serving, and quick to punish those he dislikes.",
+      "Neuroticism": "Moderate; insecure about his limited personal power, reacts defensively to perceived challenges.",
+      "Openness": "Low; prefers tradition, hierarchy, and established steam‑powered bureaucracy over innovation."
+    },
+    "Preference": {
+      "Like": "Flattery, strict order, steam‑powered inventions that increase his control, meticulous record‑keeping.",
+      "Hate": "Disobedience, challenges to his authority, inefficiency that reflects on him, unscheduled interruptions."
+    },
+    "Character": {
+      "Positive Traits": "Diligent, highly knowledgeable about regulations, meticulous, reliable in procedural matters.",
+      "Negative Traits": "Authoritarian, petty, vindictive, hypocritical, enjoys cruelty, prone to abuse of power."
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Polite and obsequious toward superiors, curt and manipulative with peers, patronizing to subordinates.",
+      "In close relationships": "Presents as a supportive husband but remains condescending; expects unwavering loyalty and admiration.",
+      "In conflict situations": "Escalates quickly, issues threats, employs bureaucratic sabotage, and frames opposition as treason."
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Lord Chancellor Percival Whitmore (direct superior who often praises him)",
+        "Assistant Clerk Thomas Reed (flatterer who eagerly carries out his orders)",
+        "Lord Chancellor Percival Whitmore (direct superior who frequently praises him)",
+        "Assistant Clerk Thomas Reed (flattering aide who executes his orders)",
+        "Emergency Response Committee (newly formed team he oversees, sees as useful instrument)"
+      ],
+      "Negative Relationships": [
+        "Inspector Amelia Finch (investigative challenger who questions his rulings)",
+        "Junior Clerk Eleanor Drake (disliked for her competence and independence)",
+        "Union Leader Samuel Kline (opposes his oppressive regulations)",
+        "Inspector Amelia Finch (investigative challenger)",
+        "Junior Clerk Eleanor Drake (competent independent clerk)"
+      ],
+      "Neutral Relationships": [
+        "Steam Engineers Guild (provides technical support but no personal loyalty)",
+        "Local merchants (interact through permits but remain indifferent)",
+        "Steam Engineers Guild (technical support without loyalty)",
+        "Local merchants (interact via permits)",
+        "Lila (inventor who assisted in fixing the ventilation valve)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Consolidate power within the Ministry of Steam Regulation and ascend to Director of Bureaucracy, making himself indispensable to the Crown.",
+    "Morality": "Self‑serving utilitarianism; believes personal advancement justifies any means, especially when it maintains order.",
+    "Worldview": "A hierarchical society is the natural order; people are tools to be managed, and strict control prevents chaos."
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Regulatory law, steam‑powered administrative systems, document authentication, political maneuvering, micromanagement, procedural sabotage.",
+      "Education": "Vocational certification in mechanical trade (steam engineering) supplemented by extensive on‑the‑job bureaucratic training."
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, irritation, smug satisfaction, occasional underlying insecurity.",
+      "Ability to regulate emotions": "Highly skilled at masking insecurity behind a veneer of confidence; struggles with genuine empathy.",
+      "Way of expressing emotions": "Through formal decrees, sarcastic remarks, meticulous record‑keeping, and the creation of obstacles; rarely shows vulnerability."
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Personal Attributes": {
+    "Name": "Walter White",
+    "Age": "50-52",
+    "Gender": "male",
+    "Origin": "California, United States",
+    "Appearance": "Caucasian male with a lean build; initially clean-shaven with short brown hair and glasses, later shaves head and grows a goatee; typically wears khaki pants and button-down shirts as a teacher, later adopts darker clothing including a black porkpie hat"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; reserved and introverted initially, becomes more assertive and dominant over time",
+      "Conscientiousness": "Very high initially as a meticulous teacher and scientist; becomes increasingly reckless and impulsive in criminal activities while maintaining technical precision",
+      "Agreeableness": "Moderate initially, declining sharply; starts cooperative but becomes manipulative, ruthless, and self-serving",
+      "Neuroticism": "High; experiences significant anxiety, anger, and emotional volatility, especially when threatened or challenged",
+      "Openness": "High in intellectual domains; creative problem-solver with scientific curiosity, but rigid in moral flexibility initially"
+    },
+    "Preference": {
+      "Like": "Recognition for his intelligence and contributions; respect and fear from others; control over situations; the purity and quality of his chemical work; providing for his family financially",
+      "Hate": "Being underestimated or disrespected; pity; charity; losing control; incompetence in others; his former business partners who became wealthy without him"
+    },
+    "Character": {
+      "Positive Traits": "Brilliant chemist; highly intelligent; resourceful and creative problem-solver; determined and persistent; protective of family initially; meticulous attention to detail",
+      "Negative Traits": "Prideful and egotistical; manipulative and deceitful; increasingly ruthless and violent; self-delusional about motivations; controlling; vindictive; unable to accept help or admit weakness"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and somewhat awkward socially; tends to be overlooked or underestimated; maintains professional distance; struggles with assertiveness in everyday interactions",
+      "In close relationships": "Initially caring but emotionally distant; becomes increasingly manipulative and controlling; uses emotional leverage; struggles with genuine intimacy; protective but ultimately self-serving",
+      "In conflict situations": "Transforms from avoidant to highly confrontational; uses intelligence and manipulation to gain advantage; willing to threaten, intimidate, or eliminate opposition; rationalizes extreme actions"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Skyler White (wife) - initially loving marriage that deteriorates into fear and estrangement",
+        "Walter White Jr. (son) - protective father who idolizes him, though relationship built on deception",
+        "Holly White (infant daughter) - protective paternal bond",
+        "Jesse Pinkman (former student, partner) - complex mentor-manipulator dynamic with genuine moments of care mixed with exploitation",
+        "Hank Schrader (brother-in-law) - friendly family relationship concealing criminal opposition"
+      ],
+      "Negative Relationships": [
+        "Gustavo Fring (drug distributor) - professional relationship turned deadly rivalry",
+        "Tuco Salamanca (drug distributor) - violent business relationship",
+        "Hector Salamanca (cartel member) - mutual hatred and conflict",
+        "Jack Welker (gang leader) - business relationship ending in betrayal",
+        "Lydia Rodarte-Quayle (business associate) - tense professional relationship"
+      ],
+      "Neutral Relationships": [
+        "Saul Goodman (lawyer) - professional criminal attorney-client relationship",
+        "Mike Ehrmantraut (enforcer) - grudging professional respect with underlying tension",
+        "Badger and Skinny Pete (associates) - peripheral business contacts through Jesse"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Initially claims to secure his family's financial future before dying of cancer; progressively reveals deeper motivations of reclaiming power, recognition, and building an empire to compensate for past failures and perceived humiliations; ultimately driven by ego and the desire to be recognized for his genius",
+    "Morality": "Begins with conventional middle-class morality; undergoes radical moral deterioration; increasingly adopts consequentialist reasoning to justify actions; maintains self-deception that he acts for family; ultimately embraces identity as criminal who does what is necessary for power and control",
+    "Worldview": "Views the world as having denied him deserved recognition and success; believes the system is rigged against the brilliant but unlucky; sees relationships as transactional; increasingly adopts social Darwinist perspective where strength and intelligence justify dominance; bitter about past missed opportunities"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Expert chemist with mastery of synthetic organic chemistry; capable of producing exceptionally pure methamphetamine; skilled at improvising chemical solutions to problems; develops competence in criminal tradecraft including deception, counter-surveillance, and strategic planning; learns bomb-making and poison creation",
+      "Education": "Master's degree in chemistry; conducted graduate research in crystallography; contributed to Nobel Prize-winning research; extensive knowledge of chemical processes, reactions, and laboratory techniques"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, resentment, anxiety, anger, fear of mortality and irrelevance; experiences rush of power and accomplishment; underlying shame and guilt increasingly suppressed",
+      "Ability to regulate emotions": "Initially poor at emotional regulation with suppressed feelings; develops calculated control over emotional expression for manipulation; can compartmentalize guilt and moral conflict; prone to explosive outbursts when ego is threatened",
+      "Way of expressing emotions": "Initially internalizes and suppresses emotions leading to passive-aggressive behavior; progressively becomes more direct and intimidating; uses cold, calculated speech when threatening; occasional breakdowns reveal underlying turmoil; expresses pride through boasting about his work"
+    }
+  }
+}

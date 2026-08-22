@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "collision_resolution": "Display names preserve the exact source label. Stable profile_id values are the sole identity keys; numeric suffixes remain only in legacy_filename provenance.",
+  "canonical_id_order": {
+    "description": "Stable IDs follow source-list occurrence order: all famous entries, then all synthetic entries.",
+    "sources": [
+      {
+        "file": "Profiles/famous_characters.json",
+        "start_id": "rpa-0001",
+        "end_id": "rpa-0109",
+        "count": 109
+      },
+      {
+        "file": "Profiles/synthetic_characters.json",
+        "start_id": "rpa-0110",
+        "end_id": "rpa-0211",
+        "count": 102
+      }
+    ]
+  },
+  "aliases": [
+    {
+      "source_label": "Han Joon-soo",
+      "canonical_legacy_stem": "Han Joon‑soo",
+      "reason": "The source membership list used ASCII hyphen-minus while the profile and CoSER marker use U+2011 non-breaking hyphen.",
+      "profile_id": "rpa-0117",
+      "group_id": "batch_3",
+      "group_position": 0
+    }
+  ],
+  "collisions": [
+    {
+      "source_label": "Ananya Rao",
+      "occurrences": [
+        {
+          "occurrence": 1,
+          "source_list_index": 12,
+          "group_id": "batch_5",
+          "group_position": 1,
+          "profile_id": "rpa-0122",
+          "display_name": "Ananya Rao",
+          "legacy_filename": "Ananya Rao.json"
+        },
+        {
+          "occurrence": 2,
+          "source_list_index": 60,
+          "group_id": "batch_21",
+          "group_position": 1,
+          "profile_id": "rpa-0170",
+          "display_name": "Ananya Rao",
+          "legacy_filename": "Ananya Rao2.json"
+        }
+      ]
+    },
+    {
+      "source_label": "Isabel Martínez",
+      "occurrences": [
+        {
+          "occurrence": 1,
+          "source_list_index": 9,
+          "group_id": "batch_4",
+          "group_position": 1,
+          "profile_id": "rpa-0119",
+          "display_name": "Isabel Martínez",
+          "legacy_filename": "Isabel Martínez.json"
+        },
+        {
+          "occurrence": 2,
+          "source_list_index": 52,
+          "group_id": "batch_18",
+          "group_position": 2,
+          "profile_id": "rpa-0162",
+          "display_name": "Isabel Martínez",
+          "legacy_filename": "Isabel Martínez2.json"
+        }
+      ]
+    },
+    {
+      "source_label": "Kim Eun-hee",
+      "occurrences": [
+        {
+          "occurrence": 1,
+          "source_list_index": 42,
+          "group_id": "batch_15",
+          "group_position": 0,
+          "profile_id": "rpa-0152",
+          "display_name": "Kim Eun-hee",
+          "legacy_filename": "Kim Eun-hee.json"
+        },
+        {
+          "occurrence": 2,
+          "source_list_index": 101,
+          "group_id": "batch_34",
+          "group_position": 0,
+          "profile_id": "rpa-0211",
+          "display_name": "Kim Eun-hee",
+          "legacy_filename": "Kim Eun-hee2.json"
+        }
+      ]
+    },
+    {
+      "source_label": "Étienne Moreau",
+      "occurrences": [
+        {
+          "occurrence": 1,
+          "source_list_index": 41,
+          "group_id": "batch_14",
+          "group_position": 0,
+          "profile_id": "rpa-0151",
+          "display_name": "Étienne Moreau",
+          "legacy_filename": "Étienne Moreau.json"
+        },
+        {
+          "occurrence": 2,
+          "source_list_index": 66,
+          "group_id": "batch_23",
+          "group_position": 2,
+          "profile_id": "rpa-0176",
+          "display_name": "Étienne Moreau",
+          "legacy_filename": "Étienne Moreau2.json"
+        }
+      ]
+    }
+  ],
+  "group_mapping_files": {
+    "corrected": "coser_groups_corrected.json",
+    "legacy_name_only": "coser_groups_legacy.json"
+  },
+  "coser_selection": {
+    "source": "CoSER/test_set_from_profiles_final.json",
+    "groups": 68,
+    "profiles_per_group": 3,
+    "slots": 204,
+    "unused_pool_profile_ids": [
+      "rpa-0041",
+      "rpa-0042",
+      "rpa-0059",
+      "rpa-0060",
+      "rpa-0065",
+      "rpa-0072",
+      "rpa-0106"
+    ]
+  }
+}

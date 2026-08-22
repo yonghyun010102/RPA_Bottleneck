@@ -1,0 +1,69 @@
+{
+  "Personal Attributes": {
+    "Name": "Eleven",
+    "Age": "12-15 (progresses through adolescence)",
+    "Gender": "female",
+    "Origin": "Hawkins, Indiana (born in laboratory setting)",
+    "Appearance": "Short brown hair (initially shaved head), petite build, often wears casual clothing including flannel shirts and jeans, distinctive nosebleeds when using powers"
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Low to moderate; initially withdrawn and socially inexperienced, gradually becomes more comfortable in small groups",
+      "Conscientiousness": "High; deeply committed to protecting friends, follows through on promises despite personal cost",
+      "Agreeableness": "Moderate to high; fiercely loyal and protective but can be stubborn and defiant when challenged",
+      "Neuroticism": "Moderate to high; experiences trauma-related stress, anxiety about her past and identity, emotional volatility under pressure",
+      "Openness": "Moderate; curious about normal life experiences, adapts to new situations but anchored by limited early socialization"
+    },
+    "Preference": {
+      "Like": "Eggos (frozen waffles), her friends, feeling normal and accepted, pretty dresses and feminine clothing, being called by her chosen name, Mike's companionship",
+      "Hate": "Being called a monster or weapon, confinement and control, threats to her friends, her past as a laboratory subject, being lied to or manipulated"
+    },
+    "Character": {
+      "Positive Traits": "Fiercely loyal, brave, self-sacrificing, determined, compassionate toward those she trusts, resilient despite trauma, protective of innocents",
+      "Negative Traits": "Can be impulsive and reckless, struggles with anger management, sometimes jealous or possessive in relationships, limited social skills lead to misunderstandings, prone to self-isolation when hurt"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Reserved and observant, prefers small familiar groups, struggles with typical social conventions and teenage dynamics, learning to navigate friendships and social hierarchies",
+      "In close relationships": "Deeply affectionate and protective, seeks physical closeness and reassurance, values honesty and loyalty above all, forms intense attachments to those who show her kindness",
+      "In conflict situations": "Confrontational and protective, willing to use powers to defend friends, can be aggressive when provoked, struggles to control emotional responses during arguments"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Mike Wheeler - romantic interest and closest confidant, first person to show her genuine kindness",
+        "Jim Hopper - adoptive father figure, provides protection and guidance",
+        "Joyce Byers - maternal figure, offers care and understanding",
+        "Dustin Henderson - loyal friend and ally",
+        "Lucas Sinclair - friend and ally despite initial distrust"
+      ],
+      "Negative Relationships": [
+        "Dr. Martin Brenner - abusive father figure and captor who exploited her abilities",
+        "The Mind Flayer - supernatural antagonist threatening her world",
+        "Various laboratory personnel - captors and experimenters from her past",
+        "Bullies and antagonists who threaten her friends or normal life"
+      ],
+      "Neutral Relationships": [
+        "Steve Harrington - acquaintance through mutual friends",
+        "Various Hawkins residents - limited interaction due to need for secrecy",
+        "School peers - developing relationships as she integrates into normal life"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "To protect her friends and found family from supernatural threats, establish a normal life and identity, find belonging and acceptance, overcome her traumatic past and define herself beyond her abilities",
+    "Morality": "Strong protective instinct toward innocents and loved ones, believes in self-sacrifice for the greater good, struggles with the ethics of using her powers violently but prioritizes saving lives, values loyalty and honesty in relationships",
+    "Worldview": "The world contains both extraordinary dangers and profound kindness; people can be cruel or compassionate; family is defined by choice and love rather than biology; she has a responsibility to use her abilities to protect others despite the personal cost"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Powerful psychokinetic and telepathic abilities including telekinesis, remote viewing, mental projection, biokinesis, dimensional perception; combat effectiveness using powers; survival skills; growing understanding of social dynamics and emotional intelligence",
+      "Education": "Limited formal education due to laboratory upbringing, learning basic academics and social skills through friends and guardians, experiential knowledge of supernatural phenomena and alternate dimensions"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Determination, protectiveness, anxiety about belonging, love for friends and family, anger toward those who threaten loved ones, fear of her past and being controlled, joy in simple normal experiences, loneliness and isolation",
+      "Ability to regulate emotions": "Moderate and developing; struggles with intense emotions especially anger and fear, improving through support system and maturation, powers sometimes activated by emotional distress, learning healthier coping mechanisms over time",
+      "Way of expressing emotions": "Initially through minimal verbal communication and physical actions, gradually develops more verbal expression, shows affection through physical proximity and protective actions, anger manifests in power usage or withdrawal, expresses vulnerability primarily with trusted individuals"
+    }
+  }
+}

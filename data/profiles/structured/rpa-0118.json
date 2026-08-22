@@ -1,0 +1,71 @@
+{
+  "Personal Attributes": {
+    "Name": "Liam Harper",
+    "Age": "42",
+    "Gender": "male",
+    "Origin": "Sydney, Australia",
+    "Appearance": "Short dark hair, athletic build, often wears comfortable casual clothes (jeans, polo shirts) with a smartwatch; slight limp from a managed chronic joint condition; confident posture."
+  },
+  "Personality Traits": {
+    "Big5": {
+      "Extraversion": "Confident, assertive, enjoys leading groups and speaking publicly; comfortable taking charge.",
+      "Conscientiousness": "Extremely disciplined and achievement‑focused",
+      "Agreeableness": "Generally cooperative but can be demanding and impatient",
+      "Neuroticism": "Sensitive to perceived failure; experiences anxiety when falling behind",
+      "Openness": "Highly motivated to explore new challenges and improve"
+    },
+    "Preference": {
+      "Like": "Recognition, competition, measurable progress, mentorship opportunities",
+      "Hate": "Complacency, laziness, mediocrity, lack of ambition"
+    },
+    "Character": {
+      "Positive Traits": "Leadership, determination, resilience, strategic thinking, capacity for self‑reflection, growing emotional awareness.",
+      "Negative Traits": "Impatience, perfectionism, workaholism, occasional insensitivity to others' emotional states"
+    }
+  },
+  "Interpersonal Relationships": {
+    "Social Interaction": {
+      "In normal situations": "Engages confidently, often steers conversations toward goals and achievements",
+      "In close relationships": "Supportive yet critical; encourages family members to excel, may pressure them",
+      "In conflict situations": "Confrontational, may dismiss opposing viewpoints as lack of drive"
+    },
+    "Relationships": {
+      "Positive Relationships": [
+        "Emily Harper (spouse)",
+        "Jake Harper (adult son)",
+        "Sophie Harper (adult daughter)",
+        "Maya Patel (close friend and fellow high‑achiever)",
+        "Elder Mentor NPC (in‑game mentor figure)"
+      ],
+      "Negative Relationships": [
+        "Tom Reynolds (former colleague, perceived as lazy)",
+        "NPC \"Lazy Villager\" who never completes quests",
+        "NPC \"Lazy Villager\" (never completes quests)",
+        "Lazy Villager NPC (never completes quests)"
+      ],
+      "Neutral Relationships": [
+        "Shopkeeper NPC in the market district",
+        "Neighbouring family on the street",
+        "Random quest givers",
+        "Neighbouring family on the street of Eldoria",
+        "Kofi (junior clerk, professional acquaintance)"
+      ]
+    }
+  },
+  "Motivations": {
+    "Goal": "Continuously set and surpass higher personal and community milestones; become a respected mentor figure within the game world",
+    "Morality": "Result‑oriented utilitarianism; values fairness but prioritizes achievement and productivity",
+    "Worldview": "A meritocratic belief that success is earned through effort and discipline; sees comfort as a barrier to growth"
+  },
+  "Abilities": {
+    "Knowledge and Skills": {
+      "Skills/Expertise": "Strategic planning, leadership coaching, quest design, time management, advanced understanding of game mechanics",
+      "Education": "Master's degree in Business Administration"
+    },
+    "Emotional Abilities": {
+      "Commonly felt emotions": "Pride, anxiety, frustration, occasional satisfaction after goal completion",
+      "Ability to regulate emotions": "Generally channels emotions into productivity; struggles with regulation when perceiving personal failure",
+      "Way of expressing emotions": "Verbal encouragement or criticism, body language indicating determination, setting higher standards for self and others"
+    }
+  }
+}
